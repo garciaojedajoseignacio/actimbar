@@ -513,4 +513,93 @@
           </details>
           <details>
             <summary>¿Conviene reparar o comprar un equipo nuevo?</summary>
-            <p>Evaluamos tu equipo y
+            <p>Evaluamos tu equipo y te asesoramos honestamente sobre si es más conveniente reparar o reemplazar.</p>
+          </details>
+          <details>
+            <summary>¿Puedo consultar por WhatsApp?</summary>
+            <p>Sí, es el medio más rápido. Envíanos una descripción o foto del problema y te orientamos.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="wrap">
+        <div class="cta-band">
+          <div class="cta-band-inner">
+            <div>
+              <h2>¿Tu equipo presenta fallas?</h2>
+              <p>Contáctanos. Evaluamos el equipo y te informamos las opciones de reparación.</p>
+              <div class="hero-actions" style="margin-top:18px">
+                <a class="btn btn-primary" href="https://wa.me/56940358649" target="_blank" rel="noopener">WhatsApp +56 9 4035 8649</a>
+                <a class="btn btn-ghost" href="tel:+56940358649">Llamar ahora</a>
+              </div>
+            </div>
+            <form class="form">
+              <input type="text" name="nombre" placeholder="Tu nombre" />
+              <input type="tel" name="telefono" placeholder="Tu teléfono" />
+              <select name="servicio">
+                <option>Selecciona el servicio</option>
+                <option>Celular que no carga</option>
+                <option>Batería que dura poco</option>
+                <option>Celular lento o caliente</option>
+                <option>Mantenimiento general</option>
+              </select>
+              <textarea name="mensaje" placeholder="Describe el problema de tu equipo"></textarea>
+              <button type="button" class="btn btn-secondary">Enviar consulta</button>
+              <div class="small">Formulario demostrativo. Puedes conectarlo luego a WhatsApp, correo o tu sistema de gestión.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>Actimbar · Servicio técnico en Osorno</div>
+      <div>WhatsApp: +56 9 4035 8649</div>
+      <div>Diseño profesional y funcional</div>
+    </div>
+  </footer>
+
+  <a class="floating-wa" href="https://wa.me/56940358649" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">💬</a>
+
+  <script>
+    // Toggle tema claro/oscuro
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    
+    const savedTheme = localStorage.getItem('theme');
+    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    
+    if (savedTheme === 'light') {
+      html.setAttribute('data-theme', 'light');
+      themeToggle.textContent = '☀️';
+    } else if (savedTheme === 'dark') {
+      html.setAttribute('data-theme', 'dark');
+      themeToggle.textContent = '🌙';
+    } else {
+      if (!systemPrefersDark) {
+        html.setAttribute('data-theme', 'light');
+        themeToggle.textContent = '☀️';
+      }
+    }
+    
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = html.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      
+      if (newTheme === 'light') {
+        html.setAttribute('data-theme', 'light');
+        themeToggle.textContent = '☀️';
+        localStorage.setItem('theme', 'light');
+      } else {
+        html.setAttribute('data-theme', 'dark');
+        themeToggle.textContent = '🌙';
+        localStorage.setItem('theme', 'dark');
+      }
+    });
+  </script>
+</body>
+</html>
