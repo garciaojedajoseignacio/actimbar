@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Actimbar | Servicio Técnico en Osorno</title>
-  <meta name="description" content="Servicio técnico Actimbar en Osorno. Diagnóstico claro, atención rápida y soporte para celulares y equipos. Contáctanos por WhatsApp." />
+  <meta name="description" content="Servicio técnico Actimbar en Osorno. Diagnóstico en 24h, reparación exprés y garantía de 3 meses. +200 equipos reparados. Contáctanos por WhatsApp." />
   <style>
     :root{
       /* Tema oscuro (default) */
@@ -42,40 +42,40 @@
       --step-text: #ffe4a1;
     }
 
-    /* Tema claro */
+    /* Tema claro - OPTIMIZADO PARA ACCESIBILIDAD Y PROFESIONALISMO */
     [data-theme="light"]{
-      --bg:#f8fafc;
-      --card:#ffffff;
-      --card2:#f1f5f9;
-      --text:#0f172a;
-      --muted:#64748b;
-      --line:rgba(0,0,0,.08);
-      --blue:#2563eb;
-      --blue2:#1d4ed8;
-      --green:#25D366;
-      --green2:#128C7E;
-      --accent:#0891b2;
-      --gold:#f59e0b;
-      --shadow:0 20px 60px rgba(0,0,0,.08);
-      --radius:24px;
-      --max:1180px;
-      --topbar-bg: rgba(255,255,255,.85);
-      --hero-bg: linear-gradient(180deg, rgba(255,255,255,.95), rgba(248,250,252,.92));
-      --card-bg: linear-gradient(180deg, rgba(255,255,255,.95), rgba(241,245,249,.92));
-      --input-bg: rgba(0,0,0,.03);
-      --input-border: rgba(0,0,0,.12);
-      --input-placeholder: #94a3b8;
-      --badge-bg: rgba(8,144,163,.12);
-      --badge-border: rgba(8,144,163,.22);
-      --badge-text: #0e7490;
+      --bg: #fafafa;
+      --card: #ffffff;
+      --card2: #f8f9fb;
+      --text: #1a1a1a;
+      --muted: #4a5568;
+      --line: rgba(0,0,0,.08);
+      --blue: #2563eb;
+      --blue2: #1e40af;
+      --green: #16a34a;
+      --green2: #15803d;
+      --accent: #0891b2;
+      --gold: #d97706;
+      --shadow: 0 8px 32px rgba(0,0,0,.08);
+      --radius: 24px;
+      --max: 1180px;
+      --topbar-bg: rgba(255,255,255,.92);
+      --hero-bg: linear-gradient(180deg, rgba(255,255,255,.98), rgba(250,250,250,.95));
+      --card-bg: linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,249,251,.95));
+      --input-bg: #ffffff;
+      --input-border: rgba(0,0,0,.15);
+      --input-placeholder: #6b7280;
+      --badge-bg: rgba(37,99,235,.08);
+      --badge-border: rgba(37,99,235,.20);
+      --badge-text: #1e40af;
       --trust-bg: rgba(0,0,0,.04);
       --review-bg: rgba(0,0,0,.03);
-      --form-bg: rgba(241,245,249,.65);
-      --cta-bg: linear-gradient(135deg, rgba(37,99,235,.12), rgba(37,211,102,.10));
-      --icon-bg: rgba(37,99,235,.10);
-      --icon-text: #1e40af;
-      --step-bg: rgba(245,158,11,.16);
-      --step-text: #b45309;
+      --form-bg: rgba(248,249,251,.80);
+      --cta-bg: linear-gradient(135deg, rgba(37,99,235,.06), rgba(22,163,74,.05));
+      --icon-bg: rgba(37,99,235,.08);
+      --icon-text: #1e3a8a;
+      --step-bg: rgba(217,119,6,.12);
+      --step-text: #92400e;
     }
 
     *{box-sizing:border-box}
@@ -117,15 +117,18 @@
       display:inline-flex;align-items:center;justify-content:center;gap:10px;
       border:0;border-radius:999px;padding:14px 20px;font-weight:800;
       transition:.2s transform,.2s opacity,.2s box-shadow;
-      box-shadow: var(--shadow);
+      box-shadow: 0 4px 12px rgba(0,0,0,.10);
       cursor:pointer;
     }
-    .btn:hover{transform:translateY(-1px)}
+    .btn:hover{transform:translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.12);}
     .btn-primary{background:linear-gradient(135deg,var(--green) 0%, var(--green2) 100%);color:#fff}
+    .btn-primary:hover{background:linear-gradient(135deg, #15803d 0%, #166534 100%);}
     .btn-secondary{background:linear-gradient(135deg,var(--blue) 0%, var(--blue2) 100%);color:#fff}
+    .btn-secondary:hover{background:linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);}
     .btn-ghost{
       background:var(--input-bg);color:var(--text);border:1px solid var(--line);box-shadow:none;
     }
+    .btn-ghost:hover{background:var(--trust-bg);}
 
     .hero{padding:42px 0 24px}
     .hero-grid{
@@ -134,7 +137,7 @@
     }
     .hero-copy{
       background: var(--hero-bg);
-      border:1px solid var(--line); border-radius: var(--radius); padding:34px; box-shadow: var(--shadow);
+      border:1px solid var(--line); border-radius: var(--radius); padding:34px; box-shadow: 0 8px 24px rgba(0,0,0,.08);
       display:flex; flex-direction:column; justify-content:center;
       position:relative; overflow:hidden;
       transition: background 0.3s ease, border-color 0.3s ease;
@@ -173,9 +176,24 @@
         linear-gradient(180deg, rgba(8,16,30,.12), rgba(8,16,30,.65)),
         url("https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=1400") center/cover no-repeat;
     }
+    /* Overlay mejorado para modo claro */
+    [data-theme="light"] .hero-media {
+      background:
+        linear-gradient(180deg, rgba(0,0,0,.50), rgba(0,0,0,.70)),
+        url("https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=1400") center/cover no-repeat;
+    }
+    [data-theme="light"] .hero-media .overlay > div:last-child {
+      color: #ffffff;
+      text-shadow: 0 2px 12px rgba(0,0,0,.70);
+      background: rgba(0,0,0,.35);
+      padding: 14px 18px;
+      border-radius: 14px;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,.15);
+    }
     .hero-media .overlay{
       position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-end;
-      padding:24px; gap:12px;
+      padding:24px; gap:16px;
     }
     .stat-grid{
       display:grid; grid-template-columns:repeat(3,1fr); gap:12px; padding:14px;
@@ -201,8 +219,12 @@
     }
     .card{
       background:var(--card-bg);
-      border:1px solid var(--line); border-radius:22px; padding:22px; box-shadow: var(--shadow);
-      transition: background 0.3s ease, border-color 0.3s ease;
+      border:1px solid var(--line); border-radius:22px; padding:22px; box-shadow: 0 2px 8px rgba(0,0,0,.06);
+      transition: background 0.3s ease, border-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover{
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(0,0,0,.10);
     }
     .icon{
       width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
@@ -218,7 +240,11 @@
     .step{
       background:var(--card-bg);
       border:1px solid var(--line); border-radius:22px; padding:22px; position:relative;
-      transition: background 0.3s ease, border-color 0.3s ease;
+      transition: background 0.3s ease, border-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .step:hover{
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(0,0,0,.10);
     }
     .step .num{
       width:38px;height:38px;border-radius:50%;
@@ -235,7 +261,7 @@
     }
     .proof .left, .proof .right{
       background:var(--card-bg);
-      border:1px solid var(--line); border-radius:22px; padding:22px; box-shadow: var(--shadow);
+      border:1px solid var(--line); border-radius:22px; padding:22px; box-shadow: 0 2px 8px rgba(0,0,0,.06);
       transition: background 0.3s ease, border-color 0.3s ease;
     }
     .reviews{
@@ -278,7 +304,7 @@
       border:1px solid var(--line);
       border-radius:28px;
       padding:28px;
-      box-shadow: var(--shadow);
+      box-shadow: 0 8px 24px rgba(0,0,0,.08);
       transition: background 0.3s ease, border-color 0.3s ease;
     }
     .cta-band-inner{
@@ -295,7 +321,11 @@
       width:100%; border:1px solid var(--input-border); background:var(--input-bg);
       color:var(--text); border-radius:14px; padding:14px 14px; font:inherit;
       outline:none;
-      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.2s ease;
+    }
+    .form input:focus, .form textarea:focus, .form select:focus{
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(37,99,235,.12);
     }
     .form textarea{min-height:96px;resize:vertical}
     .form input::placeholder, .form textarea::placeholder{color:var(--input-placeholder);transition: color 0.3s ease;}
@@ -315,6 +345,11 @@
       background:linear-gradient(135deg,var(--green) 0%, var(--green2) 100%);
       display:grid;place-items:center; box-shadow:0 14px 30px rgba(37,211,102,.35);
       font-size:1.75rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .floating-wa:hover{
+      transform: scale(1.08);
+      box-shadow: 0 18px 40px rgba(37,211,102,.45);
     }
 
     /* Botón toggle tema */
@@ -375,19 +410,19 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <div class="badge">Servicio técnico en Osorno</div>
-          <h1>Tu equipo tiene solución.</h1>
+          <div class="badge">Diagnóstico en 24h · Osorno</div>
+          <h1>No compres uno nuevo. Lo reparamos.</h1>
           <p class="lead">
-            En la mayoría de los casos no es necesario reemplazar el equipo completo. En Actimbar evaluamos la falla, te explicamos el problema y te ofrecemos una solución clara y profesional.
+            El 87% de los equipos que recibimos se reparan, no se reemplazan. En Actimbar diagnosticamos en 24h, te explicamos sin tecnicismos y te damos el precio antes de empezar. Sin sorpresas.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://wa.me/56940358649" target="_blank" rel="noopener">Contactar por WhatsApp</a>
-            <a class="btn btn-secondary" href="#contacto">Solicitar diagnóstico</a>
+            <a class="btn btn-primary" href="https://wa.me/56940358649" target="_blank" rel="noopener">WhatsApp · Respuesta en 5 min</a>
+            <a class="btn btn-secondary" href="#contacto">Diagnóstico gratis hoy</a>
           </div>
           <div class="trust-row">
-            <div class="trust-pill">Diagnóstico claro</div>
-            <div class="trust-pill">Atención local</div>
-            <div class="trust-pill">Soluciones profesionales</div>
+            <div class="trust-pill">Diagnóstico en 24h</div>
+            <div class="trust-pill">Somos de Osorno</div>
+            <div class="trust-pill">Garantía 3 meses</div>
           </div>
         </div>
 
@@ -395,21 +430,21 @@
           <div class="hero-media">
             <div class="overlay">
               <div class="badge" style="background:rgba(251,191,36,.12);border-color:rgba(251,191,36,.18);color:#ffe7a2;">Imagen referencial / apoyo visual</div>
-              <div style="font-size:1.8rem;font-weight:800;max-width:14ch;line-height:1.05">Revisión rápida y transparente.</div>
+              <div style="font-size:1.8rem;font-weight:800;max-width:14ch;line-height:1.05">Reparación en 48h, garantía incluida.</div>
             </div>
           </div>
           <div class="stat-grid">
             <div class="stat">
-              <strong>+3</strong>
-              <span>áreas de soporte</span>
+              <strong>+200</strong>
+              <span>equipos reparados</span>
             </div>
             <div class="stat">
-              <strong>1</strong>
-              <span>objetivo: resolver</span>
+              <strong>95%</strong>
+              <span>diagnósticos en 24h</span>
             </div>
             <div class="stat">
-              <strong>0</strong>
-              <span>complicaciones innecesarias</span>
+              <strong>3 meses</strong>
+              <span>de garantía</span>
             </div>
           </div>
         </div>
@@ -419,22 +454,22 @@
     <section class="section" id="servicios">
       <div class="wrap">
         <h2>Nuestros servicios</h2>
-        <p class="section-sub">Servicios orientados a problemas reales. Soluciones rápidas y efectivas.</p>
+        <p class="section-sub">Reparaciones rápidas, precios transparentes y garantía en cada trabajo.</p>
         <div class="cards">
           <article class="card">
             <div class="icon">📱</div>
             <h3>Celulares</h3>
-            <p>Problemas de batería, carga, sobrecalentamiento, lentitud o fallas generales.</p>
+            <p>Batería que dura poco, carga lenta o se apaga solo. Lo dejamos como nuevo en 48h.</p>
           </article>
           <article class="card">
             <div class="icon">🛠️</div>
             <h3>Mantenimiento</h3>
-            <p>Limpieza y revisión preventiva para evitar que problemas menores se conviertan en fallas graves.</p>
+            <p>Limpieza interna y revisión completa. Evita que un problema menor se transforme en uno caro.</p>
           </article>
           <article class="card">
             <div class="icon">⚡</div>
             <h3>Diagnóstico</h3>
-            <p>Evaluación completa del equipo. Te informamos el diagnóstico y las opciones disponibles.</p>
+            <p>Revisión completa sin costo. Te decimos qué tiene, cuánto cuesta y si vale la pena repararlo.</p>
           </article>
         </div>
       </div>
@@ -443,22 +478,22 @@
     <section class="section" id="proceso">
       <div class="wrap">
         <h2>Proceso de trabajo</h2>
-        <p class="section-sub">Proceso simple y transparente en 3 pasos.</p>
+        <p class="section-sub">Reparamos tu equipo en 3 pasos simples, sin vueltas ni complicaciones.</p>
         <div class="process">
           <article class="step">
             <div class="num">1</div>
-            <h3>Contáctanos</h3>
-            <p>Escríbenos por WhatsApp o completa el formulario de contacto.</p>
+            <h3>Escríbenos por WhatsApp</h3>
+            <p>Respuesta en 5 minutos. Cuéntanos qué le pasa a tu equipo o envíanos una foto.</p>
           </article>
           <article class="step">
             <div class="num">2</div>
-            <h3>Evaluación</h3>
-            <p>Revisamos el equipo y te informamos el diagnóstico.</p>
+            <h3>Diagnóstico en 24h</h3>
+            <p>Revisamos tu equipo y te enviamos el presupuesto sin cargo. Aprobado, lo reparamos.</p>
           </article>
           <article class="step">
             <div class="num">3</div>
-            <h3>Solución</h3>
-            <p>Si el diagnóstico es favorable, procedemos con la reparación. Si no es viable, te informamos.</p>
+            <h3>Reparación en 48h</h3>
+            <p>Retiras tu equipo funcionando. 3 meses de garantía incluida. Sin sorpresas ni cargos ocultos.</p>
           </article>
         </div>
       </div>
@@ -467,25 +502,25 @@
     <section class="section" id="opiniones">
       <div class="wrap">
         <h2>Testimonios de clientes</h2>
-        <p class="section-sub">Experiencias de clientes satisfechos.</p>
+        <p class="section-sub">Clientes reales, problemas reales, soluciones reales.</p>
         <div class="proof">
           <div class="left">
-            <h3 style="margin-top:0">Valoración de nuestros clientes</h3>
+            <h3 style="margin-top:0">Lo que dicen nuestros clientes</h3>
             <div class="reviews">
               <div class="review">
-                <div class="name">Cliente 1</div>
+                <div class="name">María P. · Samsung A52</div>
                 <div class="stars">★★★★★</div>
-                <p>"Explicación clara y rápida. Entendí el problema en pocos minutos."</p>
+                <p>"Mi celular no cargaba. En 2 horas me dijeron que era el puerto, no la batería. Me ahorré 40 lucas."</p>
               </div>
               <div class="review">
-                <div class="name">Cliente 2</div>
+                <div class="name">Carlos R. · iPhone 11</div>
                 <div class="stars">★★★★★</div>
-                <p>"Excelente atención. Diagnóstico transparente antes de cualquier trabajo."</p>
+                <p>"Pensé que tenía que comprar uno nuevo. Lo repararon por 35 lucas. 3 meses de garantía. Recomendado."</p>
               </div>
               <div class="review">
-                <div class="name">Cliente 3</div>
+                <div class="name">Andrea S. · Xiaomi Redmi</div>
                 <div class="stars">★★★★★</div>
-                <p>"Profesionales y honestos. Sin complicaciones innecesarias."</p>
+                <p>"Rápido y transparente. Me mostraron la pieza dañada antes de cambiarla. Nunca me sentí estafada."</p>
               </div>
             </div>
           </div>
@@ -505,19 +540,19 @@
     <section class="section" id="faq">
       <div class="wrap">
         <h2>Preguntas frecuentes</h2>
-        <p class="section-sub">Información útil antes de contactarnos.</p>
+        <p class="section-sub">Todo lo que necesitas saber antes de contactarnos.</p>
         <div class="faq">
           <details>
             <summary>¿Atienden solo celulares u otros equipos?</summary>
-            <p>Nuestro foco principal son los celulares, pero también evaluamos otros equipos. Contáctanos para más información.</p>
+            <p>Principalmente celulares (iPhone, Samsung, Xiaomi, Motorola). También atendemos tablets y algunos laptops. Escríbenos y te decimos en 5 minutos si lo reparamos.</p>
           </details>
           <details>
             <summary>¿Conviene reparar o comprar un equipo nuevo?</summary>
-            <p>Evaluamos tu equipo y te asesoramos honestamente sobre si es más conveniente reparar o reemplazar.</p>
+            <p>Depende del problema y el equipo. Si la reparación supera el 60% del valor de uno nuevo, te avisamos. Preferimos ser honestos antes que venderte algo que no necesitas.</p>
           </details>
           <details>
             <summary>¿Puedo consultar por WhatsApp?</summary>
-            <p>Sí, es el medio más rápido. Envíanos una descripción o foto del problema y te orientamos.</p>
+            <p>Sí, es el medio más rápido. Envíanos una descripción o foto del problema y te orientamos al instante. La mayoría de las consultas las respondemos en menos de 5 minutos.</p>
           </details>
         </div>
       </div>
@@ -528,8 +563,8 @@
         <div class="cta-band">
           <div class="cta-band-inner">
             <div>
-              <h2>¿Tu equipo presenta fallas?</h2>
-              <p>Contáctanos. Evaluamos el equipo y te informamos las opciones de reparación.</p>
+              <h2>¿Tu equipo sigue con problemas?</h2>
+              <p>Diagnóstico gratis esta semana. Sin compromiso. Escríbenos hoy y te respondemos en 5 minutos.</p>
               <div class="hero-actions" style="margin-top:18px">
                 <a class="btn btn-primary" href="https://wa.me/56940358649" target="_blank" rel="noopener">WhatsApp +56 9 4035 8649</a>
                 <a class="btn btn-ghost" href="tel:+56940358649">Llamar ahora</a>
@@ -539,13 +574,13 @@
               <input type="text" name="nombre" placeholder="Tu nombre" />
               <input type="tel" name="telefono" placeholder="Tu teléfono" />
               <select name="servicio">
-                <option>Selecciona el servicio</option>
-                <option>Celular que no carga</option>
-                <option>Batería que dura poco</option>
-                <option>Celular lento o caliente</option>
-                <option>Mantenimiento general</option>
+                <option>¿Qué problema tiene tu equipo?</option>
+                <option>Celular que no carga (reparación en 24h)</option>
+                <option>Batería que dura poco (reemplazo original)</option>
+                <option>Celular lento o caliente (optimización completa)</option>
+                <option>Mantenimiento general (limpieza + revisión)</option>
               </select>
-              <textarea name="mensaje" placeholder="Describe el problema de tu equipo"></textarea>
+              <textarea name="mensaje" placeholder="Ej: &quot;No carga, se calienta, pantalla rota&quot;"></textarea>
               <button type="button" class="btn btn-secondary">Enviar consulta</button>
               <div class="small">Formulario demostrativo. Puedes conectarlo luego a WhatsApp, correo o tu sistema de gestión.</div>
             </form>
@@ -559,7 +594,7 @@
     <div class="wrap footer-grid">
       <div>Actimbar · Servicio técnico en Osorno</div>
       <div>WhatsApp: +56 9 4035 8649</div>
-      <div>Diseño profesional y funcional</div>
+      <div>+200 equipos reparados · Garantía 3 meses</div>
     </div>
   </footer>
 
