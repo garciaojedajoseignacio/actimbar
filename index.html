@@ -7,6 +7,7 @@
   <meta name="description" content="Servicio técnico Actimbar en Osorno. Diagnóstico claro, atención rápida y soporte para celulares y equipos. Contáctanos por WhatsApp." />
   <style>
     :root{
+      /* Tema oscuro (default) */
       --bg:#0b1220;
       --card:#111a2e;
       --card2:#16233d;
@@ -22,7 +23,61 @@
       --shadow:0 20px 60px rgba(0,0,0,.28);
       --radius:24px;
       --max:1180px;
+      --topbar-bg: rgba(8,16,30,.72);
+      --hero-bg: linear-gradient(180deg, rgba(17,26,46,.94), rgba(17,26,46,.78));
+      --card-bg: linear-gradient(180deg, rgba(22,35,61,.9), rgba(17,26,46,.82));
+      --input-bg: rgba(255,255,255,.04);
+      --input-border: rgba(255,255,255,.12);
+      --input-placeholder: #9fb0d1;
+      --badge-bg: rgba(34,211,238,.12);
+      --badge-border: rgba(34,211,238,.22);
+      --badge-text: #bff7ff;
+      --trust-bg: rgba(255,255,255,.05);
+      --review-bg: rgba(255,255,255,.04);
+      --form-bg: rgba(8,16,30,.55);
+      --cta-bg: linear-gradient(135deg, rgba(37,99,235,.18), rgba(37,211,102,.14));
+      --icon-bg: rgba(37,99,235,.14);
+      --icon-text: #cfe2ff;
+      --step-bg: rgba(251,191,36,.16);
+      --step-text: #ffe4a1;
     }
+
+    /* Tema claro */
+    [data-theme="light"]{
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --card2:#f1f5f9;
+      --text:#0f172a;
+      --muted:#64748b;
+      --line:rgba(0,0,0,.08);
+      --blue:#2563eb;
+      --blue2:#1d4ed8;
+      --green:#25D366;
+      --green2:#128C7E;
+      --accent:#0891b2;
+      --gold:#f59e0b;
+      --shadow:0 20px 60px rgba(0,0,0,.08);
+      --radius:24px;
+      --max:1180px;
+      --topbar-bg: rgba(255,255,255,.85);
+      --hero-bg: linear-gradient(180deg, rgba(255,255,255,.95), rgba(248,250,252,.92));
+      --card-bg: linear-gradient(180deg, rgba(255,255,255,.95), rgba(241,245,249,.92));
+      --input-bg: rgba(0,0,0,.03);
+      --input-border: rgba(0,0,0,.12);
+      --input-placeholder: #94a3b8;
+      --badge-bg: rgba(8,144,163,.12);
+      --badge-border: rgba(8,144,163,.22);
+      --badge-text: #0e7490;
+      --trust-bg: rgba(0,0,0,.04);
+      --review-bg: rgba(0,0,0,.03);
+      --form-bg: rgba(241,245,249,.65);
+      --cta-bg: linear-gradient(135deg, rgba(37,99,235,.12), rgba(37,211,102,.10));
+      --icon-bg: rgba(37,99,235,.10);
+      --icon-text: #1e40af;
+      --step-bg: rgba(245,158,11,.16);
+      --step-text: #b45309;
+    }
+
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{
@@ -32,8 +87,13 @@
         radial-gradient(circle at top left, rgba(34,211,238,.14), transparent 30%),
         radial-gradient(circle at top right, rgba(37,99,235,.16), transparent 28%),
         linear-gradient(180deg, #08101e 0%, #0b1220 45%, #08101a 100%);
+      background:
+        radial-gradient(circle at top left, rgba(34,211,238,.08), transparent 30%),
+        radial-gradient(circle at top right, rgba(37,99,235,.10), transparent 28%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg) 100%);
       color:var(--text);
       line-height:1.5;
+      transition: background 0.3s ease, color 0.3s ease;
     }
     a{text-decoration:none;color:inherit}
     img{max-width:100%;display:block}
@@ -41,8 +101,9 @@
     .topbar{
       position:sticky; top:0; z-index:30;
       backdrop-filter: blur(16px);
-      background: rgba(8,16,30,.72);
+      background: var(--topbar-bg);
       border-bottom:1px solid var(--line);
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .topbar .inner{
       height:76px; display:flex; align-items:center; justify-content:space-between; gap:16px;
@@ -51,7 +112,7 @@
     .brand img{width:44px;height:44px;border-radius:12px;object-fit:cover;background:#fff}
     .brand span{font-size:1rem}
     .nav{display:flex;gap:18px;color:var(--muted);font-size:.95rem}
-    .nav a:hover{color:#fff}
+    .nav a:hover{color:var(--text)}
     .btn{
       display:inline-flex;align-items:center;justify-content:center;gap:10px;
       border:0;border-radius:999px;padding:14px 20px;font-weight:800;
@@ -63,7 +124,7 @@
     .btn-primary{background:linear-gradient(135deg,var(--green) 0%, var(--green2) 100%);color:#fff}
     .btn-secondary{background:linear-gradient(135deg,var(--blue) 0%, var(--blue2) 100%);color:#fff}
     .btn-ghost{
-      background:rgba(255,255,255,.06);color:#fff;border:1px solid var(--line);box-shadow:none;
+      background:var(--input-bg);color:var(--text);border:1px solid var(--line);box-shadow:none;
     }
 
     .hero{padding:42px 0 24px}
@@ -72,35 +133,39 @@
       min-height:560px;
     }
     .hero-copy{
-      background: linear-gradient(180deg, rgba(17,26,46,.94), rgba(17,26,46,.78));
+      background: var(--hero-bg);
       border:1px solid var(--line); border-radius: var(--radius); padding:34px; box-shadow: var(--shadow);
       display:flex; flex-direction:column; justify-content:center;
       position:relative; overflow:hidden;
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .badge{
       display:inline-flex; align-items:center; gap:8px;
       width:max-content; padding:8px 12px; border-radius:999px;
-      background:rgba(34,211,238,.12); color:#bff7ff; border:1px solid rgba(34,211,238,.22);
+      background:var(--badge-bg); color:var(--badge-text); border:1px solid var(--badge-border);
       font-size:.9rem; font-weight:700;
+      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
     }
     h1{
       font-size:clamp(2.15rem, 4vw, 4.7rem);
       line-height:1.02; margin:18px 0 14px; letter-spacing:-.03em;
       max-width:12ch;
     }
-    .lead{font-size:1.08rem;color:var(--muted);max-width:58ch;margin:0 0 22px}
+    .lead{font-size:1.08rem;color:var(--muted);max-width:58ch;margin:0 0 22px;transition: color 0.3s ease;}
     .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 18px}
     .trust-row{
       display:flex; flex-wrap:wrap; gap:10px; margin-top:8px;
     }
     .trust-pill{
-      background:rgba(255,255,255,.05); border:1px solid var(--line);
-      padding:10px 12px; border-radius:999px; color:#eaf2ff; font-size:.92rem;
+      background:var(--trust-bg); border:1px solid var(--line);
+      padding:10px 12px; border-radius:999px; color:var(--text); font-size:.92rem;
+      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
     }
     .hero-card{
-      background:linear-gradient(180deg, rgba(22,35,61,.95), rgba(17,26,46,.92));
+      background:var(--card-bg);
       border:1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
       overflow:hidden; display:flex; flex-direction:column;
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .hero-media{
       position:relative; min-height:320px;
@@ -116,11 +181,12 @@
       display:grid; grid-template-columns:repeat(3,1fr); gap:12px; padding:14px;
     }
     .stat{
-      background:rgba(255,255,255,.05); border:1px solid var(--line);
+      background:var(--trust-bg); border:1px solid var(--line);
       border-radius:18px; padding:16px;
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .stat strong{display:block;font-size:1.45rem}
-    .stat span{color:var(--muted);font-size:.92rem}
+    .stat span{color:var(--muted);font-size:.92rem;transition: color 0.3s ease;}
 
     .section{padding:22px 0}
     .section h2{
@@ -128,54 +194,60 @@
       margin:0 0 10px;
       letter-spacing:-.02em;
     }
-    .section p.section-sub{margin:0 0 18px;color:var(--muted);max-width:70ch}
+    .section p.section-sub{margin:0 0 18px;color:var(--muted);max-width:70ch;transition: color 0.3s ease;}
 
     .cards{
       display:grid; grid-template-columns:repeat(3,1fr); gap:16px;
     }
     .card{
-      background:linear-gradient(180deg, rgba(22,35,61,.9), rgba(17,26,46,.82));
+      background:var(--card-bg);
       border:1px solid var(--line); border-radius:22px; padding:22px; box-shadow: var(--shadow);
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .icon{
       width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
-      background:rgba(37,99,235,.14); color:#cfe2ff; font-size:1.4rem; margin-bottom:14px;
+      background:var(--icon-bg); color:var(--icon-text); font-size:1.4rem; margin-bottom:14px;
+      transition: background 0.3s ease, color 0.3s ease;
     }
     .card h3{margin:0 0 8px;font-size:1.1rem}
-    .card p{margin:0;color:var(--muted)}
+    .card p{margin:0;color:var(--muted);transition: color 0.3s ease;}
 
     .process{
       display:grid; grid-template-columns:repeat(3,1fr); gap:16px;
     }
     .step{
-      background:linear-gradient(180deg, rgba(22,35,61,.9), rgba(17,26,46,.82));
+      background:var(--card-bg);
       border:1px solid var(--line); border-radius:22px; padding:22px; position:relative;
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .step .num{
       width:38px;height:38px;border-radius:50%;
       display:grid;place-items:center;font-weight:800;
-      background:rgba(251,191,36,.16); color:#ffe4a1; margin-bottom:12px;
+      background:var(--step-bg); color:var(--step-text); margin-bottom:12px;
+      transition: background 0.3s ease, color 0.3s ease;
     }
     .step h3{margin:0 0 8px}
-    .step p{margin:0;color:var(--muted)}
+    .step p{margin:0;color:var(--muted);transition: color 0.3s ease;}
 
     .proof{
       display:grid; grid-template-columns:1fr 1fr; gap:16px;
       align-items:stretch;
     }
     .proof .left, .proof .right{
-      background:linear-gradient(180deg, rgba(22,35,61,.9), rgba(17,26,46,.82));
+      background:var(--card-bg);
       border:1px solid var(--line); border-radius:22px; padding:22px; box-shadow: var(--shadow);
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .reviews{
       display:grid; gap:14px;
     }
     .review{
-      padding:16px; border-radius:18px; background:rgba(255,255,255,.04); border:1px solid var(--line);
+      padding:16px; border-radius:18px; background:var(--review-bg); border:1px solid var(--line);
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .review .name{font-weight:800}
     .review .stars{color:var(--gold); margin:4px 0 8px}
-    .review p{margin:0;color:var(--muted)}
+    .review p{margin:0;color:var(--muted);transition: color 0.3s ease;}
     .map{
       border-radius:18px; overflow:hidden; min-height:340px; border:1px solid var(--line);
       background:
@@ -185,46 +257,52 @@
     }
     .map .pin{
       position:absolute; left:18px; bottom:18px;
-      background:rgba(8,16,30,.85); border:1px solid var(--line);
+      background:var(--topbar-bg); border:1px solid var(--line);
       border-radius:16px; padding:14px 16px; max-width:84%;
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .faq{
       display:grid; gap:12px;
     }
     details{
-      background:linear-gradient(180deg, rgba(22,35,61,.92), rgba(17,26,46,.84));
+      background:var(--card-bg);
       border:1px solid var(--line); border-radius:18px; padding:18px 20px;
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     summary{cursor:pointer;font-weight:800}
-    details p{color:var(--muted); margin:10px 0 0}
+    details p{color:var(--muted); margin:10px 0 0;transition: color 0.3s ease;}
 
     .cta-band{
       margin:24px 0 40px;
-      background:linear-gradient(135deg, rgba(37,99,235,.18), rgba(37,211,102,.14));
-      border:1px solid rgba(255,255,255,.12);
+      background:var(--cta-bg);
+      border:1px solid var(--line);
       border-radius:28px;
       padding:28px;
       box-shadow: var(--shadow);
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .cta-band-inner{
       display:grid; grid-template-columns:1.05fr .95fr; gap:18px; align-items:center;
     }
     .cta-band h2{margin:0 0 8px}
-    .cta-band p{margin:0;color:#dce7ff}
+    .cta-band p{margin:0;color:var(--text);transition: color 0.3s ease;}
     .form{
       display:grid; gap:10px;
-      background:rgba(8,16,30,.55); border:1px solid var(--line); padding:18px; border-radius:22px;
+      background:var(--form-bg); border:1px solid var(--line); padding:18px; border-radius:22px;
+      transition: background 0.3s ease, border-color 0.3s ease;
     }
     .form input, .form select, .form textarea{
-      width:100%; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.04);
-      color:#fff; border-radius:14px; padding:14px 14px; font:inherit;
+      width:100%; border:1px solid var(--input-border); background:var(--input-bg);
+      color:var(--text); border-radius:14px; padding:14px 14px; font:inherit;
       outline:none;
+      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
     }
     .form textarea{min-height:96px;resize:vertical}
-    .form input::placeholder, .form textarea::placeholder{color:#9fb0d1}
-    .form .small{font-size:.88rem;color:var(--muted)}
+    .form input::placeholder, .form textarea::placeholder{color:var(--input-placeholder);transition: color 0.3s ease;}
+    .form .small{font-size:.88rem;color:var(--muted);transition: color 0.3s ease;}
     .footer{
       padding:22px 0 100px; color:var(--muted); font-size:.95rem;
+      transition: color 0.3s ease;
     }
     .footer-grid{
       display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
@@ -237,6 +315,21 @@
       background:linear-gradient(135deg,var(--green) 0%, var(--green2) 100%);
       display:grid;place-items:center; box-shadow:0 14px 30px rgba(37,211,102,.35);
       font-size:1.75rem;
+    }
+
+    /* Botón toggle tema */
+    .theme-toggle{
+      width:44px;height:44px;border-radius:50%;
+      background:var(--input-bg);
+      border:1px solid var(--line);
+      display:grid;place-items:center;
+      cursor:pointer;
+      transition: all 0.3s ease;
+      font-size:1.25rem;
+    }
+    .theme-toggle:hover{
+      transform:scale(1.08);
+      background:var(--trust-bg);
     }
 
     @media (max-width: 920px){
@@ -271,7 +364,10 @@
         <a href="#opiniones">Opiniones</a>
         <a href="#contacto">Contacto</a>
       </div>
-      <a class="btn btn-primary" href="https://wa.me/56940358649" target="_blank" rel="noopener">WhatsApp</a>
+      <div style="display:flex;align-items:center;gap:12px">
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">🌙</button>
+        <a class="btn btn-primary" href="https://wa.me/56940358649" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
     </div>
   </div>
 
@@ -379,17 +475,17 @@
               <div class="review">
                 <div class="name">Cliente 1</div>
                 <div class="stars">★★★★★</div>
-                <p>“Me explicaron el problema de forma simple y rápida.”</p>
+                <p>"Me explicaron el problema de forma simple y rápida."</p>
               </div>
               <div class="review">
                 <div class="name">Cliente 2</div>
                 <div class="stars">★★★★★</div>
-                <p>“Muy buena atención y solución clara antes de reparar.”</p>
+                <p>"Muy buena atención y solución clara antes de reparar."</p>
               </div>
               <div class="review">
                 <div class="name">Cliente 3</div>
                 <div class="stars">★★★★★</div>
-                <p>“Se nota que saben lo que hacen y no te complican.”</p>
+                <p>"Se nota que saben lo que hacen y no te complican."</p>
               </div>
             </div>
           </div>
@@ -468,5 +564,44 @@
   </footer>
 
   <a class="floating-wa" href="https://wa.me/56940358649" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">💬</a>
+
+  <script>
+    // Toggle tema claro/oscuro
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    
+    // Verificar preferencia guardada o del sistema
+    const savedTheme = localStorage.getItem('theme');
+    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    
+    if (savedTheme === 'light') {
+      html.setAttribute('data-theme', 'light');
+      themeToggle.textContent = '☀️';
+    } else if (savedTheme === 'dark') {
+      html.setAttribute('data-theme', 'dark');
+      themeToggle.textContent = '🌙';
+    } else {
+      // Si no hay preferencia guardada, usar la del sistema
+      if (!systemPrefersDark) {
+        html.setAttribute('data-theme', 'light');
+        themeToggle.textContent = '☀️';
+      }
+    }
+    
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = html.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      
+      if (newTheme === 'light') {
+        html.setAttribute('data-theme', 'light');
+        themeToggle.textContent = '☀️';
+        localStorage.setItem('theme', 'light');
+      } else {
+        html.setAttribute('data-theme', 'dark');
+        themeToggle.textContent = '🌙';
+        localStorage.setItem('theme', 'dark');
+      }
+    });
+  </script>
 </body>
 </html>
