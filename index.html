@@ -352,6 +352,151 @@
       box-shadow: 0 18px 40px rgba(37,211,102,.45);
     }
 
+    /* ============================================
+       ANIMACIONES LIGERAS (SOLO CSS)
+       ============================================ */
+    
+    /* 1. Flecha tutorial del toggle */
+    .theme-toggle-wrapper {
+      position: relative;
+      display: inline-block;
+    }
+
+    .theme-toggle-tutorial {
+      position: absolute;
+      right: -10px;
+      top: -8px;
+      width: 22px;
+      height: 22px;
+      pointer-events: none;
+      opacity: 0;
+      animation: showTutorial 0.5s ease-out forwards;
+      animation-delay: 0.3s;
+      z-index: 50;
+    }
+
+    .theme-toggle-tutorial svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,.2));
+      animation: bounceArrow 1.5s ease-in-out infinite;
+    }
+
+    @keyframes showTutorial {
+      0% {
+        opacity: 0;
+        transform: scale(0.5) translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    @keyframes bounceArrow {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-4px);
+      }
+    }
+
+    .theme-toggle-tutorial.hide {
+      animation: hideTutorial 0.3s ease-in forwards;
+      animation-delay: 2.7s;
+    }
+
+    @keyframes hideTutorial {
+      0% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+    }
+
+    /* 2. Transición del ícono del toggle */
+    .theme-toggle .toggle-icon {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+
+    .theme-toggle .toggle-icon.spin {
+      transform: rotate(180deg);
+    }
+
+    /* 3. Badge "nuevo" en el toggle */
+    .theme-toggle .new-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      width: 10px;
+      height: 10px;
+      background: #ef4444;
+      border-radius: 50%;
+      opacity: 0;
+      animation: pulseBadge 2s ease-in-out infinite;
+      animation-delay: 0.5s;
+    }
+
+    @keyframes pulseBadge {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.7;
+        transform: scale(1.1);
+      }
+    }
+
+    /* 4. Tooltip del toggle */
+    .theme-toggle::after {
+      content: 'Cambiar tema';
+      position: absolute;
+      bottom: -28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(5px);
+      background: rgba(0,0,0,.8);
+      color: #fff;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .theme-toggle:hover::after {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      .theme-toggle::after {
+        display: none;
+      }
+    }
+
+    /* 5. Botón WhatsApp flotante con "respiración" */
+    @keyframes buttonBreathe {
+      0%, 100% {
+        box-shadow: 0 14px 30px rgba(37,211,102,.35);
+      }
+      50% {
+        box-shadow: 0 18px 40px rgba(37,211,102,.50);
+      }
+    }
+
+    .floating-wa {
+      animation: buttonBreathe 3s ease-in-out infinite;
+      animation-delay: 2s;
+    }
+
     /* Botón toggle tema */
     .theme-toggle{
       width:44px;height:44px;border-radius:50%;
@@ -361,6 +506,7 @@
       cursor:pointer;
       transition: all 0.3s ease;
       font-size:1.25rem;
+      position: relative;
     }
     .theme-toggle:hover{
       transform:scale(1.08);
@@ -400,7 +546,19 @@
         <a href="#contacto">Contacto</a>
       </div>
       <div style="display:flex;align-items:center;gap:12px">
-        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">🌙</button>
+        <div class="theme-toggle-wrapper" style="display:inline-block; position:relative;">
+          <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema" style="position:relative;">
+            <span class="toggle-icon">🌙</span>
+            <span class="new-badge" id="toggleBadge" style="display:none;"></span>
+          </button>
+          
+          <!-- Flecha tutorial (solo aparece una vez) -->
+          <div class="theme-toggle-tutorial" id="toggleTutorial">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 17L17 7M17 7H7M17 7V17" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
         <a class="btn btn-primary" href="https://wa.me/56940358649" target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>
@@ -604,20 +762,23 @@
     // Toggle tema claro/oscuro
     const themeToggle = document.getElementById('themeToggle');
     const html = document.documentElement;
+    const toggleIcon = themeToggle.querySelector('.toggle-icon');
+    const toggleTutorial = document.getElementById('toggleTutorial');
+    const toggleBadge = document.getElementById('toggleBadge');
     
     const savedTheme = localStorage.getItem('theme');
     const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
     
     if (savedTheme === 'light') {
       html.setAttribute('data-theme', 'light');
-      themeToggle.textContent = '☀️';
+      toggleIcon.textContent = '☀️';
     } else if (savedTheme === 'dark') {
       html.setAttribute('data-theme', 'dark');
-      themeToggle.textContent = '🌙';
+      toggleIcon.textContent = '🌙';
     } else {
       if (!systemPrefersDark) {
         html.setAttribute('data-theme', 'light');
-        themeToggle.textContent = '☀️';
+        toggleIcon.textContent = '☀️';
       }
     }
     
@@ -625,16 +786,40 @@
       const currentTheme = html.getAttribute('data-theme');
       const newTheme = currentTheme === 'light' ? 'dark' : 'light';
       
+      // Rotar ícono
+      toggleIcon.classList.add('spin');
+      setTimeout(() => toggleIcon.classList.remove('spin'), 300);
+      
       if (newTheme === 'light') {
         html.setAttribute('data-theme', 'light');
-        themeToggle.textContent = '☀️';
+        toggleIcon.textContent = '☀️';
         localStorage.setItem('theme', 'light');
       } else {
         html.setAttribute('data-theme', 'dark');
-        themeToggle.textContent = '🌙';
+        toggleIcon.textContent = '🌙';
         localStorage.setItem('theme', 'dark');
       }
     });
+
+    // ============================================
+    // TUTORIAL DEL TOGGLE (solo aparece una vez)
+    // ============================================
+    
+    // Mostrar tutorial solo si es la primera vez (usando sessionStorage)
+    if (!sessionStorage.getItem('tutorialShown')) {
+      // Mostrar badge y tutorial
+      toggleBadge.style.display = 'block';
+      toggleTutorial.classList.add('hide'); // Inicia la animación de desaparición
+      
+      // Ocultar completamente después de 3.5 segundos
+      setTimeout(() => {
+        if (toggleTutorial) toggleTutorial.style.display = 'none';
+        if (toggleBadge) toggleBadge.style.display = 'none';
+      }, 3500);
+      
+      // Marcar como mostrado
+      sessionStorage.setItem('tutorialShown', 'true');
+    }
   </script>
 </body>
 </html>
