@@ -113,6 +113,317 @@
     .brand span{font-size:1rem}
     .nav{display:flex;gap:18px;color:var(--muted);font-size:.95rem}
     .nav a:hover{color:var(--text)}
+    
+    /* ============================================
+       ANIMACIONES ÉPICAS DE NEUROMARKETING
+       ============================================ */
+    
+    /* 1. Fade-in scroll (elementos que aparecen al hacer scroll) */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    
+    .fade-in-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    /* Stagger delays para cards */
+    .cards .fade-in-up:nth-child(1) { transition-delay: 0.1s; }
+    .cards .fade-in-up:nth-child(2) { transition-delay: 0.2s; }
+    .cards .fade-in-up:nth-child(3) { transition-delay: 0.3s; }
+    
+    .process .fade-in-up:nth-child(1) { transition-delay: 0.1s; }
+    .process .fade-in-up:nth-child(2) { transition-delay: 0.2s; }
+    .process .fade-in-up:nth-child(3) { transition-delay: 0.3s; }
+    
+    .reviews .fade-in-up:nth-child(1) { transition-delay: 0.1s; }
+    .reviews .fade-in-up:nth-child(2) { transition-delay: 0.2s; }
+    .reviews .fade-in-up:nth-child(3) { transition-delay: 0.3s; }
+    
+    /* 2. Ripple effect en botones */
+    .btn {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(circle, rgba(255,255,255,.4) 0%, transparent 70%);
+      transform: scale(0);
+      opacity: 0;
+      transition: transform 0.4s ease-out, opacity 0.3s ease-out;
+    }
+    
+    .btn:active::after {
+      transform: scale(1.5);
+      opacity: 1;
+      transition: 0s;
+    }
+    
+    /* 3. Glow en hover de botones primarios */
+    .btn-primary:hover {
+      box-shadow: 0 6px 20px rgba(37,211,102,.50),
+                  0 0 40px rgba(37,211,102,.20);
+    }
+    
+    /* 4. Progress bar en badge */
+    .badge {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .badge::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--badge-text), transparent);
+      animation: progressFill 8s linear infinite;
+    }
+    
+    @keyframes progressFill {
+      0% { width: 0%; }
+      100% { width: 100%; }
+    }
+    
+    /* 5. Hover cards con flecha */
+    .card, .step {
+      position: relative;
+    }
+    
+    .card::after {
+      content: '→';
+      position: absolute;
+      top: 22px;
+      right: 22px;
+      font-size: 1.5rem;
+      opacity: 0;
+      transform: translateX(-10px);
+      transition: all 0.3s ease;
+    }
+    
+    .card:hover::after {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+    .card:hover .icon {
+      transform: scale(1.08) rotate(-5deg);
+      transition: transform 0.3s cubic-bezier(.34,1.56,.64,1);
+    }
+    
+    /* 6. Pulse en CTA principal del hero */
+    .hero .btn-primary {
+      animation: ctaPulse 2.5s ease-in-out infinite;
+    }
+    
+    @keyframes ctaPulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 4px 12px rgba(37,211,102,.35);
+      }
+      50% {
+        transform: scale(1.03);
+        box-shadow: 0 8px 24px rgba(37,211,102,.55),
+                    0 0 60px rgba(37,211,102,.25);
+      }
+    }
+    
+    /* 7. Glint effect en hero media */
+    .hero-media::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        105deg,
+        transparent 40%,
+        rgba(255,255,255,.08) 45%,
+        rgba(255,255,255,.12) 50%,
+        rgba(255,255,255,.08) 55%,
+        transparent 60%
+      );
+      transform: translateX(-100%) rotate(10deg);
+      animation: glint 6s ease-in-out infinite;
+      animation-delay: 2s;
+      pointer-events: none;
+    }
+    
+    @keyframes glint {
+      0%, 100% {
+        transform: translateX(-100%) rotate(10deg);
+      }
+      50% {
+        transform: translateX(100%) rotate(10deg);
+      }
+    }
+    
+    /* 8. Floating labels en formulario */
+    .form input:focus::placeholder,
+    .form textarea:focus::placeholder {
+      transform: translateY(-24px);
+      font-size: 0.75rem;
+      opacity: 0.7;
+      transition: all 0.2s ease;
+    }
+    
+    .form input,
+    .form textarea {
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    
+    /* ============================================
+       ANIMACIONES LIGERAS (SOLO CSS)
+       ============================================ */
+    
+    /* 1. Flecha tutorial del toggle */
+    .theme-toggle-wrapper {
+      position: relative;
+      display: inline-block;
+    }
+
+    .theme-toggle-tutorial {
+      position: absolute;
+      right: -10px;
+      top: -8px;
+      width: 22px;
+      height: 22px;
+      pointer-events: none;
+      opacity: 0;
+      animation: showTutorial 0.5s ease-out forwards;
+      animation-delay: 0.3s;
+      z-index: 50;
+    }
+
+    .theme-toggle-tutorial svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,.2));
+      animation: bounceArrow 1.5s ease-in-out infinite;
+    }
+
+    @keyframes showTutorial {
+      0% {
+        opacity: 0;
+        transform: scale(0.5) translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    @keyframes bounceArrow {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-4px);
+      }
+    }
+
+    .theme-toggle-tutorial.hide {
+      animation: hideTutorial 0.3s ease-in forwards;
+      animation-delay: 2.7s;
+    }
+
+    @keyframes hideTutorial {
+      0% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+    }
+
+    /* 2. Transición del ícono del toggle */
+    .theme-toggle .toggle-icon {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+
+    .theme-toggle .toggle-icon.spin {
+      transform: rotate(180deg);
+    }
+
+    /* 3. Badge "nuevo" en el toggle */
+    .theme-toggle .new-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      width: 10px;
+      height: 10px;
+      background: #ef4444;
+      border-radius: 50%;
+      opacity: 0;
+      animation: pulseBadge 2s ease-in-out infinite;
+      animation-delay: 0.5s;
+    }
+
+    @keyframes pulseBadge {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.7;
+        transform: scale(1.1);
+      }
+    }
+
+    /* 4. Tooltip del toggle */
+    .theme-toggle::after {
+      content: 'Cambiar tema';
+      position: absolute;
+      bottom: -28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(5px);
+      background: rgba(0,0,0,.8);
+      color: #fff;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .theme-toggle:hover::after {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      .theme-toggle::after {
+        display: none;
+      }
+    }
+
+    /* 5. Botón WhatsApp flotante con "respiración" */
+    @keyframes buttonBreathe {
+      0%, 100% {
+        box-shadow: 0 14px 30px rgba(37,211,102,.35);
+      }
+      50% {
+        box-shadow: 0 18px 40px rgba(37,211,102,.50);
+      }
+    }
+
+    .floating-wa {
+      animation: buttonBreathe 3s ease-in-out infinite;
+      animation-delay: 2s;
+    }
+
     .btn{
       display:inline-flex;align-items:center;justify-content:center;gap:10px;
       border:0;border-radius:999px;padding:14px 20px;font-weight:800;
@@ -163,7 +474,22 @@
       background:var(--trust-bg); border:1px solid var(--line);
       padding:10px 12px; border-radius:999px; color:var(--text); font-size:.92rem;
       transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+      opacity: 0;
+      transform: translateY(10px);
+      animation: trustPillFade 0.5s ease-out forwards;
     }
+    
+    .trust-pill:nth-child(1) { animation-delay: 0.4s; }
+    .trust-pill:nth-child(2) { animation-delay: 0.5s; }
+    .trust-pill:nth-child(3) { animation-delay: 0.6s; }
+    
+    @keyframes trustPillFade {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
     .hero-card{
       background:var(--card-bg);
       border:1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
@@ -352,151 +678,6 @@
       box-shadow: 0 18px 40px rgba(37,211,102,.45);
     }
 
-    /* ============================================
-       ANIMACIONES LIGERAS (SOLO CSS)
-       ============================================ */
-    
-    /* 1. Flecha tutorial del toggle */
-    .theme-toggle-wrapper {
-      position: relative;
-      display: inline-block;
-    }
-
-    .theme-toggle-tutorial {
-      position: absolute;
-      right: -10px;
-      top: -8px;
-      width: 22px;
-      height: 22px;
-      pointer-events: none;
-      opacity: 0;
-      animation: showTutorial 0.5s ease-out forwards;
-      animation-delay: 0.3s;
-      z-index: 50;
-    }
-
-    .theme-toggle-tutorial svg {
-      width: 100%;
-      height: 100%;
-      filter: drop-shadow(0 2px 4px rgba(0,0,0,.2));
-      animation: bounceArrow 1.5s ease-in-out infinite;
-    }
-
-    @keyframes showTutorial {
-      0% {
-        opacity: 0;
-        transform: scale(0.5) translateY(10px);
-      }
-      100% {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-      }
-    }
-
-    @keyframes bounceArrow {
-      0%, 100% {
-        transform: translateY(0);
-      }
-      50% {
-        transform: translateY(-4px);
-      }
-    }
-
-    .theme-toggle-tutorial.hide {
-      animation: hideTutorial 0.3s ease-in forwards;
-      animation-delay: 2.7s;
-    }
-
-    @keyframes hideTutorial {
-      0% {
-        opacity: 1;
-        transform: scale(1);
-      }
-      100% {
-        opacity: 0;
-        transform: scale(0.8);
-      }
-    }
-
-    /* 2. Transición del ícono del toggle */
-    .theme-toggle .toggle-icon {
-      display: inline-block;
-      transition: transform 0.3s ease;
-    }
-
-    .theme-toggle .toggle-icon.spin {
-      transform: rotate(180deg);
-    }
-
-    /* 3. Badge "nuevo" en el toggle */
-    .theme-toggle .new-badge {
-      position: absolute;
-      top: -4px;
-      right: -4px;
-      width: 10px;
-      height: 10px;
-      background: #ef4444;
-      border-radius: 50%;
-      opacity: 0;
-      animation: pulseBadge 2s ease-in-out infinite;
-      animation-delay: 0.5s;
-    }
-
-    @keyframes pulseBadge {
-      0%, 100% {
-        opacity: 1;
-        transform: scale(1);
-      }
-      50% {
-        opacity: 0.7;
-        transform: scale(1.1);
-      }
-    }
-
-    /* 4. Tooltip del toggle */
-    .theme-toggle::after {
-      content: 'Cambiar tema';
-      position: absolute;
-      bottom: -28px;
-      left: 50%;
-      transform: translateX(-50%) translateY(5px);
-      background: rgba(0,0,0,.8);
-      color: #fff;
-      padding: 4px 8px;
-      border-radius: 6px;
-      font-size: 0.75rem;
-      white-space: nowrap;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.2s ease, transform 0.2s ease;
-    }
-
-    .theme-toggle:hover::after {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    @media (max-width: 768px) {
-      .theme-toggle::after {
-        display: none;
-      }
-    }
-
-    /* 5. Botón WhatsApp flotante con "respiración" */
-    @keyframes buttonBreathe {
-      0%, 100% {
-        box-shadow: 0 14px 30px rgba(37,211,102,.35);
-      }
-      50% {
-        box-shadow: 0 18px 40px rgba(37,211,102,.50);
-      }
-    }
-
-    .floating-wa {
-      animation: buttonBreathe 3s ease-in-out infinite;
-      animation-delay: 2s;
-    }
-
     /* Botón toggle tema */
     .theme-toggle{
       width:44px;height:44px;border-radius:50%;
@@ -567,7 +748,7 @@
   <main>
     <section class="hero">
       <div class="wrap hero-grid">
-        <div class="hero-copy">
+        <div class="hero-copy fade-in-up">
           <div class="badge">Diagnóstico en 24h · Osorno</div>
           <h1>No compres uno nuevo. Lo reparamos.</h1>
           <p class="lead">
@@ -584,7 +765,7 @@
           </div>
         </div>
 
-        <div class="hero-card">
+        <div class="hero-card fade-in-up" style="transition-delay: 0.2s;">
           <div class="hero-media">
             <div class="overlay">
               <div class="badge" style="background:rgba(251,191,36,.12);border-color:rgba(251,191,36,.18);color:#ffe7a2;">Imagen referencial / apoyo visual</div>
@@ -593,15 +774,15 @@
           </div>
           <div class="stat-grid">
             <div class="stat">
-              <strong>+200</strong>
+              <strong data-target="200">+200</strong>
               <span>equipos reparados</span>
             </div>
             <div class="stat">
-              <strong>95%</strong>
+              <strong data-target="95">95%</strong>
               <span>diagnósticos en 24h</span>
             </div>
             <div class="stat">
-              <strong>3 meses</strong>
+              <strong data-target="3">3 meses</strong>
               <span>de garantía</span>
             </div>
           </div>
@@ -611,20 +792,20 @@
 
     <section class="section" id="servicios">
       <div class="wrap">
-        <h2>Nuestros servicios</h2>
-        <p class="section-sub">Reparaciones rápidas, precios transparentes y garantía en cada trabajo.</p>
-        <div class="cards">
-          <article class="card">
+        <h2 class="fade-in-up">Nuestros servicios</h2>
+        <p class="section-sub fade-in-up" style="transition-delay: 0.1s;">Reparaciones rápidas, precios transparentes y garantía en cada trabajo.</p>
+        <div class="cards" style="margin-top: 24px;">
+          <article class="card fade-in-up">
             <div class="icon">📱</div>
             <h3>Celulares</h3>
             <p>Batería que dura poco, carga lenta o se apaga solo. Lo dejamos como nuevo en 48h.</p>
           </article>
-          <article class="card">
+          <article class="card fade-in-up">
             <div class="icon">🛠️</div>
             <h3>Mantenimiento</h3>
             <p>Limpieza interna y revisión completa. Evita que un problema menor se transforme en uno caro.</p>
           </article>
-          <article class="card">
+          <article class="card fade-in-up">
             <div class="icon">⚡</div>
             <h3>Diagnóstico</h3>
             <p>Revisión completa sin costo. Te decimos qué tiene, cuánto cuesta y si vale la pena repararlo.</p>
@@ -635,20 +816,20 @@
 
     <section class="section" id="proceso">
       <div class="wrap">
-        <h2>Proceso de trabajo</h2>
-        <p class="section-sub">Reparamos tu equipo en 3 pasos simples, sin vueltas ni complicaciones.</p>
-        <div class="process">
-          <article class="step">
+        <h2 class="fade-in-up">Proceso de trabajo</h2>
+        <p class="section-sub fade-in-up" style="transition-delay: 0.1s;">Reparamos tu equipo en 3 pasos simples, sin vueltas ni complicaciones.</p>
+        <div class="process" style="margin-top: 24px;">
+          <article class="step fade-in-up">
             <div class="num">1</div>
             <h3>Escríbenos por WhatsApp</h3>
             <p>Respuesta en 5 minutos. Cuéntanos qué le pasa a tu equipo o envíanos una foto.</p>
           </article>
-          <article class="step">
+          <article class="step fade-in-up">
             <div class="num">2</div>
             <h3>Diagnóstico en 24h</h3>
             <p>Revisamos tu equipo y te enviamos el presupuesto sin cargo. Aprobado, lo reparamos.</p>
           </article>
-          <article class="step">
+          <article class="step fade-in-up">
             <div class="num">3</div>
             <h3>Reparación en 48h</h3>
             <p>Retiras tu equipo funcionando. 3 meses de garantía incluida. Sin sorpresas ni cargos ocultos.</p>
@@ -659,30 +840,30 @@
 
     <section class="section" id="opiniones">
       <div class="wrap">
-        <h2>Testimonios de clientes</h2>
-        <p class="section-sub">Clientes reales, problemas reales, soluciones reales.</p>
-        <div class="proof">
-          <div class="left">
+        <h2 class="fade-in-up">Testimonios de clientes</h2>
+        <p class="section-sub fade-in-up" style="transition-delay: 0.1s;">Clientes reales, problemas reales, soluciones reales.</p>
+        <div class="proof" style="margin-top: 24px;">
+          <div class="left fade-in-up">
             <h3 style="margin-top:0">Lo que dicen nuestros clientes</h3>
             <div class="reviews">
-              <div class="review">
+              <div class="review fade-in-up">
                 <div class="name">María P. · Samsung A52</div>
                 <div class="stars">★★★★★</div>
                 <p>"Mi celular no cargaba. En 2 horas me dijeron que era el puerto, no la batería. Me ahorré 40 lucas."</p>
               </div>
-              <div class="review">
+              <div class="review fade-in-up">
                 <div class="name">Carlos R. · iPhone 11</div>
                 <div class="stars">★★★★★</div>
                 <p>"Pensé que tenía que comprar uno nuevo. Lo repararon por 35 lucas. 3 meses de garantía. Recomendado."</p>
               </div>
-              <div class="review">
+              <div class="review fade-in-up">
                 <div class="name">Andrea S. · Xiaomi Redmi</div>
                 <div class="stars">★★★★★</div>
                 <p>"Rápido y transparente. Me mostraron la pieza dañada antes de cambiarla. Nunca me sentí estafada."</p>
               </div>
             </div>
           </div>
-          <div class="right">
+          <div class="right fade-in-up" style="transition-delay: 0.2s;">
             <h3 style="margin-top:0">Atención local</h3>
             <div class="map">
               <div class="pin">
@@ -697,18 +878,18 @@
 
     <section class="section" id="faq">
       <div class="wrap">
-        <h2>Preguntas frecuentes</h2>
-        <p class="section-sub">Todo lo que necesitas saber antes de contactarnos.</p>
-        <div class="faq">
-          <details>
+        <h2 class="fade-in-up">Preguntas frecuentes</h2>
+        <p class="section-sub fade-in-up" style="transition-delay: 0.1s;">Todo lo que necesitas saber antes de contactarnos.</p>
+        <div class="faq" style="margin-top: 24px;">
+          <details class="fade-in-up">
             <summary>¿Atienden solo celulares u otros equipos?</summary>
             <p>Principalmente celulares (iPhone, Samsung, Xiaomi, Motorola). También atendemos tablets y algunos laptops. Escríbenos y te decimos en 5 minutos si lo reparamos.</p>
           </details>
-          <details>
+          <details class="fade-in-up" style="transition-delay: 0.1s;">
             <summary>¿Conviene reparar o comprar un equipo nuevo?</summary>
             <p>Depende del problema y el equipo. Si la reparación supera el 60% del valor de uno nuevo, te avisamos. Preferimos ser honestos antes que venderte algo que no necesitas.</p>
           </details>
-          <details>
+          <details class="fade-in-up" style="transition-delay: 0.2s;">
             <summary>¿Puedo consultar por WhatsApp?</summary>
             <p>Sí, es el medio más rápido. Envíanos una descripción o foto del problema y te orientamos al instante. La mayoría de las consultas las respondemos en menos de 5 minutos.</p>
           </details>
@@ -718,7 +899,7 @@
 
     <section class="section" id="contacto">
       <div class="wrap">
-        <div class="cta-band">
+        <div class="cta-band fade-in-up">
           <div class="cta-band-inner">
             <div>
               <h2>¿Tu equipo sigue con problemas?</h2>
@@ -820,6 +1001,66 @@
       // Marcar como mostrado
       sessionStorage.setItem('tutorialShown', 'true');
     }
+
+    // ============================================
+    // ANIMACIONES DE NEUROMARKETING
+    // ============================================
+    
+    // 1. Intersection Observer para fade-in scroll
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target); // Solo una vez
+        }
+      });
+    }, observerOptions);
+
+    // Aplicar a todos los elementos con fade-in-up
+    document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+
+    // 2. Countup animation para estadísticas
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const stat = entry.target;
+          const target = parseInt(stat.getAttribute('data-target'));
+          if (!target) return;
+          
+          let current = 0;
+          const increment = target / 50;
+          const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+              if (target >= 100) {
+                stat.textContent = '+' + target;
+              } else if (stat.nextElementSibling && stat.nextElementSibling.textContent.includes('diagnósticos')) {
+                stat.textContent = target + '%';
+              } else {
+                stat.textContent = target;
+              }
+              clearInterval(timer);
+              statsObserver.unobserve(stat);
+            } else {
+              if (target >= 100) {
+                stat.textContent = '+' + Math.floor(current);
+              } else if (stat.nextElementSibling && stat.nextElementSibling.textContent.includes('diagnósticos')) {
+                stat.textContent = Math.floor(current) + '%';
+              } else {
+                stat.textContent = Math.floor(current);
+              }
+            }
+          }, 30);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.stat strong[data-target]').forEach(el => statsObserver.observe(el));
   </script>
 </body>
 </html>
