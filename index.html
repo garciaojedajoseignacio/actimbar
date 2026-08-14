@@ -947,6 +947,30 @@ body.actimbar-loading {
 .actimbar-letter:last-child {
   margin-right: 0;
 }
+
+
+.actimbar-title-line {
+  display: block;
+  white-space: nowrap;
+  line-height: 1.12;
+}
+
+.actimbar-word {
+  display: inline-block;
+  margin-right: .22em;
+}
+
+.actimbar-letter {
+  display: inline-block;
+  margin-right: .035em;
+}
+
+.actimbar-word:last-child,
+.actimbar-letter:last-child {
+  margin-right: 0;
+}
+
+
     
   </style>
 </head>
@@ -1017,7 +1041,10 @@ body.actimbar-loading {
       <div class="wrap hero-grid">
         <div class="hero-copy fade-in-up">
           <div class="badge">Diagnóstico en 24h · Osorno</div>
-          <h1>No compres uno nuevo. Lo reparamos.</h1>
+<h1>
+  <span>No compres uno nuevo.</span>
+  <span>Lo reparamos.</span>
+</h1>
           <p class="lead">
             El 87% de los equipos que recibimos se reparan, no se reemplazan. En Actimbar diagnosticamos en 24h, te explicamos sin tecnicismos y te damos el precio antes de empezar. Sin sorpresas.
           </p>
@@ -1245,25 +1272,27 @@ if (actimbarLogo) {
 
 
 
-    if (actimbarTitle) {
+if (actimbarTitle) {
   actimbarTitle.classList.add('actimbar-title');
 
-  const originalLines = Array.from(
+  const lines = Array.from(
     actimbarTitle.children
-  )
-  .filter(element => element.tagName === 'SPAN')
-  .map(element => element.textContent.trim());
+  ).filter(element => element.tagName === 'SPAN');
 
   actimbarTitle.textContent = '';
 
   let letterIndex = 0;
 
-  originalLines.forEach((lineText, lineIndex) => {
+  lines.forEach((lineText, lineIndex) => {
     const line = document.createElement('span');
 
     line.className = 'actimbar-title-line';
 
-    lineText.split(' ').forEach((wordText, wordIndex) => {
+    const words = lineText.textContent
+      .trim()
+      .split(/\s+/);
+
+    words.forEach((wordText, wordIndex) => {
       const word = document.createElement('span');
 
       word.className = 'actimbar-word';
@@ -1283,7 +1312,7 @@ if (actimbarLogo) {
 
       line.appendChild(word);
 
-      if (wordIndex < lineText.split(' ').length - 1) {
+      if (wordIndex < words.length - 1) {
         line.appendChild(
           document.createTextNode(' ')
         );
@@ -1292,7 +1321,7 @@ if (actimbarLogo) {
 
     actimbarTitle.appendChild(line);
 
-    if (lineIndex < originalLines.length - 1) {
+    if (lineIndex < lines.length - 1) {
       actimbarTitle.appendChild(
         document.createElement('br')
       );
@@ -1300,6 +1329,9 @@ if (actimbarLogo) {
   });
 }
 
+
+
+    
 function finishActimbarPreloader() {
   if (actimbarLoader) {
     actimbarLoader.classList.add('done');
