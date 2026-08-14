@@ -833,10 +833,10 @@ body.actimbar-loading {
 
 /* === ACTIMBAR: TÍTULO SALTARÍN === */
 
-.actimbar-title .actimbar-line {
-  display: inline-block;
+.actimbar-title-line {
+  display: block;
   white-space: nowrap;
-  vertical-align: bottom;
+  line-height: 1.12;
 }
 
 .actimbar-title .actimbar-letter{
@@ -923,7 +923,30 @@ body.actimbar-loading {
     will-change: auto;
   }
 }
+.actimbar-title-line {
+  display: block;
+  white-space: nowrap;
+  line-height: 1.12;
+}
 
+.actimbar-word {
+  display: inline-block;
+  margin-right: .22em;
+  white-space: nowrap;
+}
+
+.actimbar-word:last-child {
+  margin-right: 0;
+}
+
+.actimbar-letter {
+  display: inline-block;
+  margin-right: .035em;
+}
+
+.actimbar-letter:last-child {
+  margin-right: 0;
+}
     
   </style>
 </head>
@@ -1218,36 +1241,63 @@ if (actimbarLogo) {
   }).join('');
 }
 
-if (actimbarTitle) {
+
+
+
+
+    if (actimbarTitle) {
   actimbarTitle.classList.add('actimbar-title');
 
-  const titleText =
-    actimbarTitle.textContent.trim();
+  const originalLines = Array.from(
+    actimbarTitle.children
+  )
+  .filter(element => element.tagName === 'SPAN')
+  .map(element => element.textContent.trim());
 
   actimbarTitle.textContent = '';
 
-  const line =
-    document.createElement('span');
+  let letterIndex = 0;
 
-  line.className = 'actimbar-line';
+  originalLines.forEach((lineText, lineIndex) => {
+    const line = document.createElement('span');
 
-  [...titleText].forEach((character, index) => {
-    const letter =
-      document.createElement('span');
+    line.className = 'actimbar-title-line';
 
-    letter.className =
-      'actimbar-letter';
+    lineText.split(' ').forEach((wordText, wordIndex) => {
+      const word = document.createElement('span');
 
-    letter.style.setProperty(
-      '--title-i',
-      index
-    );
+      word.className = 'actimbar-word';
 
-    letter.textContent = character;
-    line.appendChild(letter);
+      [...wordText].forEach(character => {
+        const letter = document.createElement('span');
+
+        letter.className = 'actimbar-letter';
+        letter.style.setProperty(
+          '--title-i',
+          letterIndex++
+        );
+        letter.textContent = character;
+
+        word.appendChild(letter);
+      });
+
+      line.appendChild(word);
+
+      if (wordIndex < lineText.split(' ').length - 1) {
+        line.appendChild(
+          document.createTextNode(' ')
+        );
+      }
+    });
+
+    actimbarTitle.appendChild(line);
+
+    if (lineIndex < originalLines.length - 1) {
+      actimbarTitle.appendChild(
+        document.createElement('br')
+      );
+    }
   });
-
-  actimbarTitle.appendChild(line);
 }
 
 function finishActimbarPreloader() {
