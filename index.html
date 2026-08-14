@@ -711,9 +711,248 @@
       .btn{width:100%}
       .hero-actions{flex-direction:column}
     }
+
+/* === ACTIMBAR: PRELOADER TECNOLÓGICO === */
+
+body.actimbar-loading {
+  overflow: hidden;
+}
+
+.actimbar-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  color: var(--text);
+  transition:
+    opacity .55s cubic-bezier(.22,1,.36,1),
+    visibility .55s cubic-bezier(.22,1,.36,1);
+}
+
+.actimbar-preloader.done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.actimbar-preloader-panels {
+  position: absolute;
+  inset: 0;
+  display: flex;
+}
+
+.actimbar-preloader-panel {
+  flex: 1;
+  background: var(--bg);
+  transform: translateY(0);
+  transition: transform .82s cubic-bezier(.22,1,.36,1);
+}
+
+.actimbar-preloader-panel:nth-child(2) {
+  transition-delay: 70ms;
+}
+
+.actimbar-preloader-panel:nth-child(3) {
+  transition-delay: 140ms;
+}
+
+.actimbar-preloader-panel:nth-child(4) {
+  transition-delay: 210ms;
+}
+
+.actimbar-preloader-panel:nth-child(5) {
+  transition-delay: 280ms;
+}
+
+.actimbar-preloader.done
+.actimbar-preloader-panel {
+  transform: translateY(-101%);
+}
+
+.actimbar-preloader-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: var(--text);
+}
+
+.actimbar-preloader-logo {
+  font-size: clamp(2.4rem, 8vw, 5.5rem);
+  font-weight: 800;
+  letter-spacing: -.06em;
+}
+
+.actimbar-preloader-logo span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(16px) scale(.92);
+  filter: blur(10px);
+  animation:
+    actimbar-pre-letter .6s cubic-bezier(.22,1,.36,1) forwards;
+  animation-delay: calc(var(--pre-i) * 55ms);
+}
+
+@keyframes actimbar-pre-letter {
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+.actimbar-preloader-bar {
+  width: min(300px, 70vw);
+  height: 4px;
+  margin: 22px auto 0;
+  border-radius: 99px;
+  overflow: hidden;
+  background: rgba(127,127,127,.20);
+}
+
+.actimbar-preloader-bar i {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--accent),
+    var(--blue),
+    var(--green)
+  );
+  animation:
+    actimbar-pre-progress 1.35s cubic-bezier(.22,1,.36,1) forwards;
+}
+
+@keyframes actimbar-pre-progress {
+  to {
+    width: 100%;
+  }
+}
+
+/* === ACTIMBAR: TÍTULO SALTARÍN === */
+
+.actimbar-title .actimbar-line {
+  display: inline-block;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+.actimbar-title .actimbar-letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(72px) rotate(-12deg) scale(.74);
+  transform-origin: center bottom;
+  will-change: transform, opacity;
+  margin-right: .025em;
+}
+
+.actimbar-title .actimbar-letter:last-child {
+  margin-right: 0;
+}
+
+.actimbar-title.actimbar-title-visible
+.actimbar-letter {
+  opacity: 1;
+  animation:
+    actimbar-letter-pop .9s cubic-bezier(.22,1,.36,1) forwards,
+    actimbar-letter-bounce 1.65s
+      cubic-bezier(.34,1.56,.64,1)
+      calc(var(--title-i) * 32ms + .7s)
+      1 both;
+}
+
+@keyframes actimbar-letter-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(72px) rotate(-12deg) scale(.74);
+  }
+
+  55% {
+    opacity: 1;
+    transform: translateY(-14px) rotate(8deg) scale(1.1);
+  }
+
+  78% {
+    transform: translateY(6px) rotate(-4deg) scale(.97);
+  }
+
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes actimbar-letter-bounce {
+  0%, 100% {
+    transform: none;
+  }
+
+  25% {
+    transform: translateY(-7px) rotate(-3deg) scale(1.03);
+  }
+
+  50% {
+    transform: translateY(2px) rotate(2deg) scale(.98);
+  }
+
+  75% {
+    transform: translateY(-3px) rotate(-1deg) scale(1.01);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .actimbar-preloader {
+    display: none;
+  }
+
+  body.actimbar-loading {
+    overflow: auto;
+  }
+
+  .actimbar-title .actimbar-letter {
+    opacity: 1;
+    transform: none;
+    animation: none;
+    will-change: auto;
+  }
+}
+
+    
   </style>
 </head>
 <body>
+
+
+
+
+  <div
+  class="actimbar-preloader"
+  id="actimbar-preloader"
+  aria-label="Cargando Actimbar"
+>
+  <div class="actimbar-preloader-panels">
+    <span class="actimbar-preloader-panel"></span>
+    <span class="actimbar-preloader-panel"></span>
+    <span class="actimbar-preloader-panel"></span>
+    <span class="actimbar-preloader-panel"></span>
+    <span class="actimbar-preloader-panel"></span>
+  </div>
+
+  <div class="actimbar-preloader-content">
+    <div
+      class="actimbar-preloader-logo"
+      id="actimbar-preloader-logo"
+    >
+      Actimbar
+    </div>
+
+    <div class="actimbar-preloader-bar">
+      <i></i>
+    </div>
+  </div>
+</div>
   <div class="topbar">
     <div class="wrap inner">
       <div class="brand">
@@ -940,6 +1179,106 @@
   <a class="floating-wa" href="https://wa.me/56940358649" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">💬</a>
 
   <script>
+
+
+  // ============================================
+// PRELOADER Y TÍTULO ANIMADO DE ACTIMBAR
+// ============================================
+
+document.body.classList.add('actimbar-loading');
+
+const actimbarLoader =
+  document.getElementById('actimbar-preloader');
+
+const actimbarLogo =
+  document.getElementById('actimbar-preloader-logo');
+
+const actimbarTitle =
+  document.querySelector('.hero h1');
+
+const actimbarReduced =
+  window.matchMedia(
+    '(prefers-reduced-motion: reduce)'
+  ).matches;
+
+if (actimbarLogo) {
+  actimbarLogo.innerHTML = [
+    ...actimbarLogo.textContent
+  ].map((char, index) => {
+    return `
+      <span style="--pre-i:${index}">
+        ${char === ' ' ? '&nbsp;' : char}
+      </span>
+    `;
+  }).join('');
+}
+
+if (actimbarTitle) {
+  actimbarTitle.classList.add('actimbar-title');
+
+  const titleText =
+    actimbarTitle.textContent.trim();
+
+  actimbarTitle.textContent = '';
+
+  const line =
+    document.createElement('span');
+
+  line.className = 'actimbar-line';
+
+  [...titleText].forEach((character, index) => {
+    const letter =
+      document.createElement('span');
+
+    letter.className =
+      'actimbar-letter';
+
+    letter.style.setProperty(
+      '--title-i',
+      index
+    );
+
+    letter.textContent = character;
+    line.appendChild(letter);
+  });
+
+  actimbarTitle.appendChild(line);
+}
+
+function finishActimbarPreloader() {
+  if (actimbarLoader) {
+    actimbarLoader.classList.add('done');
+  }
+
+  document.body.classList.remove(
+    'actimbar-loading'
+  );
+
+  if (actimbarTitle) {
+    actimbarTitle.classList.add(
+      'actimbar-title-visible'
+    );
+  }
+}
+
+if (actimbarReduced) {
+  finishActimbarPreloader();
+} else {
+  window.addEventListener('load', () => {
+    setTimeout(
+      finishActimbarPreloader,
+      1350
+    );
+  });
+
+  setTimeout(
+    finishActimbarPreloader,
+    3000
+  );
+}
+
+
+    
     // Toggle tema claro/oscuro
     const themeToggle = document.getElementById('themeToggle');
     const html = document.documentElement;
