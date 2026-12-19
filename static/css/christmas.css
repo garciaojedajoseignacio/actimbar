@@ -1,0 +1,45 @@
+/* ==========================================================================
+   Actimbar SpA - Tema Navideño Temporal
+   Solo el gorrito sobre la cabeza del mapache, más un acento muy sobrio.
+   Sin franja roja-verde ni nieve.
+   ========================================================================== */
+
+.christmas-banner { display: none !important; }
+
+#snow-canvas { display: none !important; }
+
+html[data-christmas="on"] .topbar {
+  border-bottom-color: rgba(212, 175, 106, 0.38);
+}
+
+/* Gorrito independiente sobre la cabeza del mapache grande (derecha de la A).
+   logo.png 541x461.
+   Oreja izquierda cima ~ (388, 87), oreja derecha cima ~ (456, 94).
+   Coronilla entre orejas ~ y=104. Centro de la cabeza x=422.
+   El ala se apoya en la coronilla, sin bajar a la cara ni al ojo. */
+.christmas-hat {
+  display: none;
+  position: absolute;
+  left: 71.22%;
+  top: 26.60%;
+  width: 20%;
+  height: auto;
+  aspect-ratio: 44 / 32;
+  pointer-events: none;
+  z-index: 5;
+  transform: translate(-50%, -94%) rotate(14deg);
+  transform-origin: 50% 100%;
+  filter: drop-shadow(0 0.6px 0.6px rgba(0, 0, 0, 0.35));
+}
+
+html[data-christmas="on"] .christmas-hat {
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .christmas-hat {
+    left: 72.52%;
+    top: 25.40%;
+    width: 21%;
+  }
+}
