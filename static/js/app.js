@@ -7,11 +7,12 @@
  * Mientras esté vacía, no se muestra carrito ni pago: cada repuesto
  * se consulta o reserva por WhatsApp.
  */
-window.ACTIMBAR_API_BASE = "";
+window.ACTIMBAR_API_BASE = "https://api.actimbar.deosorno.cl";
+window.ACTIMBAR_CHECKOUT_ENABLED = false;
 
 (function () {
   const API_BASE = String(window.ACTIMBAR_API_BASE || "").replace(/\/$/, "");
-  const cartEnabled = API_BASE.length > 0;
+  const cartEnabled = Boolean(window.ACTIMBAR_CHECKOUT_ENABLED) && API_BASE.length > 0;
   const CLP = new Intl.NumberFormat("es-CL", { style: "currency", currency: "CLP", maximumFractionDigits: 0 });
   const WA = "https://wa.me/56940358649";
 
@@ -236,7 +237,7 @@ window.ACTIMBAR_API_BASE = "";
   }
 
   async function refreshCatalog() {
-    if (!cartEnabled) return;
+    if (!API_BASE) return;
     try {
       const r = await fetch(API_BASE + "/api/catalog");
       const d = await r.json();
