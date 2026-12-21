@@ -1,8 +1,18 @@
 (() => {
   "use strict";
 
-  const IS_STATIC = Boolean(window.__STATIC_PAGES__);
-  const STATIC_PREFIX = IS_STATIC ? "./static" : "/static";
+  function detectStaticMode() {
+    if (window.__STATIC_PAGES__ === true) return true;
+    const meta = document.querySelector('meta[name="visor-mode"]');
+    if (meta && String(meta.getAttribute("content") || "").toLowerCase() === "static") return true;
+    const host = ((window.location && window.location.hostname) || "").toLowerCase();
+    if (host.endsWith(".github.io") || host === "actimbar.deosorno.cl") return true;
+    if (window.location && window.location.protocol === "file:") return true;
+    return false;
+  }
+
+  let IS_STATIC = detectStaticMode();
+  const staticPrefix = () => (IS_STATIC ? "./static" : "/static");
 
   const state = {
     missionId: "inspiration4",
@@ -47,13 +57,48 @@
     });
   }
 
+  function applyStaticUiState() {
+    const btn = $("#btn-run-sim");
+    const msg = $("#sim-status-msg");
+    if (IS_STATIC) {
+      if (btn) {
+        btn.disabled = true;
+        btn.title = T("sim_static_warn");
+      }
+      if (msg) msg.textContent = T("sim_static_base");
+    } else if (btn && !btn.dataset.running) {
+      btn.disabled = false;
+      btn.title = "";
+    }
+  }
+
+  async function fetchApiJson(dynamicUrl, staticUrl) {
+    if (IS_STATIC) {
+      const res = await fetch(staticUrl);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return await res.json();
+    }
+    const res = await fetch(dynamicUrl);
+    if (res.status === 404) {
+      const fallback = await fetch(staticUrl);
+      if (fallback.ok) {
+        IS_STATIC = true;
+        applyStaticUiState();
+        return await fallback.json();
+      }
+    }
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return await res.json();
+  }
+
   async function ensure3DScripts() {
     if (state.scripts3dLoaded) return;
-    await loadScript(STATIC_PREFIX + "/vendor/three.min.js");
-    await loadScript(STATIC_PREFIX + "/vendor/OrbitControls.js");
-    await loadScript(STATIC_PREFIX + "/js/glpolicy.js");
-    await loadScript(STATIC_PREFIX + "/js/space3d.js");
-    await loadScript(STATIC_PREFIX + "/js/genome3d.js");
+    const p = staticPrefix();
+    await loadScript(p + "/vendor/three.min.js");
+    await loadScript(p + "/vendor/OrbitControls.js");
+    await loadScript(p + "/js/glpolicy.js");
+    await loadScript(p + "/js/space3d.js");
+    await loadScript(p + "/js/genome3d.js");
     state.scripts3dLoaded = true;
   }
 
@@ -64,15 +109,14 @@
     document.querySelectorAll(".segmented__btn").forEach((btn) => {
       btn.classList.toggle("is-active", btn.dataset.mission === missionId);
     });
-    const url = IS_STATIC
-      ? "./api/perfil_" + encodeURIComponent(missionId) + ".json"
-      : "/api/perfil/" + encodeURIComponent(missionId);
-    const res = await fetch(url);
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    state.payload = await res.json();
+    state.payload = await fetchApiJson(
+      "/api/perfil/" + encodeURIComponent(missionId),
+      "./api/perfil_" + encodeURIComponent(missionId) + ".json"
+    );
     syncParamsToUI(state.payload.baseline_params);
     setParamBadge(T("params_base_badge"), "badge--info");
     $("#sim-status-msg").textContent = IS_STATIC ? T("sim_static_base") : "";
+    applyStaticUiState();
     renderAll();
     if (state.vista3dActive) {
       await renderVista3DForMission(missionId);
@@ -122,6 +166,7 @@
       return;
     }
     const btn = $("#btn-run-sim");
+    btn.dataset.running = "1";
     btn.disabled = true;
     msg.textContent = T("sim_running");
     try {
@@ -140,7 +185,8 @@
     } catch (err) {
       msg.textContent = "Error: " + err.message;
     } finally {
-      btn.disabled = false;
+      delete btn.dataset.running;
+      btn.disabled = IS_STATIC;
     }
   }
 
@@ -157,6 +203,7 @@
     renderCytokines(d);
     // Refresh dynamic buttons/badges for active language
     $("#btn-toggle-3d").textContent = state.vista3dActive ? T("btn_3d_off") : T("btn_3d_on");
+    applyStaticUiState();
     if (state.dirtyParams) setParamBadge(T("params_dirty_badge"), "badge--warn");
     else if (d.is_custom_scenario) setParamBadge(T("params_custom_badge"), "badge--warn");
     else setParamBadge(T("params_base_badge"), "badge--info");
@@ -379,12 +426,10 @@
 
   async function renderVista3DForMission(missionId) {
     if (!state.vista3dData[missionId]) {
-      const url = IS_STATIC
-        ? "./api/vista3d_" + encodeURIComponent(missionId) + ".json"
-        : "/api/vista3d/" + encodeURIComponent(missionId);
-      const res = await fetch(url);
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      state.vista3dData[missionId] = await res.json();
+      state.vista3dData[missionId] = await fetchApiJson(
+        "/api/vista3d/" + encodeURIComponent(missionId),
+        "./api/vista3d_" + encodeURIComponent(missionId) + ".json"
+      );
     }
     const v3 = state.vista3dData[missionId];
     const isLeo = v3.orbit_type === "LEO";
@@ -642,11 +687,10 @@
     $("#doc-modal-body").innerHTML = "<p class='muted'>" + esc(T("doc_loading")) + "</p>";
     modal.classList.remove("hidden");
     try {
-      const url = IS_STATIC
-        ? "./api/docs_" + encodeURIComponent(key) + ".json"
-        : "/api/docs/" + encodeURIComponent(key);
-      const res = await fetch(url);
-      const data = await res.json();
+      const data = await fetchApiJson(
+        "/api/docs/" + encodeURIComponent(key),
+        "./api/docs_" + encodeURIComponent(key) + ".json"
+      );
       $("#doc-modal-title").textContent = data.title || key;
       $("#doc-modal-path").textContent = data.filename || "";
       $("#doc-modal-body").innerHTML = "<pre>" + esc(data.markdown || "") + "</pre>";
@@ -673,6 +717,7 @@
       window.I18N.applyDom();
       window.I18N.onChange(() => renderAll());
     }
+    applyStaticUiState();
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         if (window.I18N) window.I18N.setLang(btn.dataset.lang);
