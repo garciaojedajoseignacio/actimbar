@@ -1,6 +1,9 @@
 (() => {
   "use strict";
 
+  const IS_STATIC = Boolean(window.__STATIC_PAGES__);
+  const STATIC_PREFIX = IS_STATIC ? "./static" : "/static";
+
   const state = {
     missionId: "inspiration4",
     payload: null,
@@ -14,9 +17,11 @@
     genomeInited: false,
     playTimer: null,
     playIdx: 0,
+    lastGeneItem: null,
   };
 
   const $ = (sel) => document.querySelector(sel);
+  const T = (k) => (window.I18N ? window.I18N.t(k) : k);
 
   function esc(str) {
     return String(str ?? "")
@@ -37,18 +42,18 @@
       const s = document.createElement("script");
       s.src = src;
       s.onload = () => resolve();
-      s.onerror = () => reject(new Error("No se pudo cargar " + src));
+      s.onerror = () => reject(new Error("Failed to load " + src));
       document.head.appendChild(s);
     });
   }
 
   async function ensure3DScripts() {
     if (state.scripts3dLoaded) return;
-    await loadScript("./static/vendor/three.min.js");
-    await loadScript("./static/vendor/OrbitControls.js");
-    await loadScript("./static/js/glpolicy.js");
-    await loadScript("./static/js/space3d.js");
-    await loadScript("./static/js/genome3d.js");
+    await loadScript(STATIC_PREFIX + "/vendor/three.min.js");
+    await loadScript(STATIC_PREFIX + "/vendor/OrbitControls.js");
+    await loadScript(STATIC_PREFIX + "/js/glpolicy.js");
+    await loadScript(STATIC_PREFIX + "/js/space3d.js");
+    await loadScript(STATIC_PREFIX + "/js/genome3d.js");
     state.scripts3dLoaded = true;
   }
 
@@ -59,12 +64,15 @@
     document.querySelectorAll(".segmented__btn").forEach((btn) => {
       btn.classList.toggle("is-active", btn.dataset.mission === missionId);
     });
-    const res = await fetch("./api/perfil_" + encodeURIComponent(missionId) + ".json");
+    const url = IS_STATIC
+      ? "./api/perfil_" + encodeURIComponent(missionId) + ".json"
+      : "/api/perfil/" + encodeURIComponent(missionId);
+    const res = await fetch(url);
     if (!res.ok) throw new Error("HTTP " + res.status);
     state.payload = await res.json();
     syncParamsToUI(state.payload.baseline_params);
-    setParamBadge("Linea base verificada", "badge--info");
-    $("#sim-status-msg").textContent = "Modo publico estatico (GitHub Pages): perfiles de linea base verificados.";
+    setParamBadge(T("params_base_badge"), "badge--info");
+    $("#sim-status-msg").textContent = IS_STATIC ? T("sim_static_base") : "";
     renderAll();
     if (state.vista3dActive) {
       await renderVista3DForMission(missionId);
@@ -109,8 +117,30 @@
 
   async function runCustomScenario() {
     const msg = $("#sim-status-msg");
-    if (msg) {
-      msg.textContent = "Modo publico estatico (GitHub Pages): el recalculo con sliders requiere el servidor Python local/VPN.";
+    if (IS_STATIC) {
+      msg.textContent = T("sim_static_warn");
+      return;
+    }
+    const btn = $("#btn-run-sim");
+    btn.disabled = true;
+    msg.textContent = T("sim_running");
+    try {
+      const res = await fetch("/api/simular", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(readParamsFromUI()),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "HTTP " + res.status);
+      state.payload = data;
+      state.dirtyParams = false;
+      setParamBadge(T("params_custom_badge"), "badge--warn");
+      msg.textContent = T("sim_done");
+      renderAll();
+    } catch (err) {
+      msg.textContent = "Error: " + err.message;
+    } finally {
+      btn.disabled = false;
     }
   }
 
@@ -125,65 +155,89 @@
     renderModulesCards(d);
     renderMarkersSection(d);
     renderCytokines(d);
+    // Refresh dynamic buttons/badges for active language
+    $("#btn-toggle-3d").textContent = state.vista3dActive ? T("btn_3d_off") : T("btn_3d_on");
+    if (state.dirtyParams) setParamBadge(T("params_dirty_badge"), "badge--warn");
+    else if (d.is_custom_scenario) setParamBadge(T("params_custom_badge"), "badge--warn");
+    else setParamBadge(T("params_base_badge"), "badge--info");
+    if (state.vista3dActive && state.vista3dData[state.missionId]) {
+      const isLeo = state.vista3dData[state.missionId].orbit_type === "LEO";
+      $("#space3d-title").textContent = isLeo ? T("v3d_space_i4") : T("v3d_space_a2");
+      $("#s3d-play").textContent = state.playTimer ? T("v3d_pause") : T("v3d_play");
+      if (state.lastGeneItem) {
+        renderGeneDetail(state.lastGeneItem, state.vista3dData[state.missionId].genome.linc03112);
+      }
+    }
   }
 
   function renderStatusAndEpistemic(d) {
     const pill = $("#mission-status-pill");
-    const scenTag = d.is_custom_scenario ? ' <span class="badge badge--warn">ESCENARIO HIPOTETICO</span>' : "";
+    const scenTag = d.is_custom_scenario ? ' <span class="badge badge--warn">' + esc(T("pill_custom")) + "</span>" : "";
     if (d.epistemic.observed_data_available) {
       pill.innerHTML =
-        '<span class="badge badge--ok">Validacion direccional: ' +
-        d.validation_summary.n_direction_matches +
-        "/" +
-        d.validation_summary.n_markers_total +
-        " marcadores · 4/4 citocinas OSD-575</span>" + scenTag;
+        '<span class="badge badge--ok">' + esc(T("pill_val_prefix")) + " " +
+        d.validation_summary.n_direction_matches + "/" + d.validation_summary.n_markers_total + " " +
+        esc(T("pill_val_suffix")) + "</span>" + scenTag;
     } else {
       pill.innerHTML =
-        '<span class="badge badge--warn">Exploratorio forward-only · Sin datos observados (chip AVATAR no disponible)</span>' + scenTag;
+        '<span class="badge badge--warn">' + esc(T("pill_a2")) + "</span>" + scenTag;
     }
 
     const box = $("#epistemic-details");
-    const warns = (d.epistemic.warnings || []).map((w) => "<li>" + esc(w) + "</li>").join("");
+    const srcText = d.mission_id === "inspiration4" ? T("epi_i4_src") : T("epi_a2_src");
+    const baseWarns = d.mission_id === "inspiration4" ? T("epi_i4_warns") : T("epi_a2_warns");
+    const warnsArr = Array.isArray(baseWarns) ? [...baseWarns] : (d.epistemic.warnings || []);
+    if (d.is_custom_scenario && d.scenario_params) {
+      const sp = d.scenario_params;
+      warnsArr.unshift(
+        T("pill_custom") + ": Phi=" + sp.phi_mv + " MV, scale=" + sp.dose_scale +
+        "x, alpha=" + sp.alpha_complex + ", mu_g=" + sp.mu_g + ", G0/G1=" + sp.g0_g1 + ", shield=" + sp.shielding_factor + "x."
+      );
+    }
+    const warnsHtml = warnsArr.map((w) => "<li>" + esc(w) + "</li>").join("");
     box.innerHTML =
       '<div class="epistemic-box__head">' +
-        '<div><strong>Estado epistemico del perfil:</strong> ' + esc(d.epistemic.observed_data_source) + "</div>" +
+        '<div><strong>' + esc(T("epi_head")) + "</strong> " + esc(srcText) + "</div>" +
         "<code>" + esc(d.epistemic.label) + "</code>" +
       "</div>" +
-      '<ul class="epistemic-list">' + warns + "</ul>";
+      '<ul class="epistemic-list">' + warnsHtml + "</ul>";
   }
 
   function renderKpis(d) {
     const m = d.mission;
+    const phiNote = d.is_custom_scenario
+      ? T("kpi_phi_custom")
+      : (d.mission_id === "inspiration4" ? T("kpi_phi_i4") : T("kpi_phi_a2"));
     const items = [
       {
-        label: "Dosis total (Capa 1)",
+        label: T("kpi_dose"),
         val: m.dose_total_mgy.toFixed(4) + " mGy",
-        sub: m.mean_dose_rate_mgy_day.toFixed(4) + " mGy/dia · " + m.duration_hours + " h (" + m.n_points + " pts)",
+        sub: m.mean_dose_rate_mgy_day.toFixed(4) + " mGy/d · " + m.duration_hours + " h (" + m.n_points + " pts)",
       },
       {
-        label: "Desglose GCR / SAA / SPE",
+        label: T("kpi_break"),
         val: m.dose_gcr_mgy.toFixed(3) + " / " + m.dose_trapped_mgy.toFixed(3) + " / " + m.dose_spe_mgy.toFixed(1),
-        sub: "mGy · pasos SAA: " + m.saa_active_points + " · SPE: " + m.spe_active_points,
+        sub: "mGy · " + T("kpi_saa_steps") + ": " + m.saa_active_points + " · SPE: " + m.spe_active_points,
       },
       {
-        label: "Nave y blindaje",
+        label: T("kpi_craft"),
         val: m.shielding_al_g_cm2 + " g/cm2 Al",
         sub: m.spacecraft + " (" + m.orbit_type + ")",
       },
       {
-        label: "Modulacion solar (Phi)",
+        label: T("kpi_phi"),
         val: m.phi_mv !== null ? m.phi_mv.toFixed(1) + " MV" : "Default config",
-        sub: m.phi_note,
+        sub: phiNote,
       },
       {
-        label: "Microgravedad (mu_g)",
+        label: T("kpi_mug"),
         val: String(m.microgravity_factor),
-        sub: "Rango exploratorio [0.70, 1.00]",
+        sub: T("kpi_mug_range"),
       },
       {
-        label: "Procedencia de entradas",
+        label: T("kpi_prov"),
         val: m.ephemeris_provenance,
-        sub: "Solar: " + m.solar_provenance + " · " + m.date_start + " a " + m.date_end,
+        sub: "Solar: " + m.solar_provenance + " · " + m.date_start + " → " + m.date_end,
       },
     ];
     $("#kpi-grid").innerHTML = items
@@ -198,14 +252,12 @@
       .join("");
   }
 
-  // ---------- FASE 1: 5 GRAFICOS DE SERIES TEMPORALES (charts.js) ----------
   function renderTimeSeriesCharts(d) {
     if (!window.Charts || !d.time_series) return;
     const ts = d.time_series;
     const x = ts.t_hours || [];
     const isLeo = d.mission.orbit_type === "LEO";
 
-    // Build sparse UTC x-axis labels
     const nTicks = 5;
     const xLabels = [];
     if (x.length > 1) {
@@ -216,27 +268,23 @@
       }
     }
 
-    // 1. Distancia / altitud
-    $("#title-chartDist").textContent = isLeo
-      ? "Altitud orbital LEO (km) y radio geocentrico"
-      : "Distancia a la Tierra y altitud lunar (km)";
+    $("#title-chartDist").textContent = isLeo ? T("ch_dist_leo") : T("ch_dist_ds");
     Charts.draw($("#chartDist"), {
       series: isLeo
         ? [
-            { x, y: ts.alt_km, color: "#38bdf8", label: "Altitud LEO (km)", width: 2 },
-            { x, y: ts.r_geo_km, color: "#a78bfa", label: "Radio geocentrico (km)", axis: "right", dash: [4, 3] },
+            { x, y: ts.alt_km, color: "#38bdf8", label: T("ch_lbl_alt"), width: 2 },
+            { x, y: ts.r_geo_km, color: "#a78bfa", label: T("ch_lbl_rgeo"), axis: "right", dash: [4, 3] },
           ]
         : [
-            { x, y: ts.r_geo_km, color: "#38bdf8", label: "Distancia Tierra (km)", width: 2 },
-            { x, y: ts.lunar_alt_km, color: "#f59e0b", label: "Altitud lunar (km)", width: 1.8 },
+            { x, y: ts.r_geo_km, color: "#38bdf8", label: T("ch_lbl_edist"), width: 2 },
+            { x, y: ts.lunar_alt_km, color: "#f59e0b", label: T("ch_lbl_lalt"), width: 1.8 },
           ],
       xLabels,
       yLabel: isLeo ? "Alt. (km)" : "km",
       yRightLabel: isLeo ? "r_geo (km)" : "",
-      xTitle: "Tiempo de vuelo (h UTC)",
+      xTitle: T("ch_x_time"),
     });
 
-    // 2. Tasa de dosis + transmision geomagnetica / SAA
     const saaBands = [];
     if (isLeo && ts.saa_active) {
       let start = null;
@@ -250,58 +298,54 @@
     }
     Charts.draw($("#chartDose"), {
       series: [
-        { x, y: ts.dose_rate_mgy_h, color: "#fb7185", label: "Tasa dosis (mGy/h)", width: 2 },
-        { x, y: ts.geomag_trans, color: "#22d3ee", label: "Transm. geomag.", axis: "right", dash: [3, 3] },
+        { x, y: ts.dose_rate_mgy_h, color: "#fb7185", label: T("ch_lbl_dr"), width: 2 },
+        { x, y: ts.geomag_trans, color: "#22d3ee", label: T("ch_lbl_trans"), axis: "right", dash: [3, 3] },
       ],
       bands: saaBands,
       xLabels,
       yLabel: "mGy/h",
       yRightLabel: "Transm.",
-      xTitle: isLeo ? "Tiempo de vuelo (h) · franjas rojas = pasos SAA" : "Tiempo de vuelo (h UTC)",
+      xTitle: isLeo ? T("ch_x_time_saa") : T("ch_x_time"),
     });
 
-    // 3. Flujo solar GOES >10 MeV
     const sol = ts.solar_goes || {};
-    $("#title-chartSolar").textContent = "Flujo solar " + (sol.source || "GOES") + " >10 MeV (pfu)";
+    $("#title-chartSolar").textContent = T("ch_solar_prefix") + " " + (sol.source || "GOES") + " >10 MeV (pfu)";
     Charts.draw($("#chartSolar"), {
       series: [
-        { x: sol.t_hours || [0], y: sol.flux_pfu || [0], color: "#facc15", label: "Flujo max diario (pfu)", width: 2, step: true },
+        { x: sol.t_hours || [0], y: sol.flux_pfu || [0], color: "#facc15", label: T("ch_lbl_smax"), width: 2, step: true },
         ...(sol.flux_mean_pfu && sol.flux_mean_pfu.some((v) => v !== null)
-          ? [{ x: sol.t_hours, y: sol.flux_mean_pfu, color: "#34d399", label: "Media diaria (pfu)", dash: [4, 3] }]
+          ? [{ x: sol.t_hours, y: sol.flux_mean_pfu, color: "#34d399", label: T("ch_lbl_smean"), dash: [4, 3] }]
           : []),
       ],
-      hlines: [{ y: 10, color: "#ef4444", label: "Umbral SPE NOAA S1 (10 pfu)" }],
+      hlines: [{ y: 10, color: "#ef4444", label: T("ch_lbl_spe") }],
       yLabel: "pfu",
-      xTitle: "Horas relativas al inicio de mision",
+      xTitle: T("ch_x_solar"),
     });
 
-    // 4. Cinetica temporal DSB
     Charts.draw($("#chartN"), {
       series: [
-        { x, y: ts.N_total, color: "#38bdf8", label: "N_total (DSB/cel)", width: 2 },
+        { x, y: ts.N_total, color: "#38bdf8", label: T("ch_lbl_ntot"), width: 2 },
         { x, y: ts.N_simple, color: "#34d399", label: "N_simple", width: 1.4, dash: [4, 3] },
         { x, y: ts.N_complex, color: "#f59e0b", label: "N_complex", width: 1.4 },
       ],
       xLabels,
-      yLabel: "DSB / cel",
-      xTitle: "Tiempo de vuelo (h UTC)",
+      yLabel: "DSB / cell",
+      xTitle: T("ch_x_time"),
     });
 
-    // 5. Dano acumulado y apoptosis A(t)
     Charts.draw($("#chartA"), {
       series: [
-        { x, y: ts.cum_damage, color: "#a78bfa", label: "Dano acumulado ∫N_total dt (DSB·h)", width: 2 },
-        { x, y: ts.A_apoptosis, color: "#f87171", label: "Apoptosis A(t)", axis: "right", width: 2 },
+        { x, y: ts.cum_damage, color: "#a78bfa", label: T("ch_lbl_cum"), width: 2 },
+        { x, y: ts.A_apoptosis, color: "#f87171", label: T("ch_lbl_apop"), axis: "right", width: 2 },
       ],
       hlines: [{ y: 0.005, color: "#f59e0b", label: "A_tol = 0.005", axis: "right" }],
       xLabels,
       yLabel: "DSB·h",
       yRightLabel: "A(t)",
-      xTitle: "Tiempo de vuelo (h UTC)",
+      xTitle: T("ch_x_time"),
     });
   }
 
-  // ---------- FASE 2: VISTA 3D LAZY-LOAD (Espacio + Genoma) ----------
   async function toggleVista3D(forceState) {
     const want = forceState !== undefined ? forceState : !state.vista3dActive;
     const sec = $("#vista3d-section");
@@ -310,26 +354,24 @@
       stopPlay();
       state.vista3dActive = false;
       sec.classList.add("hidden");
-      btn.textContent = "Activar Vista 3D (Espacio + Genoma)";
-      if (window.GLPolicy) {
-        GLPolicy.setForced2D(true);
-      }
+      btn.textContent = T("btn_3d_on");
+      if (window.GLPolicy) GLPolicy.setForced2D(true);
       return;
     }
 
     btn.disabled = true;
-    btn.textContent = "Cargando modulos 3D...";
+    btn.textContent = T("btn_3d_loading");
     try {
       await ensure3DScripts();
       if (window.GLPolicy) GLPolicy.setForced2D(false);
       state.vista3dActive = true;
       sec.classList.remove("hidden");
-      btn.textContent = "Modo ligero 2D (desactivar 3D)";
+      btn.textContent = T("btn_3d_off");
       await renderVista3DForMission(state.missionId);
       sec.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch (err) {
-      alert("No se pudo inicializar la Vista 3D: " + err.message);
-      btn.textContent = "Activar Vista 3D (Espacio + Genoma)";
+      alert("3D View error: " + err.message);
+      btn.textContent = T("btn_3d_on");
     } finally {
       btn.disabled = false;
     }
@@ -337,16 +379,17 @@
 
   async function renderVista3DForMission(missionId) {
     if (!state.vista3dData[missionId]) {
-      const res = await fetch("./api/vista3d_" + encodeURIComponent(missionId) + ".json");
+      const url = IS_STATIC
+        ? "./api/vista3d_" + encodeURIComponent(missionId) + ".json"
+        : "/api/vista3d/" + encodeURIComponent(missionId);
+      const res = await fetch(url);
       if (!res.ok) throw new Error("HTTP " + res.status);
       state.vista3dData[missionId] = await res.json();
     }
     const v3 = state.vista3dData[missionId];
     const isLeo = v3.orbit_type === "LEO";
 
-    $("#space3d-title").textContent = isLeo
-      ? "Espacio 3D · Inspiration4 LEO (~585 km, i=51.6°, zona SAA en rojo)"
-      : "Espacio 3D · Artemis II cislunar (Tierra · escudo · Luna)";
+    $("#space3d-title").textContent = isLeo ? T("v3d_space_i4") : T("v3d_space_a2");
     $("#btn-cam-moon").classList.toggle("hidden", isLeo);
 
     if (!state.spaceInited) {
@@ -361,7 +404,6 @@
     slider.max = String(Math.max(0, v3.trajectory.length - 1));
     setSpaceIndex(0);
 
-    // Genome 3D (init once)
     if (!state.genomeInited && v3.genome) {
       const famSel = $("#g3d-family");
       (v3.genome.families || []).forEach((f) => {
@@ -370,7 +412,10 @@
         opt.textContent = f.label;
         famSel.appendChild(opt);
       });
-      Genome3D.init($("#genome3d-viewport"), (item) => renderGeneDetail(item, v3.genome.linc03112));
+      Genome3D.init($("#genome3d-viewport"), (item) => {
+        state.lastGeneItem = item;
+        renderGeneDetail(item, v3.genome.linc03112);
+      });
       Genome3D.setItems(v3.genome.genes || []);
       state.genomeInited = true;
     }
@@ -394,21 +439,17 @@
       state.playTimer = null;
     }
     const b = $("#s3d-play");
-    if (b) b.textContent = "▶ Play";
+    if (b) b.textContent = T("v3d_play");
   }
 
   function togglePlay() {
-    if (state.playTimer) {
-      stopPlay();
-      return;
-    }
+    if (state.playTimer) { stopPlay(); return; }
     const v3 = state.vista3dData[state.missionId];
     if (!v3 || !v3.trajectory.length) return;
-    $("#s3d-play").textContent = "⏸ Pausa";
+    $("#s3d-play").textContent = T("v3d_pause");
     state.playTimer = setInterval(() => {
       const step = Number($("#s3d-speed").value) || 3;
-      const next = (state.playIdx + step) % v3.trajectory.length;
-      setSpaceIndex(next);
+      setSpaceIndex((state.playIdx + step) % v3.trajectory.length);
     }, 90);
   }
 
@@ -421,15 +462,14 @@
     box.innerHTML =
       "<strong>" + esc(item.gen) + "</strong> · <span style='color:" + esc(item.color) + "'>" + esc(item.familia_label) + "</span><br/>" +
       esc(item.funcion || "") +
-      "<br/><small class='muted'>SNPs asociados (" + (item.snps ? item.snps.length : 0) + "): " + (snps || "Ninguno en el panel de 50 SNPs") + "</small>" +
-      (linc ? "<br/><small class='muted'>Ref. LINC03112 (" + esc(linc.locus) + "): " + linc.length_nt + " nt, " + linc.sites.length + " sitios RNase L (no acoplado a medula).</small>" : "");
+      "<br/><small class='muted'>" + esc(T("v3d_snps_label")) + " (" + (item.snps ? item.snps.length : 0) + "): " + (snps || esc(T("v3d_snps_none"))) + "</small>" +
+      (linc ? "<br/><small class='muted'>" + esc(T("v3d_linc_ref")) + " (" + esc(linc.locus) + "): " + linc.length_nt + " nt, " + linc.sites.length + " " + esc(T("v3d_linc_note")) + "</small>" : "");
   }
 
-  // ---------- MODULOS, NF-kB, 17 MARCADORES Y CITOCINAS ----------
   function renderModulesChart(d) {
-    const mods = d.modules || [];
+    const mods = (d.modules || []).map((m) => (window.I18N ? window.I18N.modInfo(m) : m));
     const maxVal = Math.max(50, ...mods.map((m) => Number(m.bar_value) || 0));
-    const rowH = 30, padL = 132, padR = 95, barArea = 330;
+    const rowH = 30, padL = 136, padR = 98, barArea = 324;
     const w = padL + barArea + padR, h = mods.length * rowH + 14;
     const bars = mods
       .map((m, idx) => {
@@ -447,29 +487,30 @@
         );
       })
       .join("");
-    $("#modules-chart").innerHTML = '<svg viewBox="0 0 ' + w + " " + h + '" width="100%" role="img" aria-label="Magnitud por modulo">' + bars + "</svg>";
+    $("#modules-chart").innerHTML = '<svg viewBox="0 0 ' + w + " " + h + '" width="100%" role="img">' + bars + "</svg>";
   }
 
   function renderNfkbPanel(d) {
     const nl = d.nfkb_nonlinearity || {};
     const nfkbMod = (d.modules || []).find((m) => m.id === "nfkb_nodo_comun");
     $("#nfkb-panel").innerHTML =
-      '<h3 class="panel-title">Acoplamiento no lineal en nodo NF-kB</h3>' +
-      '<p class="muted">Integracion Hill/saturacion de ROS + dsRNA + ATM-NEMO con transrepresion por receptor GR.</p>' +
+      '<h3 class="panel-title">' + esc(T("nfkb_title")) + "</h3>" +
+      '<p class="muted">' + esc(T("nfkb_desc")) + "</p>" +
       '<div class="nfkb-kv">' +
-        '<span>IKK solo ROS</span><span class="v">' + (nl.ikk_ros_only ?? "—") + "</span>" +
-        '<span>IKK solo dsRNA</span><span class="v">' + (nl.ikk_dsrna_only ?? "—") + "</span>" +
-        '<span>IKK ROS + dsRNA (no lineal)</span><span class="v">' + (nl.ikk_ros_plus_dsrna ?? "—") + "</span>" +
-        '<span>Suma lineal hipotetica</span><span class="v">' + (nl.linear_sum_would_be ?? "—") + "</span>" +
-        '<span>IKK con transrepresion GR</span><span class="v">' + (nl.ikk_with_gr_transrepression ?? "—") + "</span>" +
-        '<span>No lineal / GR atenua</span><span class="v">' + (nl.is_strictly_nonlinear ? "Si" : "No") + " / " + (nl.gr_attenuates_ikk ? "Si" : "No") + "</span>" +
+        "<span>" + esc(T("nfkb_ros")) + '</span><span class="v">' + (nl.ikk_ros_only ?? "—") + "</span>" +
+        "<span>" + esc(T("nfkb_dsrna")) + '</span><span class="v">' + (nl.ikk_dsrna_only ?? "—") + "</span>" +
+        "<span>" + esc(T("nfkb_both")) + '</span><span class="v">' + (nl.ikk_ros_plus_dsrna ?? "—") + "</span>" +
+        "<span>" + esc(T("nfkb_lin")) + '</span><span class="v">' + (nl.linear_sum_would_be ?? "—") + "</span>" +
+        "<span>" + esc(T("nfkb_gr")) + '</span><span class="v">' + (nl.ikk_with_gr_transrepression ?? "—") + "</span>" +
+        "<span>" + esc(T("nfkb_check")) + '</span><span class="v">' + (nl.is_strictly_nonlinear ? T("yes") : T("no")) + " / " + (nl.gr_attenuates_ikk ? T("yes") : T("no")) + "</span>" +
       "</div>" +
-      (nfkbMod ? '<p class="muted" style="margin-top:10px"><strong>Salida en este perfil:</strong> ' + nfkbMod.metrics.map((x) => esc(x.label) + ": " + esc(x.value)).join(" · ") + "</p>" : "");
+      (nfkbMod ? '<p class="muted" style="margin-top:10px"><strong>' + esc(T("nfkb_out")) + "</strong> " + nfkbMod.metrics.map((x) => esc(x.label) + ": " + esc(x.value)).join(" · ") + "</p>" : "");
   }
 
   function renderModulesCards(d) {
     $("#modules-grid").innerHTML = (d.modules || [])
-      .map((m) => {
+      .map((raw) => {
+        const m = window.I18N ? window.I18N.modInfo(raw) : raw;
         const rows = m.metrics.map((x) => '<span class="k">' + esc(x.label) + '</span><span class="v">' + esc(x.value) + "</span>").join("");
         const dois = (m.dois || []).slice(0, 4).join(" · ");
         return (
@@ -496,14 +537,12 @@
   function renderMarkersSection(d) {
     const hasObs = Boolean(d.epistemic.observed_data_available);
     $("#artemis-no-obs-alert").classList.toggle("hidden", hasObs);
-    $("#markers-subtitle").textContent = hasObs
-      ? "Contraste de la cadena 3 capas + 6 modulos contra la media real C001-C004 (Inspiration4 OSD-569, R+1 vs prevuelo) y rango interindividual."
-      : "Salida exploratoria forward-only de Capa 3 para Artemis II. Sin datos observados del chip AVATAR.";
+    $("#markers-subtitle").textContent = hasObs ? T("sec3_sub_obs") : T("sec3_sub_no_obs");
     $("#markers-legend").innerHTML = hasObs
-      ? '<span class="legend-item"><span class="swatch swatch--sim"></span>Simulado (%)</span>' +
-        '<span class="legend-item"><span class="swatch swatch--obs"></span>Observado medio C001-C004 (%)</span>' +
-        '<span class="legend-item"><span class="swatch swatch--range"></span>Rango interindividual [min, max]</span>'
-      : '<span class="legend-item"><span class="swatch swatch--sim"></span>Simulado exploratorio (%) — sin datos observados de Artemis II</span>';
+      ? '<span class="legend-item"><span class="swatch swatch--sim"></span>' + esc(T("leg_sim")) + "</span>" +
+        '<span class="legend-item"><span class="swatch swatch--obs"></span>' + esc(T("leg_obs")) + "</span>" +
+        '<span class="legend-item"><span class="swatch swatch--range"></span>' + esc(T("leg_range")) + "</span>"
+      : '<span class="legend-item"><span class="swatch swatch--sim"></span>' + esc(T("leg_sim_only")) + "</span>";
     const rows = getFilteredMarkers(d);
     renderMarkersChart(rows, hasObs);
     renderMarkersTable(rows, hasObs);
@@ -558,17 +597,20 @@
   function renderMarkersTable(rows, hasObs) {
     $("#markers-tbody").innerHTML = rows
       .map((r) => {
+        const axLabel = window.I18N ? window.I18N.axisLabel(r.axis) : r.axis;
         const obsCell = hasObs
           ? '<span class="' + (r.observed_mean_pct >= 0 ? "pos" : "neg") + '">' + fmtPct(r.observed_mean_pct) + "</span>"
-          : '<span class="muted">Sin datos observados</span>';
+          : '<span class="muted">' + esc(T("no_obs_cell")) + "</span>";
         const rangeCell = hasObs && r.observed_min_pct !== null ? "[" + r.observed_min_pct.toFixed(2) + ", " + r.observed_max_pct.toFixed(2) + "]" : "—";
         const signCell = hasObs && r.observed_up_of_4 !== null ? r.observed_up_of_4 + "↑ / " + r.observed_down_of_4 + "↓" : "—";
         const dirBadge = !hasObs
-          ? '<span class="badge badge--na">N/A — sin observados</span>'
-          : r.direction_match ? '<span class="badge badge--ok">Coincide</span>' : '<span class="badge badge--warn">Difiere</span>';
+          ? '<span class="badge badge--na">' + esc(T("badge_na")) + "</span>"
+          : r.direction_match
+            ? '<span class="badge badge--ok">' + esc(T("badge_match")) + "</span>"
+            : '<span class="badge badge--warn">' + esc(T("badge_diff")) + "</span>";
         return "<tr>" +
           "<td><strong>" + esc(r.name) + "</strong></td>" +
-          '<td class="muted">' + esc(r.axis) + "</td>" +
+          '<td class="muted">' + esc(axLabel) + "</td>" +
           '<td class="num ' + (r.simulated_pct >= 0 ? "pos" : "neg") + '">' + fmtPct(r.simulated_pct) + "</td>" +
           '<td class="num">' + obsCell + "</td>" +
           '<td class="num">' + esc(rangeCell) + "</td>" +
@@ -582,25 +624,28 @@
 
   function renderCytokines(d) {
     const hasObs = Boolean(d.epistemic.observed_data_available);
-    $("#cytokines-badge").textContent = hasObs ? "4/4 direccion (OSD-575)" : "Exploratorio · sin observados";
+    $("#cytokines-badge").textContent = hasObs ? T("sec4_badge_obs") : T("sec4_badge_no_obs");
     $("#cytokines-grid").innerHTML = (d.cytokines_osd575 || [])
       .map(
         (c) =>
           '<div class="cyto-card"><div class="cyto-card__name">' + esc(c.name) + "</div>" +
-          '<div class="cyto-card__row"><span>Simulado</span><span>' + fmtPct(c.simulated_pct) + "</span></div>" +
-          '<div class="cyto-card__row"><span>Observado OSD-575</span><span>' + (hasObs ? fmtPct(c.observed_mean_pct) : "Sin observados") + "</span></div></div>"
+          '<div class="cyto-card__row"><span>' + esc(T("cyto_sim")) + "</span><span>" + fmtPct(c.simulated_pct) + "</span></div>" +
+          '<div class="cyto-card__row"><span>' + esc(T("cyto_obs")) + "</span><span>" + (hasObs ? fmtPct(c.observed_mean_pct) : esc(T("cyto_no_obs"))) + "</span></div></div>"
       )
       .join("");
   }
 
   async function openDoc(key) {
     const modal = $("#doc-modal");
-    $("#doc-modal-title").textContent = "Cargando...";
+    $("#doc-modal-title").textContent = T("doc_loading");
     $("#doc-modal-path").textContent = "";
-    $("#doc-modal-body").innerHTML = "<p class='muted'>Cargando documento...</p>";
+    $("#doc-modal-body").innerHTML = "<p class='muted'>" + esc(T("doc_loading")) + "</p>";
     modal.classList.remove("hidden");
     try {
-      const res = await fetch("./api/docs_" + encodeURIComponent(key) + ".json");
+      const url = IS_STATIC
+        ? "./api/docs_" + encodeURIComponent(key) + ".json"
+        : "/api/docs/" + encodeURIComponent(key);
+      const res = await fetch(url);
       const data = await res.json();
       $("#doc-modal-title").textContent = data.title || key;
       $("#doc-modal-path").textContent = data.filename || "";
@@ -617,13 +662,23 @@
       if (!Number.isFinite(num)) return;
       v.textContent = num.toFixed(decimals);
       state.dirtyParams = true;
-      setParamBadge("Cambios pendientes — presiona Simular", "badge--warn");
+      setParamBadge(T("params_dirty_badge"), "badge--warn");
     };
     r.addEventListener("input", () => { n.value = r.value; markDirty(r.value); });
     n.addEventListener("input", () => { r.value = n.value; markDirty(n.value); });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    if (window.I18N) {
+      window.I18N.applyDom();
+      window.I18N.onChange(() => renderAll());
+    }
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (window.I18N) window.I18N.setLang(btn.dataset.lang);
+      });
+    });
+
     document.querySelectorAll(".segmented__btn").forEach((btn) => {
       btn.addEventListener("click", () => loadMission(btn.dataset.mission));
     });
@@ -658,7 +713,7 @@
     window.addEventListener("resize", () => { if (state.payload) renderTimeSeriesCharts(state.payload); });
 
     loadMission("inspiration4").catch((err) => {
-      $("#epistemic-details").innerHTML = "<p>Error al inicializar interfaz: " + esc(err.message) + "</p>";
+      $("#epistemic-details").innerHTML = "<p>Init error: " + esc(err.message) + "</p>";
     });
   });
 })();

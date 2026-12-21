@@ -219,3 +219,27 @@ select { background: var(--surface-2); color: var(--text); border: 1px solid var
 .modal__header h3 { margin: 0; font-size: 15px; }
 .modal__body { padding: 16px; overflow-y: auto; font-size: 13px; line-height: 1.55; }
 .modal__body pre { white-space: pre-wrap; font-family: var(--mono); font-size: 12px; background: var(--surface-2); padding: 12px; border-radius: 8px; border: 1px solid var(--border); margin: 0; }
+
+/* Language toggle (EN | ES) */
+.lang-toggle {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  overflow: hidden;
+  background: var(--bg);
+}
+.lang-btn {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+}
+.lang-btn:hover { color: #fff; }
+.lang-btn.is-active {
+  background: var(--accent);
+  color: #06131f;
+}
