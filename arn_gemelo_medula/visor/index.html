@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>arn_gemelo_medula · Interfaz BETA (2D + 3D lazy + 6 modulos)</title>
+  <link rel="stylesheet" href="./static/style.css" />
+</head>
+<body>
+  <!-- Banner epistemico permanente -->
+  <div class="epistemic-banner" role="alert">
+    <div class="epistemic-banner__inner">
+      <span class="badge badge--beta">PROGRAMA BETA</span>
+      <span class="epistemic-banner__text">
+        <strong>Simulacion con datos proxy reales (LUNAR: Inspiration4 OSD-569/OSD-575 + NHANES 2021-2023; NO chip AVATAR).</strong>
+        NO es una prediccion de Artemis II ni un gemelo digital calibrado. Cohorte N = 4 astronautas; posible sobreajuste tras acoplar 6 modulos.
+      </span>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar__row">
+      <div>
+        <h1 class="brand">arn_gemelo_medula <span class="brand__tag">BETA · 3 capas + 6 modulos</span></h1>
+        <p class="subtitle">Simulador radiobiologico multi-mision acoplado por NF-kB · 5 curvas 2D + Vista 3D bajo demanda + contraste 17/17</p>
+      </div>
+      <div class="topbar__actions">
+        <button type="button" class="btn btn--accent" id="btn-toggle-3d">Activar Vista 3D (Espacio + Genoma)</button>
+        <button type="button" class="btn btn--ghost" data-doc="estado">ESTADO_SIMULADOR_BETA.md</button>
+        <button type="button" class="btn btn--ghost" data-doc="resumen">RESUMEN_EJECUTIVO_BETA.md</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Selector de perfil de mision -->
+    <section class="mission-bar card">
+      <div class="mission-bar__left">
+        <span class="label-sm">Perfil de mision</span>
+        <div class="segmented" role="tablist" aria-label="Selector de mision">
+          <button type="button" id="btn-inspiration4" class="segmented__btn is-active" data-mission="inspiration4">
+            Inspiration4 · LEO 71 h
+            <small>Validacion proxy LUNAR (N=4)</small>
+          </button>
+          <button type="button" id="btn-artemis2" class="segmented__btn" data-mission="artemis2">
+            Artemis II · Espacio profundo 213 h
+            <small>Exploratorio sin datos observados</small>
+          </button>
+        </div>
+      </div>
+      <div class="mission-bar__right" id="mission-status-pill"></div>
+    </section>
+
+    <!-- Advertencias epistemicas especificas del perfil -->
+    <section class="card epistemic-box" id="epistemic-details"></section>
+
+    <!-- Panel colapsable: Escenario de parametros (simulacion bajo demanda) -->
+    <section class="card">
+      <details id="params-details">
+        <summary class="details-summary">
+          <span>Escenario de parametros (simulacion bajo demanda · sin recalculo en vivo)</span>
+          <span class="badge badge--info" id="params-state-badge">Linea base verificada</span>
+        </summary>
+        <div class="details-body">
+          <p class="muted"><strong>Modo publico estatico (GitHub Pages):</strong> se muestran los perfiles de linea base verificados. El recalculo en vivo con sliders personalizados requiere el servidor Python local/VPN.</p>
+          <div class="params-grid">
+            <div class="param-item">
+              <label for="p-phi">Modulacion solar Phi (MV) <span class="param-val" id="v-phi">322</span></label>
+              <div class="param-inputs">
+                <input type="range" id="p-phi" disabled min="300" max="1200" step="10" value="322" />
+                <input type="number" id="n-phi" disabled min="300" max="1200" step="10" value="322" />
+              </div>
+            </div>
+            <div class="param-item">
+              <label for="p-scale">Escala flujo / dosis (x) <span class="param-val" id="v-scale">1.00</span></label>
+              <div class="param-inputs">
+                <input type="range" id="p-scale" disabled min="0.2" max="10" step="0.1" value="1.0" />
+                <input type="number" id="n-scale" disabled min="0.2" max="10" step="0.1" value="1.0" />
+              </div>
+            </div>
+            <div class="param-item">
+              <label for="p-alpha">Fraccion DSB complejos alpha <span class="param-val" id="v-alpha">0.20</span></label>
+              <div class="param-inputs">
+                <input type="range" id="p-alpha" disabled min="0.10" max="0.30" step="0.01" value="0.20" />
+                <input type="number" id="n-alpha" disabled min="0.10" max="0.30" step="0.01" value="0.20" />
+              </div>
+            </div>
+            <div class="param-item">
+              <label for="p-mug">Microgravedad mu_g <span class="param-val" id="v-mug">0.85</span></label>
+              <div class="param-inputs">
+                <input type="range" id="p-mug" disabled min="0.70" max="1.00" step="0.01" value="0.85" />
+                <input type="number" id="n-mug" disabled min="0.70" max="1.00" step="0.01" value="0.85" />
+              </div>
+            </div>
+            <div class="param-item">
+              <label for="p-g0">Fraccion quiescente G0/G1 <span class="param-val" id="v-g0">0.75</span></label>
+              <div class="param-inputs">
+                <input type="range" id="p-g0" disabled min="0.65" max="0.90" step="0.01" value="0.75" />
+                <input type="number" id="n-g0" disabled min="0.65" max="0.90" step="0.01" value="0.75" />
+              </div>
+            </div>
+            <div class="param-item">
+              <label for="p-shield">Factor de blindaje (x) <span class="param-val" id="v-shield">1.00</span></label>
+              <div class="param-inputs">
+                <input type="range" id="p-shield" disabled min="0.2" max="1.5" step="0.05" value="1.0" />
+                <input type="number" id="n-shield" disabled min="0.2" max="1.5" step="0.05" value="1.0" />
+              </div>
+            </div>
+          </div>
+          <div class="params-actions">
+            <button type="button" class="btn btn--primary" id="btn-run-sim" disabled title="Requiere servidor Python local/VPN">▶ Simular escenario (solo servidor Python)</button>
+            <button type="button" class="btn btn--ghost" id="btn-reset-sim">↺ Restablecer linea base</button>
+            <span class="muted" id="sim-status-msg"></span>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- KPIs fisicos de Capa 1 -->
+    <section class="kpi-grid" id="kpi-grid" aria-label="Parametros fisicos del perfil"></section>
+
+    <!-- Vista 3D (Oculta por defecto · carga diferida de Three.js + space3d + genome3d) -->
+    <section class="card section hidden" id="vista3d-section">
+      <div class="section__head">
+        <div>
+          <h2>Vista 3D interactiva (Espacio + Genoma)</h2>
+          <p class="muted" id="vista3d-subtitle">Cargada bajo demanda (lazy-load). Cambia a Modo ligero 2D para liberar WebGL.</p>
+        </div>
+        <button type="button" class="btn btn--ghost" id="btn-close-3d">Volver a Modo ligero 2D</button>
+      </div>
+
+      <div class="vista3d-grid">
+        <!-- Espacio 3D -->
+        <div class="v3d-card">
+          <div class="v3d-toolbar">
+            <strong id="space3d-title">Espacio 3D (Capa 1)</strong>
+            <div class="v3d-btns">
+              <button type="button" class="btn btn--sm" id="s3d-play">▶ Play</button>
+              <select id="s3d-speed" aria-label="Velocidad">
+                <option value="1">1x</option>
+                <option value="3" selected>3x</option>
+                <option value="8">8x</option>
+              </select>
+              <select id="s3d-color" aria-label="Coloreo">
+                <option value="dose">Color: Tasa dosis</option>
+                <option value="trans">Color: Transm. geomag.</option>
+              </select>
+              <button type="button" class="btn btn--sm" data-cam="earth">Tierra</button>
+              <button type="button" class="btn btn--sm" data-cam="moon" id="btn-cam-moon">Luna</button>
+              <button type="button" class="btn btn--sm" data-cam="all">Completa</button>
+            </div>
+          </div>
+          <div class="viewport-3d" id="space3d-viewport"></div>
+          <div class="v3d-scrub">
+            <input type="range" id="s3d-slider" min="0" max="100" value="0" />
+            <span class="mono-sm" id="s3d-readout">—</span>
+          </div>
+        </div>
+
+        <!-- Genoma 3D -->
+        <div class="v3d-card">
+          <div class="v3d-toolbar">
+            <strong>Genoma 3D (100 genes · 50 SNPs · LINC03112)</strong>
+            <div class="v3d-btns">
+              <input type="search" id="g3d-search" placeholder="Buscar gen (ej. ATM, TP53)..." />
+              <select id="g3d-family" aria-label="Familia">
+                <option value="all">Todas las familias</option>
+              </select>
+              <label class="chk"><input type="checkbox" id="g3d-labels" checked /> Etiquetas</label>
+              <label class="chk"><input type="checkbox" id="g3d-spin" checked /> Giro</label>
+            </div>
+          </div>
+          <div class="viewport-3d" id="genome3d-viewport"></div>
+          <div class="gene-detail" id="g3d-detail">
+            Haz clic en un segmento de la doble helice para ver su ficha (gen, funcion, SNPs asociados y referencia LINC03112).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fase 1: 5 graficos de series temporales 2D (charts.js) -->
+    <section class="card section">
+      <div class="section__head">
+        <div>
+          <h2>1. Series temporales 2D (Capa 1 y Capa 2)</h2>
+          <p class="muted" id="ts-subtitle">5 curvas nativas en Canvas 2D alimentadas directamente con los JSON/CSV reales del perfil.</p>
+        </div>
+      </div>
+      <div class="charts-grid">
+        <div class="canvas-card">
+          <h3 class="panel-title" id="title-chartDist">Distancia / altitud orbital</h3>
+          <canvas id="chartDist" height="200"></canvas>
+        </div>
+        <div class="canvas-card">
+          <h3 class="panel-title">Tasa de dosis (mGy/h) y transmision geomagnetica / SAA</h3>
+          <canvas id="chartDose" height="200"></canvas>
+        </div>
+        <div class="canvas-card">
+          <h3 class="panel-title" id="title-chartSolar">Flujo solar GOES &gt;10 MeV (pfu)</h3>
+          <canvas id="chartSolar" height="200"></canvas>
+        </div>
+        <div class="canvas-card">
+          <h3 class="panel-title">Cinetica temporal de DSB: N_s(t), N_c(t) y N_total(t)</h3>
+          <canvas id="chartN" height="200"></canvas>
+        </div>
+        <div class="canvas-card canvas-card--full">
+          <h3 class="panel-title">Dano acumulado &int;N_total dt y apoptosis A(t)</h3>
+          <canvas id="chartA" height="200"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seccion 2: Contribuciones de los 6 modulos + DSB/apoptosis + Nodo NF-kB -->
+    <section class="card section">
+      <div class="section__head">
+        <div>
+          <h2>2. Contribuciones de Capa 2 (DSB/apoptosis + 6 modulos + nodo NF-kB)</h2>
+          <p class="muted">Magnitud representativa de cada via y acoplamiento no lineal en NF-kB para el perfil seleccionado.</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="chart-panel">
+          <h3 class="panel-title">Magnitud relativa por modulo</h3>
+          <div id="modules-chart"></div>
+        </div>
+        <div class="nfkb-panel" id="nfkb-panel"></div>
+      </div>
+      <div class="modules-grid" id="modules-grid"></div>
+    </section>
+
+    <!-- Seccion 3: Contraste de los 17 marcadores clinicos -->
+    <section class="card section">
+      <div class="section__head">
+        <div>
+          <h2>3. Contraste de los 17 marcadores clinicos (Simulado vs. Observado)</h2>
+          <p class="muted" id="markers-subtitle"></p>
+        </div>
+        <div class="controls-inline">
+          <label class="ctrl-label">
+            Eje:
+            <select id="filter-axis">
+              <option value="all">Todos los ejes (17)</option>
+              <option value="NF-kB">NF-kB / fase aguda</option>
+              <option value="Glucocorticoides">Glucocorticoides</option>
+              <option value="Eritropoyesis">Eritropoyesis</option>
+              <option value="Hepatorrenal">Hepatorrenal</option>
+            </select>
+          </label>
+          <label class="ctrl-label">
+            Ordenar:
+            <select id="sort-markers">
+              <option value="default">Orden canonico (17)</option>
+              <option value="sim_abs">|Simulado| desc</option>
+              <option value="err_abs">Error abs. desc</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div id="artemis-no-obs-alert" class="notice notice--warn hidden">
+        <strong>Sin datos observados (chip AVATAR no disponible):</strong>
+        Esta vista muestra exclusivamente la salida <em>forward-only</em> exploratoria del simulador BETA para Artemis II. No existe calibracion ni contraste clinico para Artemis II.
+      </div>
+
+      <div class="chart-panel chart-panel--wide">
+        <div class="chart-legend" id="markers-legend"></div>
+        <div id="markers-chart"></div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table" id="markers-table">
+          <thead>
+            <tr>
+              <th>Marcador</th>
+              <th>Eje Capa 2</th>
+              <th class="num">Simulado (%)</th>
+              <th class="num">Observado medio C001-C004 (%)</th>
+              <th class="num">Rango C001-C004 (%)</th>
+              <th class="center">Signo (de 4)</th>
+              <th class="num">Error abs. (pp)</th>
+              <th class="num">Error rel. (%)</th>
+              <th class="center">Direccion</th>
+            </tr>
+          </thead>
+          <tbody id="markers-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Seccion 4: Citocinas OSD-575 (colapsable) -->
+    <section class="card section">
+      <details id="cytokines-details">
+        <summary class="details-summary">
+          <span>4. Panel secundario: 4 citocinas inmunologicas (OSD-575: IL-6, TNF-a, IP-10, IFN-g)</span>
+          <span class="badge badge--info" id="cytokines-badge">4/4 direccion</span>
+        </summary>
+        <div class="details-body">
+          <p class="muted">Salida de Capa 2 (sensores dsRNA + nodo NF-kB + modulacion Th1 por glucocorticoides) frente al panel Immune_EvePanel de Inspiration4 (OSD-575).</p>
+          <div class="cyto-grid" id="cytokines-grid"></div>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>arn_gemelo_medula · Programa BETA v2 · 2D ligero por defecto + 3D lazy-load + simulacion en subproceso</span>
+    <span>Archivos congelados intactos: <code>criterio_falsacion_previo.md</code> (v1) y <code>src/arn_gemelo/cli.py</code></span>
+  </footer>
+
+  <!-- Modal de documentacion BETA -->
+  <div class="modal hidden" id="doc-modal" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title">
+    <div class="modal__backdrop" id="doc-modal-backdrop"></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <div>
+          <h3 id="doc-modal-title">Documentacion</h3>
+          <small class="muted" id="doc-modal-path"></small>
+        </div>
+        <button type="button" class="btn btn--ghost" id="doc-modal-close">Cerrar</button>
+      </div>
+      <div class="modal__body" id="doc-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Solo 2D ligero en carga inicial (Three.js se carga dinamicamente al activar Vista 3D) -->
+  <script src="./static/charts.js"></script>
+  <script src="./static/app.js"></script>
+</body>
+</html>
