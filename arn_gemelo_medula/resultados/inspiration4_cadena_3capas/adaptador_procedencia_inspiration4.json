@@ -1,0 +1,61 @@
+{
+  "subject_id": "SIM_INSPIRATION4_ACOPLADO_NFKB",
+  "data_provenance": "SIMULACION_CAPA3",
+  "nrmse_validation_model": 0.20510631813466695,
+  "nrmse_validation_control": 0.20510631813466695,
+  "sanity": {
+    "has_physiological_violation": false,
+    "n_violations": 0,
+    "n_unreferenced": 3,
+    "items": [
+      {
+        "name": "k_cleave_per_h",
+        "value": 0.36632040368903873,
+        "status": "OK",
+        "detail": "Dentro del rango publicado [0.2, 2.3] h^-1."
+      },
+      {
+        "name": "religation_efficiency",
+        "value": 0.00016662073865483787,
+        "status": "OK",
+        "detail": "Dentro del rango publicado [1e-05, 0.0015] fracción por lectura mapeada (adimensional)."
+      },
+      {
+        "name": "fragment_half_life_h",
+        "value": 4.49680988248835,
+        "status": "SIN_RANGO_DE_REFERENCIA_PUBLICADO",
+        "detail": "Sin rango fisiológico publicado (SIN_RANGO_PUBLICADO: no se inventan cotas numéricas.)."
+      },
+      {
+        "name": "activation_threshold",
+        "value": 0.3466011048730349,
+        "status": "SIN_RANGO_DE_REFERENCIA_PUBLICADO",
+        "detail": "Sin rango fisiológico publicado (SIN_RANGO_PUBLICADO: parámetro exploratorio sujeto a calibración.)."
+      },
+      {
+        "name": "post_transcriptional_gain",
+        "value": 0.0,
+        "status": "SIN_RANGO_DE_REFERENCIA_PUBLICADO",
+        "detail": "Sin rango fisiológico publicado (SIN_RANGO_PUBLICADO: requiere calibración con datos reales Artemis II.)."
+      }
+    ]
+  },
+  "falsification_verdict": "REFUTADA_O_INSUFICIENTE_SEGUN_CRITERIOS_PRE_REGISTRADOS",
+  "missing_pathways_if_violated": [
+    "Daño directo al ADN por radiación ionizante (GCR / SPE, respuesta ATM/ATR -> p53/NF-kB).",
+    "Estrés oxidativo (ROS mitocondrial y peroxidación lipídica en microgravedad).",
+    "Activación paralela de sensores de dsRNA independientes de RNase L (PKR -> eIF2a, RIG-I/MDA5 -> IRF3).",
+    "Regulación transcripcional directa (remodelación de cromatina hematopoyética y glucocorticoides por estrés)."
+  ],
+  "cli_raw_data_provenance_overridden": "REAL_ARTEMIS_II",
+  "provenance_adapter": {
+    "adapter_module": "capa3.adaptador_procedencia",
+    "enforced_data_provenance": "SIMULACION_CAPA3",
+    "cli_modified": false,
+    "cli_sha256_verified": "f3f80e413cf7630d517da6c89cde0b37e467a120de7f2c0ba538653c7501bb3b",
+    "falsification_criterion_sha256_verified": "0bd90e85ae8ba0845394f64a4956909cd707ae6c1930675024be8a6d39d16aed",
+    "source_capa3_file": "resultados/inspiration4_cadena_3capas/capa3_inspiration4_6modulos.json",
+    "source_capa3_status": "SIMULADO_6_VIAS_CAPA2_NFKB_ERITRO_HEPATORRENAL_INSPIRATION4_NO_AVATAR",
+    "warning": "src/arn_gemelo/cli.py NO fue modificado y emite data_provenance='REAL_ARTEMIS_II' de forma fija. Este adaptador sobrescribió dicha etiqueta por 'SIMULACION_CAPA3' porque la entrada proviene de la simulación de Capa 3 y NO de datos reales de Artemis II ni del chip AVATAR."
+  }
+}

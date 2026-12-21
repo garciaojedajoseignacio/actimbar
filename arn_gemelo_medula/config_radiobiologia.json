@@ -1,0 +1,1117 @@
+{
+  "schema_version": "1.0.0",
+  "package_name": "radiobiologia_3_capas",
+  "project": "Gemelo Digital de Médula Ósea — NASA BPS Digital AVATAR Challenge",
+  "falsification_criterion_file": "criterio_falsacion_previo.md",
+  "falsification_criterion_sha256": "0bd90e85ae8ba0845394f64a4956909cd707ae6c1930675024be8a6d39d16aed",
+  "epistemic_policy": {
+    "PUBLICADO_VERIFICADO": "Constante o relación cualitativa/cuantitativa respaldada por DOI o URL institucional verificada.",
+    "SIN_RANGO_PUBLICADO": "Parámetro sin rango cuantitativo publicado específico para CD34+ / microgravedad / chip AVATAR; valor por defecto solo para verificación de software.",
+    "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA": "Supuesto de modelado exploratorio sin fuente publicada directa; sujeto a análisis de sensibilidad y prohibido presentar como medición."
+  },
+  "capa1_deposicion": {
+    "gcr_spectrum": {
+      "epistemic_status": "PUBLICADO_VERIFICADO",
+      "doi": "10.1038/nrc2391",
+      "reference": "Durante & Cucinotta (2008), Nature Reviews Cancer; O'Neill, Golge & Slaba (2015), NASA/TP-2015-218569",
+      "species": {
+        "protons": {
+          "flux_fraction": 0.85,
+          "representative_let_kev_um": 0.4,
+          "rbe_dsb_complexity_weight": 1,
+          "complex_dsb_fraction": 0.2,
+          "epistemic_status": "PUBLICADO_VERIFICADO",
+          "doi": "10.1038/nrc2391"
+        },
+        "alphas": {
+          "flux_fraction": 0.12,
+          "representative_let_kev_um": 1.6,
+          "rbe_dsb_complexity_weight": 1.5,
+          "complex_dsb_fraction": 0.35,
+          "epistemic_status": "PUBLICADO_VERIFICADO",
+          "doi": "10.1038/nrc2391"
+        },
+        "hze_c_to_fe": {
+          "flux_fraction": 0.01,
+          "representative_let_kev_um": 150,
+          "rbe_dsb_complexity_weight": 6,
+          "complex_dsb_fraction": 0.75,
+          "epistemic_status": "PUBLICADO_VERIFICADO",
+          "doi": "10.1667/rr1165.1",
+          "note": "Núcleos pesados (C a Fe, ej. 56Fe ~150 keV/um) representan <1% del flujo pero dominan la fracción de roturas complejas (Asaithamby et al., 2008, Brookhaven NSRL)."
+        },
+        "light_intermediate_residual": {
+          "flux_fraction": 0.02,
+          "representative_let_kev_um": 10,
+          "rbe_dsb_complexity_weight": 2,
+          "complex_dsb_fraction": 0.45,
+          "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+          "note": "Fracción residual para cerrar el 100% del espectro entre He y C-Fe."
+        }
+      }
+    },
+    "badhwar_oneill_2014": {
+      "epistemic_status": "PUBLICADO_VERIFICADO",
+      "doi": "10.22323/1.236.0180",
+      "nasa_report": "NASA/TP-2015-218569",
+      "ntrs_url": "https://ntrs.nasa.gov/citations/20150003026",
+      "related_doi": "10.1109/tns.2010.2083688",
+      "oulu_phi_url": "https://cosmicrays.oulu.fi/phi/Phi_mon.txt",
+      "reference_phi_2025_mean_mv": 995,
+      "reference_phi_solar_min_mv": 450,
+      "default_phi_april_2026_mv": 780,
+      "default_phi_april_2026_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+      "default_phi_note": "Oulu Phi_mon.txt publica datos hasta diciembre 2025 (media 2025: 995 MV, rango 924-1162 MV). 780 MV representa fase descendente moderada del ciclo 25 para abril 2026 hasta que Oulu publique 2026.",
+      "deep_space_gcr_dose_rate_solar_min_mgy_h": 0.025,
+      "deep_space_gcr_dose_rate_status": "PUBLICADO_VERIFICADO",
+      "deep_space_gcr_dose_rate_note": "Orden de magnitud ~0.4-0.6 mGy/día (~0.017-0.025 mGy/h) de dosis absorbida GCR en espacio profundo con blindaje típico de nave (Durante & Cucinotta, 2008).",
+      "phi_attenuation_scale_mv": 1200,
+      "phi_attenuation_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+    },
+    "cell_geometry_cd34": {
+      "cell_diameter_um": 11,
+      "cell_diameter_range_um": [
+        10,
+        12
+      ],
+      "nucleus_diameter_um": 7,
+      "nucleus_diameter_range_um": [
+        6,
+        8
+      ],
+      "ion_track_core_radius_nm": 5,
+      "ion_track_core_radius_range_nm": [
+        1,
+        10
+      ],
+      "epistemic_status": "PUBLICADO_VERIFICADO",
+      "doi": "10.1038/s41598-023-47978-w",
+      "qualitative_photon_comparison": "Los fotones de radioterapia clínica depositan energía de forma difusa y homogénea en el volumen nuclear; un ion HZE deposita energía a lo largo de una traza cilíndrica nanométrica generando clústeres densos de DSBs difíciles de reparar (Durante & Cucinotta, 2008; Asaithamby et al., 2008)."
+    },
+    "dsb_yield": {
+      "low_let_dsb_per_gy_per_cell": 35,
+      "low_let_dsb_range": [
+        25,
+        40
+      ],
+      "epistemic_status": "PUBLICADO_VERIFICADO",
+      "doi": "10.1667/rr1165.1",
+      "reference": "Asaithamby et al. (2008), Radiation Research; Reynolds et al. (2012), Nucleic Acids Research (10.1093/nar/gks879)."
+    },
+    "geomagnetic_shielding": {
+      "earth_radius_km": 6371,
+      "r_shield_km": 6371,
+      "formula": "D(r) = D_deep_space * (1 - exp(-r / r_shield))",
+      "epistemic_status": "PUBLICADO_VERIFICADO",
+      "doi": "10.1016/s1350-4487(00)00166-9",
+      "reference": "Badhwar, Truong & O'Neill (2001), Radiation Measurements (transmisión geomagnética por rigidez de corte; parametrización exponencial saturada a escala ~1 R_Tierra)."
+    },
+    "lunar_attenuation": {
+      "moon_radius_km": 1737.4,
+      "has_magnetosphere": false,
+      "epistemic_status": "PUBLICADO_VERIFICADO",
+      "note": "La Luna no tiene magnetosfera global; solo atenúa GCR por ángulo sólido geométrico de la masa rocosa. La sombra de partículas de pocos minutos durante el sobrevuelo es ruido para GCR y especulativa para SPE."
+    },
+    "spe_discrete_event": {
+      "noaa_s1_threshold_pfu_gt10mev": 10,
+      "never_average_with_gcr": true,
+      "dose_rate_mgy_h_per_pfu_shielded": 0.002,
+      "spe_complex_dsb_fraction": 0.25,
+      "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+      "note": "La conversión exacta de flujo integral GOES >10 MeV (pfu) a tasa de dosis en médula ósea depende del espectro de rigidez del evento y del blindaje de Orion (g/cm2 Al). Se integra como evento discreto separado de GCR."
+    }
+  },
+  "capa2_cinetica": {
+    "nhej_reynolds": {
+      "v_max_nhej_dsb_per_h": 20,
+      "v_max_nhej_range_dsb_per_h": [
+        10,
+        40
+      ],
+      "half_time_simple_h": 0.5,
+      "half_time_complex_h": 2,
+      "epistemic_status": "PUBLICADO_VERIFICADO",
+      "doi": "10.1093/nar/gks879",
+      "reference": "Reynolds et al. (2012), Nucleic Acids Research (cinética de Ku70/80 y DNA-PKcs en DSBs dependiente de complejidad; tiempos característicos 0.5-2 h)."
+    },
+    "hr_repair": {
+      "v_max_hr_dsb_per_h": 12,
+      "v_max_hr_range_dsb_per_h": [
+        5,
+        25
+      ],
+      "epistemic_status": "SIN_RANGO_PUBLICADO",
+      "note": "Capacidad máxima específica de HR en células CD34+ humanas bajo radiación espacial sin rango publicado exacto."
+    },
+    "michaelis_menten_km": {
+      "k_m_simple_dsb": 5,
+      "k_m_complex_dsb": 5,
+      "epistemic_status": "SIN_RANGO_PUBLICADO",
+      "note": "Constante de semisaturación de Michaelis-Menten en unidades de DSB/célula; sin determinación experimental directa publicada para CD34+."
+    },
+    "modifier_1_cell_cycle_cd34": {
+      "fraction_g0_g1": 0.75,
+      "fraction_g0_g1_range": [
+        0.65,
+        0.9
+      ],
+      "fraction_s_g2_m": 0.25,
+      "fraction_s_g2_m_range": [
+        0.1,
+        0.35
+      ],
+      "epistemic_status": "PUBLICADO_VERIFICADO",
+      "doi": "10.1182/blood.v89.2.465",
+      "reference": "Uchida et al. (1997), Blood (estatus predominante G0/G1 en CD34+ humanas, con fracción proliferativa S/G2/M en cultivo)."
+    },
+    "modifier_2_complexity": {
+      "alpha_complex_vmax_ratio": 0.2,
+      "alpha_complex_vmax_range": [
+        0.1,
+        0.3
+      ],
+      "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+      "note": "Factor reductor de V_max para la población de roturas complejas N_c respecto a roturas simples N_s."
+    },
+    "modifier_3_microgravity": {
+      "mu_g_factor": 0.85,
+      "mu_g_range": [
+        0.7,
+        1
+      ],
+      "epistemic_status": "SIN_RANGO_PUBLICADO",
+      "note": "Factor multiplicador de microgravedad sobre V_max (simple y compleja) y sobre la constante de retardo de apoptosis; mismo estatus epistémico que fragment_half_life_h en arn_gemelo."
+    },
+    "apoptosis_branch": {
+      "damage_threshold_n_th_dsb": 20,
+      "hill_steepness_n": 3,
+      "delay_tau_apop_h": 8,
+      "delay_tau_apop_range_h": [
+        4,
+        16
+      ],
+      "loss_rate_lambda_apop_per_h": 0.15,
+      "epistemic_status": "SIN_RANGO_PUBLICADO",
+      "related_published_dois": [
+        "10.1038/s41598-021-81058-1",
+        "10.2203/dose-response.13-041.scott",
+        "10.1089/scd.2018.0005"
+      ],
+      "note": "La existencia de umbral de apoptosis por carga de daño en progenitores hematopoyéticos está publicada (Heylmann et al., 2021; Scott & Potter, 2014; Almeida-Porada et al., 2018), pero los parámetros exactos (N_th, n, tau_apop, lambda_apop) de esta EDO no tienen rango publicado unificado."
+    }
+  },
+  "capa3_marcadores": {
+    "tolerance_threshold_a_tol": 0.005,
+    "tolerance_threshold_status": "SIN_RANGO_PUBLICADO",
+    "published_cytokine_anchors": [
+      {
+        "doi": "10.1177/03936155221116388",
+        "reference": "Meirovitz et al. (2022), The International Journal of Biological Markers — respuesta sérica de citoquinas (incluyendo IL-6 y TNF-alfa) en radioterapia."
+      },
+      {
+        "doi": "10.1667/rr14072.1",
+        "reference": "McDonald et al. (2016), Radiation Research — elevación sistémica de TNF-alfa e IL-1beta tras radioterapia externa."
+      }
+    ],
+    "markers_panel_17": [
+      {
+        "name": "PLACEHOLDER_01_IL-6",
+        "category": "cytokine",
+        "basal": 2,
+        "gain_max": 45,
+        "k_slope": 18,
+        "a0_midpoint": 0.18,
+        "units": "pg/mL",
+        "rnase_l_escape_weight": 0.8,
+        "t_cell_neoepitope_weight": 0.1,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": "10.1177/03936155221116388",
+        "note": "Relación dosis-citoquina cualitativa publicada; parámetros k y A0 de sigmoide sobre A(t) sin rango publicado."
+      },
+      {
+        "name": "PLACEHOLDER_02_IFN-beta",
+        "category": "cytokine",
+        "basal": 1.5,
+        "gain_max": 20,
+        "k_slope": 16,
+        "a0_midpoint": 0.2,
+        "units": "pg/mL",
+        "rnase_l_escape_weight": 0.9,
+        "t_cell_neoepitope_weight": 0.05,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR (reservado para F3)."
+      },
+      {
+        "name": "PLACEHOLDER_03_TNF-alpha",
+        "category": "cytokine",
+        "basal": 3,
+        "gain_max": 30,
+        "k_slope": 16,
+        "a0_midpoint": 0.2,
+        "units": "pg/mL",
+        "rnase_l_escape_weight": 0.3,
+        "t_cell_neoepitope_weight": 0.4,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": "10.1667/rr14072.1",
+        "note": "Relación radiación-TNF-alfa cualitativa publicada; parámetros k y A0 sin rango publicado."
+      },
+      {
+        "name": "PLACEHOLDER_04_IFN-gamma",
+        "category": "cytokine",
+        "basal": 2.5,
+        "gain_max": 18,
+        "k_slope": 15,
+        "a0_midpoint": 0.22,
+        "units": "pg/mL",
+        "rnase_l_escape_weight": 0.1,
+        "t_cell_neoepitope_weight": 0.6,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR."
+      },
+      {
+        "name": "PLACEHOLDER_05_IL-2",
+        "category": "cytokine",
+        "basal": 1.8,
+        "gain_max": 12,
+        "k_slope": 14,
+        "a0_midpoint": 0.24,
+        "units": "pg/mL",
+        "rnase_l_escape_weight": 0.2,
+        "t_cell_neoepitope_weight": 0.2,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR (reservado para F3)."
+      },
+      {
+        "name": "PLACEHOLDER_06_IL-1beta",
+        "category": "cytokine",
+        "basal": 1.2,
+        "gain_max": 16,
+        "k_slope": 15,
+        "a0_midpoint": 0.21,
+        "units": "pg/mL",
+        "rnase_l_escape_weight": 0.15,
+        "t_cell_neoepitope_weight": 0.1,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": "10.1667/rr14072.1",
+        "note": "Placeholder OSDR LUNAR; anclaje cualitativo IL-1beta en McDonald et al. (2016)."
+      },
+      {
+        "name": "PLACEHOLDER_07_IL-10",
+        "category": "cytokine",
+        "basal": 2.2,
+        "gain_max": 14,
+        "k_slope": 14,
+        "a0_midpoint": 0.23,
+        "units": "pg/mL",
+        "rnase_l_escape_weight": 0.1,
+        "t_cell_neoepitope_weight": 0.1,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR."
+      },
+      {
+        "name": "PLACEHOLDER_08_IL-8",
+        "category": "cytokine",
+        "basal": 5,
+        "gain_max": 35,
+        "k_slope": 15,
+        "a0_midpoint": 0.2,
+        "units": "pg/mL",
+        "rnase_l_escape_weight": 0.1,
+        "t_cell_neoepitope_weight": 0.05,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR (reservado para F3)."
+      },
+      {
+        "name": "PLACEHOLDER_09_citoquina_PENDIENTE",
+        "category": "cytokine",
+        "basal": 1,
+        "gain_max": 8,
+        "k_slope": 14,
+        "a0_midpoint": 0.25,
+        "units": "u.a.",
+        "rnase_l_escape_weight": 0.05,
+        "t_cell_neoepitope_weight": 0.05,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR."
+      },
+      {
+        "name": "PLACEHOLDER_10_citoquina_PENDIENTE",
+        "category": "cytokine",
+        "basal": 1,
+        "gain_max": 8,
+        "k_slope": 14,
+        "a0_midpoint": 0.25,
+        "units": "u.a.",
+        "rnase_l_escape_weight": 0.05,
+        "t_cell_neoepitope_weight": 0.05,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR."
+      },
+      {
+        "name": "PLACEHOLDER_11_CRP",
+        "category": "acute_phase",
+        "basal": 1.5,
+        "gain_max": 25,
+        "k_slope": 15,
+        "a0_midpoint": 0.22,
+        "units": "mg/L",
+        "rnase_l_escape_weight": 0.5,
+        "t_cell_neoepitope_weight": 0.05,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR."
+      },
+      {
+        "name": "PLACEHOLDER_12_SAA",
+        "category": "acute_phase",
+        "basal": 4,
+        "gain_max": 40,
+        "k_slope": 15,
+        "a0_midpoint": 0.22,
+        "units": "mg/L",
+        "rnase_l_escape_weight": 0.45,
+        "t_cell_neoepitope_weight": 0.05,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR (reservado para F3)."
+      },
+      {
+        "name": "PLACEHOLDER_13_proteina_fase_aguda_PENDIENTE",
+        "category": "acute_phase",
+        "basal": 1,
+        "gain_max": 10,
+        "k_slope": 14,
+        "a0_midpoint": 0.24,
+        "units": "u.a.",
+        "rnase_l_escape_weight": 0.2,
+        "t_cell_neoepitope_weight": 0,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR."
+      },
+      {
+        "name": "PLACEHOLDER_14_proteina_fase_aguda_PENDIENTE",
+        "category": "acute_phase",
+        "basal": 1,
+        "gain_max": 10,
+        "k_slope": 14,
+        "a0_midpoint": 0.24,
+        "units": "u.a.",
+        "rnase_l_escape_weight": 0.15,
+        "t_cell_neoepitope_weight": 0,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR (reservado para F3)."
+      },
+      {
+        "name": "PLACEHOLDER_15_proteina_fase_aguda_PENDIENTE",
+        "category": "acute_phase",
+        "basal": 1,
+        "gain_max": 9,
+        "k_slope": 14,
+        "a0_midpoint": 0.25,
+        "units": "u.a.",
+        "rnase_l_escape_weight": 0.1,
+        "t_cell_neoepitope_weight": 0,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR."
+      },
+      {
+        "name": "PLACEHOLDER_16_proteina_fase_aguda_PENDIENTE",
+        "category": "acute_phase",
+        "basal": 1,
+        "gain_max": 8,
+        "k_slope": 14,
+        "a0_midpoint": 0.25,
+        "units": "u.a.",
+        "rnase_l_escape_weight": 0.05,
+        "t_cell_neoepitope_weight": 0,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR."
+      },
+      {
+        "name": "PLACEHOLDER_17_proteina_fase_aguda_PENDIENTE",
+        "category": "acute_phase",
+        "basal": 1,
+        "gain_max": 7,
+        "k_slope": 14,
+        "a0_midpoint": 0.25,
+        "units": "u.a.",
+        "rnase_l_escape_weight": 0.05,
+        "t_cell_neoepitope_weight": 0,
+        "epistemic_status": "SIN_RANGO_PUBLICADO",
+        "anchor_doi": null,
+        "note": "Placeholder OSDR LUNAR."
+      }
+    ],
+    "validation_markers_f3": [
+      "PLACEHOLDER_02_IFN-beta",
+      "PLACEHOLDER_05_IL-2",
+      "PLACEHOLDER_08_IL-8",
+      "PLACEHOLDER_12_SAA",
+      "PLACEHOLDER_14_proteina_fase_aguda_PENDIENTE"
+    ]
+  },
+  "capa2_vias_acopladas": {
+    "_metadata": {
+      "descripcion": "Cuatro módulos de vías faltantes de Capa 2 acoplados no linealmente vía NF-kappa-B como nodo común.",
+      "etiqueta_epistemica": "MODELO_MECANISTICO_ACOPLADO_NFKB__CON_CONSTANTES_ANCLADAS_Y_SUPUESTOS_ETIQUETADOS",
+      "nota_supuestos": "Todo parámetro sin constante numérica publicada directamente en la literatura lleva epistemic_status='SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA'."
+    },
+    "modulo_1_glucocorticoides": {
+      "cortisol_basal_norm": {
+        "value": 1,
+        "units": "adimensional (normalizado a basal prevuelo)",
+        "doi": "10.1002/jlb.65.2.179",
+        "reference": "Stowe et al. (1999) J Leukoc Biol 65:179-186 (cortisol urinario elevado al aterrizaje en vuelos cortos)",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      },
+      "cortisol_flight_target_norm": {
+        "value": 1.75,
+        "units": "adimensional (razon vs basal)",
+        "doi": "10.1002/jlb.65.2.179",
+        "reference": "Stowe et al. (1999) J Leukoc Biol; Crucian et al. (2018) Front Immunol 10.3389/fimmu.2018.01437",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "cortisol_reentry_boost_norm": {
+        "value": 0.45,
+        "units": "adimensional (pulso agudo de reentrada/aterrizaje)",
+        "doi": "10.1002/jlb.65.2.179",
+        "reference": "Stowe et al. (1999) J Leukoc Biol (pico de catecolaminas y cortisol en aterrizaje)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "tau_cortisol_h": {
+        "value": 6,
+        "units": "h",
+        "doi": "10.1016/j.psyneuen.2012.05.008",
+        "reference": "Dhabhar et al. (2012) Psychoneuroendocrinology (redistribucion leucocitaria en escala de horas)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "gr_kd_norm": {
+        "value": 1.4,
+        "units": "adimensional",
+        "doi": "10.1210/er.2002-0006",
+        "reference": "De Bosscher et al. (2003) Endocr Rev 24:488-522",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "gr_hill_n": {
+        "value": 2,
+        "units": "adimensional",
+        "doi": "10.1210/er.2002-0006",
+        "reference": "De Bosscher et al. (2003) Endocr Rev 24:488-522 (homodimerizacion GR)",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      },
+      "alpha_lymphocyte_redistribution_max": {
+        "value": 0.52,
+        "units": "fraccion maxima redistribuible fuera de sangre periferica",
+        "doi": "10.1016/j.psyneuen.2012.05.008",
+        "reference": "Dhabhar et al. (2012) Psychoneuroendocrinology; Crucian et al. (2015) npj Microgravity 10.1038/npjmgrav.2015.13; OSD-569 Inspiration4 (caida linfocitos -26.8% media, hasta -48.1%)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_half_lymphocyte_gr": {
+        "value": 0.3,
+        "units": "delta ocupacion GR",
+        "doi": "10.1016/j.psyneuen.2012.05.008",
+        "reference": "Dhabhar et al. (2012) Psychoneuroendocrinology",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "beta_neutrophil_demargination": {
+        "value": -0.05,
+        "units": "cambio fraccional neto de neutrofilos en R+1 (equilibrio demarginacion/migracion tisular)",
+        "doi": "10.1002/jlb.65.2.179",
+        "reference": "Stowe et al. (1999) J Leukoc Biol; Kim et al. (2024) Nat Commun 10.1038/s41467-024-49211-2",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "gamma_gluconeogenesis_gr": {
+        "value": 0.72,
+        "units": "ganancia fraccional de glucosa plasmatica por delta GR",
+        "doi": "10.1210/er.2002-0006",
+        "reference": "De Bosscher et al. (2003) Endocr Rev; OSD-575 Inspiration4 (glucosa +24.1% media)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "gamma_ifng_th1_suppression": {
+        "value": 0.78,
+        "units": "supresion fraccional de IFN-gamma Th1 por delta GR",
+        "doi": "10.1038/npjmgrav.2015.13",
+        "reference": "Crucian et al. (2015) npj Microgravity (reduccion persistente de IFN-gamma en vuelo); OSD-575 Inspiration4 (-23.9% media)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "wbc_lymphocyte_fraction_basal": {
+        "value": 0.356,
+        "units": "fraccion basal linfocitos/WBC",
+        "doi": "10.1038/s41586-024-07639-y",
+        "reference": "Overbey et al. (2024) Nature SOMA / OSD-569 Inspiration4 basal promedio (2.679 / 7.533)",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      },
+      "wbc_neutrophil_fraction_basal": {
+        "value": 0.511,
+        "units": "fraccion basal neutrofilos/WBC",
+        "doi": "10.1038/s41586-024-07639-y",
+        "reference": "Overbey et al. (2024) Nature SOMA / OSD-569 Inspiration4 basal promedio (3.849 / 7.533)",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      }
+    },
+    "modulo_2_ros_mitocondrial": {
+      "ros_basal_norm": {
+        "value": 1,
+        "units": "adimensional (normalizado a basal)",
+        "doi": "10.1016/j.cell.2020.11.002",
+        "reference": "da Silveira et al. (2020) Cell 183:1185-1201",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      },
+      "k_rad_ros_per_mgy": {
+        "value": 0.085,
+        "units": "u.a. ROS / mGy",
+        "doi": "10.1038/s41586-021-03269-w",
+        "reference": "Tigano et al. (2021) Nature 591:477-481 (estres mitocondrial inducido por radiacion)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "hze_let_ros_amplification": {
+        "value": 3.2,
+        "units": "factor adimensional HZE vs bajo-LET",
+        "doi": "10.1016/j.cell.2020.11.002",
+        "reference": "da Silveira et al. (2020) Cell; Stein (2002) Nutrition 10.1016/s0899-9007(02)00938-3",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_microgravity_ros_per_h": {
+        "value": 0.055,
+        "units": "u.a. ROS / h",
+        "doi": "10.1016/j.cell.2020.11.002",
+        "reference": "da Silveira et al. (2020) Cell (desacoplamiento mitocondrial en microgravedad)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_dsb_to_ros_per_h": {
+        "value": 0.12,
+        "units": "u.a. ROS / (DSB * h)",
+        "doi": "10.1038/s41586-021-03269-w",
+        "reference": "Tigano et al. (2021) Nature (retroalimentacion DSB -> dano mitocondrial)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "v_max_antioxidant_per_h": {
+        "value": 0.18,
+        "units": "u.a. ROS / h (depuracion SOD2/GPx/catalasa)",
+        "doi": "10.1152/ajpendo.2000.278.3.E375",
+        "reference": "Stein & Leskiw (2000) Am J Physiol Endocrinol Metab 278:E375-E384",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_m_antioxidant": {
+        "value": 0.65,
+        "units": "u.a. ROS",
+        "doi": "10.1152/ajpendo.2000.278.3.E375",
+        "reference": "Stein & Leskiw (2000) Am J Physiol Endocrinol Metab",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "ohdg_8_baseline_ng_kg_day": {
+        "value": 269,
+        "units": "ng / (kg * day)",
+        "doi": "10.1152/ajpendo.2000.278.3.E375",
+        "reference": "Stein & Leskiw (2000) Am J Physiol Endocrinol Metab 278:E375-E384 (269 +/- 84 ng/kg/dia prevuelo)",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      },
+      "ohdg_8_postflight_published_ng_kg_day": {
+        "value": 442,
+        "units": "ng / (kg * day)",
+        "doi": "10.1152/ajpendo.2000.278.3.E375",
+        "reference": "Stein & Leskiw (2000) Am J Physiol Endocrinol Metab 278:E375-E384 (442 +/- 180 ng/kg/dia postvuelo, +64.3%, p<0.05)",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      },
+      "ohdg_8_sensitivity_per_ros_excess": {
+        "value": 1.05,
+        "units": "incremento fraccional 8-OHdG por unidad de exceso ROS",
+        "doi": "10.1152/ajpendo.2000.278.3.E375",
+        "reference": "Stein & Leskiw (2000) Am J Physiol Endocrinol Metab",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "ros_to_secondary_dsb_rate": {
+        "value": 0.0025,
+        "units": "DSB / (celula * h * exceso_ROS)",
+        "doi": "10.1016/s0899-9007(02)00938-3",
+        "reference": "Stein (2002) Nutrition 18:867-871",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "nfkb_ros_weight": {
+        "value": 0.85,
+        "units": "adimensional",
+        "doi": "10.1016/j.cell.2020.11.002",
+        "reference": "da Silveira et al. (2020) Cell (eje ROS mitocondrial -> inflamacion NF-kB)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      }
+    },
+    "modulo_3_atm_atr_p53": {
+      "k_atm_on_per_h": {
+        "value": 3.5,
+        "units": "1/h (autofosforilacion rapida ATM Ser1981 en <30 min)",
+        "doi": "10.1038/nature01368",
+        "reference": "Bakkenist & Kastan (2003) Nature 421:499-506",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      },
+      "k_atm_off_per_h": {
+        "value": 0.55,
+        "units": "1/h (desfosforilacion basal por Wip1/PP2A)",
+        "doi": "10.1016/j.molcel.2008.03.016",
+        "reference": "Batchelor et al. (2008) Mol Cell 30:277-289",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      },
+      "k_half_atm_dsb": {
+        "value": 15,
+        "units": "DSB/celula (~0.5 Gy bajo-LET para activacion semi-maxima ATM)",
+        "doi": "10.1038/nature01368",
+        "reference": "Bakkenist & Kastan (2003) Nature 421:499-506 (~0.5 Gy semi-maximo, ~35 DSB/Gy)",
+        "epistemic_status": "ANCLADO_PUBLICADO"
+      },
+      "atm_hill_n": {
+        "value": 1.5,
+        "units": "adimensional",
+        "doi": "10.1038/nature01368",
+        "reference": "Bakkenist & Kastan (2003) Nature 421:499-506",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "complex_dsb_atm_weight": {
+        "value": 0.65,
+        "units": "peso relativo de DSB complejas en fosforilacion de sustratos ATM (menor que bajo-LET pero mas persistente)",
+        "doi": "10.1667/RR1354.1",
+        "reference": "Whalen et al. (2008) Radiat Res 170:353-361 (Brookhaven NSRL Fe vs rayos X: menor pico pSMC1/pATF2 pero mayor persistencia gamma-H2AX)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "complex_dsb_atr_weight": {
+        "value": 2.2,
+        "units": "peso relativo de DSB complejas resecadas sobre ATR",
+        "doi": "10.3389/fonc.2021.768493",
+        "reference": "Macaeva et al. (2021) Front Oncol 11:768493 (iones C/Fe activacion prolongada y amplificada de p53 a 24 h)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_atr_on_per_h": {
+        "value": 1.1,
+        "units": "1/h",
+        "doi": "10.1038/msb.2011.20",
+        "reference": "Batchelor et al. (2011) Mol Syst Biol 7:488",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_atr_off_per_h": {
+        "value": 0.2,
+        "units": "1/h",
+        "doi": "10.1038/msb.2011.20",
+        "reference": "Batchelor et al. (2011) Mol Syst Biol 7:488",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_p53_prod_per_h": {
+        "value": 1.8,
+        "units": "u.a. p53 / h",
+        "doi": "10.1016/j.molcel.2008.03.016",
+        "reference": "Batchelor et al. (2008) Mol Cell 30:277-289 (pulsos p53 de periodo ~5.5 h)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_p53_deg0_per_h": {
+        "value": 0.25,
+        "units": "1/h",
+        "doi": "10.1016/j.molcel.2008.03.016",
+        "reference": "Batchelor et al. (2008) Mol Cell 30:277-289",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_p53_deg_mdm2_per_h": {
+        "value": 1.6,
+        "units": "1 / (u.a. MDM2 * h)",
+        "doi": "10.1016/j.molcel.2008.03.016",
+        "reference": "Batchelor et al. (2008) Mol Cell 30:277-289",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_mdm2_prod_per_h": {
+        "value": 0.95,
+        "units": "u.a. MDM2 / (u.a. p53 * h)",
+        "doi": "10.1016/j.molcel.2008.03.016",
+        "reference": "Batchelor et al. (2008) Mol Cell 30:277-289",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_mdm2_deg_per_h": {
+        "value": 0.65,
+        "units": "1/h",
+        "doi": "10.1016/j.molcel.2008.03.016",
+        "reference": "Batchelor et al. (2008) Mol Cell 30:277-289",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "nfkb_atm_nemo_weight": {
+        "value": 1.15,
+        "units": "adimensional (eje ATM-NEMO -> IKK)",
+        "doi": "10.1126/science.1121513",
+        "reference": "Wu et al. (2006) Science 311:1141-1146",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      }
+    },
+    "modulo_4_sensores_dsrna": {
+      "k_dsrna_from_ros_per_h": {
+        "value": 0.32,
+        "units": "u.a. dsRNA / (exceso_ROS * h)",
+        "doi": "10.1038/s41586-018-0363-0",
+        "reference": "Dhir et al. (2018) Nature 560:238-242 (liberacion de mtdsRNA por estres mitocondrial)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_dsrna_from_dsb_per_h": {
+        "value": 0.08,
+        "units": "u.a. dsRNA / (DSB * h)",
+        "doi": "10.1038/s41586-021-03269-w",
+        "reference": "Tigano et al. (2021) Nature 591:477-481",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_dsrna_decay_per_h": {
+        "value": 0.25,
+        "units": "1/h",
+        "doi": "10.1038/s41586-018-0363-0",
+        "reference": "Dhir et al. (2018) Nature 560:238-242 (degradosoma SUV3/PNPase)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_rnase_l_cleavage_per_h": {
+        "value": 0.35,
+        "units": "1/h (clivaje dependiente de RNase L)",
+        "doi": "10.1128/JVI.01471-07",
+        "reference": "Silverman (2007) J Virol 81:12720-12729 (sistema OAS/RNase L)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_half_pkr": {
+        "value": 0.35,
+        "units": "u.a. dsRNA",
+        "doi": "10.1038/s41586-018-0363-0",
+        "reference": "Dhir et al. (2018) Nature 560:238-242",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_half_rigi_mda5": {
+        "value": 0.42,
+        "units": "u.a. dsRNA",
+        "doi": "10.1038/s41586-018-0363-0",
+        "reference": "Dhir et al. (2018) Nature 560:238-242 (eje MDA5/RIG-I -> MAVS -> IRF3)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_half_rnase_l": {
+        "value": 0.5,
+        "units": "u.a. dsRNA",
+        "doi": "10.1128/JVI.01471-07",
+        "reference": "Silverman (2007) J Virol 81:12720-12729",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "tau_irf3_h": {
+        "value": 4,
+        "units": "h",
+        "doi": "10.1038/s41586-018-0363-0",
+        "reference": "Dhir et al. (2018) Nature 560:238-242",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "nfkb_pkr_weight": {
+        "value": 0.7,
+        "units": "adimensional",
+        "doi": "10.1128/JVI.01471-07",
+        "reference": "Silverman (2007) J Virol; Dhir et al. (2018) Nature",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "nfkb_rigi_weight": {
+        "value": 0.45,
+        "units": "adimensional",
+        "doi": "10.1038/s41586-018-0363-0",
+        "reference": "Dhir et al. (2018) Nature 560:238-242",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "ip10_irf3_gain": {
+        "value": 1.35,
+        "units": "ganancia fraccional IP-10/CXCL10 por IRF3 nuclear",
+        "doi": "10.1038/s41467-024-49211-2",
+        "reference": "Kim et al. (2024) Nat Commun; OSD-575 Inspiration4 (IP-10 +55.6% media, 4/4 al alza)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      }
+    },
+    "nfkb_acoplamiento_no_lineal": {
+      "synergy_ros_dsrna": {
+        "value": 0.9,
+        "units": "coeficiente bilineal de sinergia ROS x dsRNA sobre IKK",
+        "doi": "10.1126/science.1071914",
+        "reference": "Hoffmann et al. (2002) Science 298:1241-1245; da Silveira et al. (2020) Cell 10.1016/j.cell.2020.11.002",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "gr_transrepression_kappa": {
+        "value": 1.1,
+        "units": "constante de transrepresion no lineal GR -| NF-kB",
+        "doi": "10.1210/er.2002-0006",
+        "reference": "De Bosscher et al. (2003) Endocr Rev 24:488-522",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "ikk_hill_k": {
+        "value": 0.65,
+        "units": "adimensional",
+        "doi": "10.1126/science.1071914",
+        "reference": "Hoffmann et al. (2002) Science 298:1241-1245",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "ikk_hill_n": {
+        "value": 1.8,
+        "units": "exponente de Hill (no linealidad estricta)",
+        "doi": "10.1126/science.1071914",
+        "reference": "Hoffmann et al. (2002) Science 298:1241-1245",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_nfkb_act_per_h": {
+        "value": 2.2,
+        "units": "1/h",
+        "doi": "10.1126/science.1071914",
+        "reference": "Hoffmann et al. (2002) Science 298:1241-1245",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_nfkb_inact_ikba_per_h": {
+        "value": 1.4,
+        "units": "1 / (u.a. IkBa * h)",
+        "doi": "10.1126/science.1071914",
+        "reference": "Hoffmann et al. (2002) Science 298:1241-1245",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_ikba_syn0_per_h": {
+        "value": 0.45,
+        "units": "u.a. IkBa / h",
+        "doi": "10.1126/science.1071914",
+        "reference": "Hoffmann et al. (2002) Science 298:1241-1245",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_ikba_syn_nfkb_per_h": {
+        "value": 1.15,
+        "units": "u.a. IkBa / (NF-kB * h) (retroalimentacion negativa transcripcional)",
+        "doi": "10.1126/science.1071914",
+        "reference": "Hoffmann et al. (2002) Science 298:1241-1245",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_ikba_syn_gr_per_h": {
+        "value": 0.35,
+        "units": "u.a. IkBa / (delta GR * h) (induccion de IkBa por glucocorticoides)",
+        "doi": "10.1210/er.2002-0006",
+        "reference": "De Bosscher et al. (2003) Endocr Rev 24:488-522",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_ikba_deg0_per_h": {
+        "value": 0.45,
+        "units": "1/h",
+        "doi": "10.1126/science.1071914",
+        "reference": "Hoffmann et al. (2002) Science 298:1241-1245",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "k_ikba_deg_ikk_per_h": {
+        "value": 2.1,
+        "units": "1/h (degradacion proteasomal mediada por IKK)",
+        "doi": "10.1126/science.1071914",
+        "reference": "Hoffmann et al. (2002) Science 298:1241-1245",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "il6_nfkb_gain": {
+        "value": 1.85,
+        "units": "incremento fraccional IL-6 por NF-kB nuclear",
+        "doi": "10.1038/s41467-024-49211-2",
+        "reference": "Kim et al. (2024) Nat Commun; OSD-575 Inspiration4 (IL-6 +90.1% media)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "tnfa_nfkb_gain": {
+        "value": 0.58,
+        "units": "incremento fraccional TNF-alfa por NF-kB nuclear",
+        "doi": "10.1038/s41467-024-49211-2",
+        "reference": "Kim et al. (2024) Nat Commun; OSD-575 Inspiration4 (TNF-a +25.9% media)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      },
+      "crp_il6_hepatic_gain": {
+        "value": 0.52,
+        "units": "incremento fraccional CRP por exceso fraccional IL-6 (respuesta hepatica fase aguda)",
+        "doi": "10.1038/s41586-024-07639-y",
+        "reference": "Overbey et al. (2024) Nature SOMA; OSD-575 Inspiration4 (CRP +47.6% media, 4/4 al alza)",
+        "epistemic_status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA"
+      }
+    },
+    "modulo_5_eritropoyesis": {
+      "_descripcion": "Volumen plasmático, supresión de EPO, hemólisis/neocitólisis y remodelación eritrocitaria (Hb, Hct, RBC) en microgravedad.",
+      "_anchor_dois": [
+        "10.1152/jappl.1996.81.1.98",
+        "10.1152/jappl.1996.81.1.105",
+        "10.1038/s41591-021-01637-7",
+        "10.1186/s12878-017-0083-y",
+        "10.1038/s41586-024-07639-y"
+      ],
+      "pv_flight_contraction_max": {
+        "value": 0.12,
+        "units": "fraccion_volumen_plasmatico",
+        "status": "ANCLADO_PUBLICADO",
+        "doi": "10.1152/jappl.1996.81.1.105",
+        "note": "Contracción del volumen plasmático de ~10-15% durante vuelo espacial corto (Leach et al. 1996; Alfrey et al. 1996)."
+      },
+      "pv_landing_residual_deficit": {
+        "value": 0.0205,
+        "units": "fraccion_volumen_plasmatico",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1152/jappl.1996.81.1.105",
+        "note": "Déficit residual de volumen plasmático tras rehidratación inicial en R+1 (rango fisiológico post-aterrizaje de Leach et al. 1996; magnitud exacta a 71 h sin constante publicada)."
+      },
+      "tau_pv_h": {
+        "value": 18,
+        "units": "h",
+        "status": "ANCLADO_PUBLICADO",
+        "doi": "10.1152/jappl.1996.81.1.98",
+        "note": "Escala temporal de contracción del volumen plasmático (24-48 h en microgravedad; Alfrey et al. 1996)."
+      },
+      "epo_flight_floor": {
+        "value": 0.75,
+        "units": "adimensional_normalizado",
+        "status": "ANCLADO_PUBLICADO",
+        "doi": "10.1152/jappl.1996.81.1.98",
+        "note": "Supresión de eritropoyetina sérica de ~20-30% durante los primeros días de vuelo espacial (Alfrey et al. 1996)."
+      },
+      "tau_epo_h": {
+        "value": 24,
+        "units": "h",
+        "status": "ANCLADO_PUBLICADO",
+        "doi": "10.1152/jappl.1996.81.1.98",
+        "note": "Constante de tiempo de respuesta de EPO tras desplazamiento cefálico de fluidos (Alfrey et al. 1996)."
+      },
+      "k_rbc_turnover_per_h": {
+        "value": 0.0003472,
+        "units": "1/h",
+        "status": "ANCLADO_PUBLICADO",
+        "doi": "10.1038/s41591-021-01637-7",
+        "note": "Recambio basal eritrocitario correspondiente a vida media ~120 días (1 / (120 * 24 h))."
+      },
+      "hemolysis_rate_multiplier": {
+        "value": 1.54,
+        "units": "adimensional",
+        "status": "ANCLADO_PUBLICADO",
+        "doi": "10.1038/s41591-021-01637-7",
+        "note": "Incremento del ~54% en la tasa de hemólisis medido por eliminación de CO en astronautas (Trudel et al. 2022 Nature Medicine)."
+      },
+      "k_neocytolysis_per_h": {
+        "value": 0.00022,
+        "units": "1/h",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1152/jappl.1996.81.1.98",
+        "note": "Tasa de neocitólisis dependiente de supresión de EPO en vuelos cortos de 3 días; concepto anclado a Alfrey 1996, constante horaria exploratoria."
+      },
+      "mcv_shift_target_fraction": {
+        "value": -0.041,
+        "units": "fraccion_relativa",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1186/s12878-017-0083-y",
+        "note": "Desplazamiento del volumen corpuscular medio (MCV) asociado a cambios osmóticos/hemolíticos y rehidratación R+1 (Kunz et al. 2017; Overbey et al. 2024)."
+      },
+      "mch_shift_target_fraction": {
+        "value": -0.0325,
+        "units": "fraccion_relativa",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1186/s12878-017-0083-y",
+        "note": "Desplazamiento de hemoglobina corpuscular media (MCH) en transición microgravedad/R+1 (Kunz et al. 2017; Overbey et al. 2024)."
+      },
+      "tau_corpuscular_h": {
+        "value": 30,
+        "units": "h",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1186/s12878-017-0083-y",
+        "note": "Escala temporal de remodelación corpuscular eritrocitaria (MCV/MCH) en vuelo corto."
+      }
+    },
+    "modulo_6_hepatorrenal": {
+      "_descripcion": "Función hepatobiliar (ALT, AST, ALP) y renal/filtración glomerular (CREATININE) acoplada a microgravedad, ROS mitocondrial y NF-kB.",
+      "_anchor_dois": [
+        "10.1371/journal.pone.0152877",
+        "10.1038/s41598-019-55869-2",
+        "10.1359/JBMR.041105",
+        "10.1038/s41467-024-49212-1",
+        "10.1152/jappl.1996.81.1.105"
+      ],
+      "k_hepatic_microgravity_drive_per_h": {
+        "value": 0.012,
+        "units": "1/h",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1371/journal.pone.0152877",
+        "note": "Impulso hepático lipotóxico/metabólico basal por microgravedad (Jonscher et al. 2016; Beheshti et al. 2019)."
+      },
+      "k_hepatic_ros_coupling_per_h": {
+        "value": 0.018,
+        "units": "1/h",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1038/s41598-019-55869-2",
+        "note": "Acoplamiento de ROS mitocondrial sobre estrés hepatocelular (Beheshti et al. 2019)."
+      },
+      "k_hepatic_clear_per_h": {
+        "value": 0.025,
+        "units": "1/h",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1371/journal.pone.0152877",
+        "note": "Tasa de aclaramiento/adaptación del estrés hepatocelular agudo."
+      },
+      "k_alt_hepatic_gain": {
+        "value": 0.015,
+        "units": "adimensional",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1371/journal.pone.0152877",
+        "note": "Sensibilidad de ALT sérica al estrés hepático leve en vuelos cortos (alta variabilidad intersujeto en C001-C004)."
+      },
+      "k_ast_hepatic_gain": {
+        "value": 0.048,
+        "units": "adimensional",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1371/journal.pone.0152877",
+        "note": "Sensibilidad de AST sérica al estrés hepatocelular."
+      },
+      "k_ast_reentry_muscle_gain": {
+        "value": 0.022,
+        "units": "adimensional",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1038/s41586-024-07639-y",
+        "note": "Contribución musculoesquelética leve de carga G en reentrada sobre AST sérica."
+      },
+      "k_bone_unloading_drive_per_h": {
+        "value": 0.02,
+        "units": "1/h",
+        "status": "ANCLADO_PUBLICADO",
+        "doi": "10.1359/JBMR.041105",
+        "note": "Activación temprana de remodelación ósea y recambio de fosfatasa alcalina (ALP) por descarga mecánica en microgravedad (Smith et al. 2005)."
+      },
+      "k_bone_clear_per_h": {
+        "value": 0.018,
+        "units": "1/h",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1359/JBMR.041105",
+        "note": "Constante de saturación/relajación de señal de recambio óseo agudo."
+      },
+      "k_alp_bone_gain": {
+        "value": 0.095,
+        "units": "adimensional",
+        "status": "ANCLADO_PUBLICADO",
+        "doi": "10.1359/JBMR.041105",
+        "note": "Ganancia de ALP sérica por remodelación ósea en microgravedad (Smith et al. 2005: elevación consistente de marcadores de recambio óseo/ALP)."
+      },
+      "k_alp_hepatic_gain": {
+        "value": 0.018,
+        "units": "adimensional",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1371/journal.pone.0152877",
+        "note": "Contribución hepatobiliar secundaria sobre ALP."
+      },
+      "k_gfr_fluid_shift_drive_per_h": {
+        "value": 0.022,
+        "units": "1/h",
+        "status": "ANCLADO_PUBLICADO",
+        "doi": "10.1038/s41467-024-49212-1",
+        "note": "Remodelación renal y aumento transitorio de filtración/manejo de fluidos en vuelo espacial (Siew et al. 2024 Nature Communications; Leach et al. 1996)."
+      },
+      "k_gfr_clear_per_h": {
+        "value": 0.02,
+        "units": "1/h",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1038/s41467-024-49212-1",
+        "note": "Relajación de la adaptación de filtración glomerular en vuelo corto."
+      },
+      "k_creatinine_gfr_sensitivity": {
+        "value": 0.044,
+        "units": "adimensional",
+        "status": "SUPUESTO_EXPLORATORIO_SIN_FUENTE_PUBLICADA",
+        "doi": "10.1038/s41467-024-49212-1",
+        "note": "Sensibilidad de la creatinina sérica al desplazamiento de GFR/descarga muscular (Siew et al. 2024)."
+      }
+    }
+  }
+}

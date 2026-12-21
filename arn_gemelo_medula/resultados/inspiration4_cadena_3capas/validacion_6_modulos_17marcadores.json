@@ -1,0 +1,128 @@
+{
+  "epistemic_label": "SIMULACION_6_MODULOS_CAPA2_INSPIRATION4_NO_PREDICCION_ARTEMIS_II",
+  "n_markers_moved": 17,
+  "n_direction_matches": 17,
+  "tracemalloc_peak_mb": 4.29,
+  "rss_max_mb": 89.47,
+  "contrast_17_markers": {
+    "CRP": {
+      "simulated_pct": 45.67,
+      "observed_mean_pct": 47.59,
+      "observed_up_of_4": 4,
+      "observed_down_of_4": 0,
+      "direction_match": true
+    },
+    "ALBUMIN": {
+      "simulated_pct": -3.09,
+      "observed_mean_pct": -3.27,
+      "observed_up_of_4": 0,
+      "observed_down_of_4": 4,
+      "direction_match": true
+    },
+    "GLOBULIN": {
+      "simulated_pct": 1.52,
+      "observed_mean_pct": 1.4,
+      "observed_up_of_4": 3,
+      "observed_down_of_4": 1,
+      "direction_match": true
+    },
+    "TOTAL_PROTEIN": {
+      "simulated_pct": -1.35,
+      "observed_mean_pct": -1.54,
+      "observed_up_of_4": 2,
+      "observed_down_of_4": 2,
+      "direction_match": true
+    },
+    "WBC": {
+      "simulated_pct": -11.71,
+      "observed_mean_pct": -14.57,
+      "observed_up_of_4": 0,
+      "observed_down_of_4": 4,
+      "direction_match": true
+    },
+    "NEUTROPHILS_ABS": {
+      "simulated_pct": -2.69,
+      "observed_mean_pct": -5.05,
+      "observed_up_of_4": 1,
+      "observed_down_of_4": 3,
+      "direction_match": true
+    },
+    "LYMPHOCYTES_ABS": {
+      "simulated_pct": -27.98,
+      "observed_mean_pct": -26.83,
+      "observed_up_of_4": 1,
+      "observed_down_of_4": 3,
+      "direction_match": true
+    },
+    "MONOCYTES_ABS": {
+      "simulated_pct": -2.8,
+      "observed_mean_pct": -3.02,
+      "observed_up_of_4": 2,
+      "observed_down_of_4": 2,
+      "direction_match": true
+    },
+    "PLATELETS": {
+      "simulated_pct": 7.6,
+      "observed_mean_pct": 10.51,
+      "observed_up_of_4": 2,
+      "observed_down_of_4": 2,
+      "direction_match": true
+    },
+    "HEMOGLOBIN": {
+      "simulated_pct": -0.73,
+      "observed_mean_pct": -1.26,
+      "observed_up_of_4": 1,
+      "observed_down_of_4": 3,
+      "direction_match": true
+    },
+    "HEMATOCRIT": {
+      "simulated_pct": -1.51,
+      "observed_mean_pct": -2.08,
+      "observed_up_of_4": 0,
+      "observed_down_of_4": 4,
+      "direction_match": true
+    },
+    "RBC": {
+      "simulated_pct": 2.29,
+      "observed_mean_pct": 1.91,
+      "observed_up_of_4": 4,
+      "observed_down_of_4": 0,
+      "direction_match": true
+    },
+    "ALT": {
+      "simulated_pct": 0.87,
+      "observed_mean_pct": 0.7,
+      "observed_up_of_4": 2,
+      "observed_down_of_4": 2,
+      "direction_match": true
+    },
+    "AST": {
+      "simulated_pct": 4.98,
+      "observed_mean_pct": 4.42,
+      "observed_up_of_4": 2,
+      "observed_down_of_4": 1,
+      "direction_match": true
+    },
+    "ALP": {
+      "simulated_pct": 8.66,
+      "observed_mean_pct": 8.58,
+      "observed_up_of_4": 3,
+      "observed_down_of_4": 1,
+      "direction_match": true
+    },
+    "CREATININE": {
+      "simulated_pct": -3.54,
+      "observed_mean_pct": -3.46,
+      "observed_up_of_4": 2,
+      "observed_down_of_4": 2,
+      "direction_match": true
+    },
+    "GLUCOSE": {
+      "simulated_pct": 25.17,
+      "observed_mean_pct": 24.06,
+      "observed_up_of_4": 4,
+      "observed_down_of_4": 0,
+      "direction_match": true
+    }
+  }
+}

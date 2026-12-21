@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "mission_id": "inspiration4",
+  "mission_name": "SpaceX Inspiration4 (Crew Dragon Resilience)",
+  "orbit_type": "LEO",
+  "date_range": {
+    "start": "2021-09-15",
+    "end": "2021-09-18"
+  },
+  "ephemeris_source": {
+    "path": "datos_publicos/efemerides_dragon_inspiration4_RECONSTRUIDO.csv",
+    "provenance_label": "RECONSTRUIDO",
+    "description": "Órbita LEO reconstruida (Kepler + precesión nodal J2, paso 5 min, 71 h) con parámetros publicados (apogeo máx 590.6 km, operativa ~585 km, i=51.6°, T~96 min; CelesTrak GP devolvió HTTP 404 tras reingreso; SATCAT 49220 confirmó lanzamiento 2021-09-16 y decaimiento 2021-09-18)."
+  },
+  "solar_data_source": {
+    "path": "datos_publicos/actividad_solar_septiembre_2021_REAL.csv",
+    "provenance_label": "REAL",
+    "description": "NOAA NCEI GOES-16 SGPS L2 (5-min, 15-18 sep 2021, flujo >=10 MeV ~0.79-1.05 pfu, sin SPE) + Oulu Phi mensual publicado = 322 MV (sep 2021, transición post-mínimo Ciclo 24/25) + Oulu NM diario real (6703-6773 cts/min)."
+  },
+  "shielding": {
+    "spacecraft": "SpaceX Crew Dragon Resilience",
+    "equivalent_al_g_cm2": 7.5,
+    "dose_attenuation_factor": 1,
+    "notes": "Blindaje nominal de cápsula Crew Dragon (~5-10 g/cm2 Al equivalente) incorporado en las tasas LEO."
+  },
+  "leo_environment": {
+    "gcr_geomagnetic_cutoff": {
+      "model_label": "MODELADO_BADHWAR_ONEILL_2014_CON_CORTE_DIPOLAR_SMART_SHEA_2005",
+      "min_transmission_equator": 0.12,
+      "max_transmission_high_lat": 0.52,
+      "cutoff_scale_gv": 5.5,
+      "notes": "Transmisión GCR en LEO modulada por rigidez de corte vertical dipolar R_c(lambda_m, h) y sombra sólida terrestre."
+    },
+    "trapped_radiation_saa": {
+      "enabled": true,
+      "model_label": "MODELADO_AE9_AP9_LEO_PROTONES_ATRAPADOS_SAA",
+      "saa_center_lat_deg": -30,
+      "saa_center_lon_deg": -45,
+      "saa_sigma_lat_deg": 14,
+      "saa_sigma_lon_deg": 28,
+      "reference_altitude_km": 400,
+      "altitude_scale_km": 115,
+      "peak_dose_rate_at_400km_mgy_h": 0.07,
+      "complex_dsb_fraction_trapped_protons": 0.25,
+      "notes": "Parametrización AE9/AP9-LEO de cruces por la Anomalía del Atlántico Sur (protones atrapados AP9 dominantes bajo blindaje de cápsula; electrones AE9 como bremsstrahlung secundario). No es dosimetría medida en cabina (ausente en SOMA/OSDR)."
+    }
+  },
+  "epistemic_label": "SIMULACION_DOSIS_LEO_RECONSTRUIDA_INSPIRATION4_CONTRASTE_PROXY_LUNAR_NO_PREDICCION_ARTEMIS_II",
+  "metadata": {
+    "norad_cat_id": 49220,
+    "cospar_id": "2021-084A",
+    "crew_subjects": [
+      "C001",
+      "C002",
+      "C003",
+      "C004"
+    ],
+    "osdr_studies_reference": [
+      "OSD-569",
+      "OSD-575"
+    ],
+    "soma_radiation_timeseries_available": false
+  }
+}

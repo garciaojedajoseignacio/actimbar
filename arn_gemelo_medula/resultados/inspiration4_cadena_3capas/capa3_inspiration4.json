@@ -1,0 +1,6177 @@
+{
+  "subject_id": "SIM_INSPIRATION4_LEO_RECONSTRUIDO",
+  "markers": [
+    {
+      "name": "PLACEHOLDER_01_IL-6",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.8,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "PLACEHOLDER_02_IFN-beta",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.9,
+      "t_cell_neoepitope_weight": 0.05
+    },
+    {
+      "name": "PLACEHOLDER_03_TNF-alpha",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.3,
+      "t_cell_neoepitope_weight": 0.4
+    },
+    {
+      "name": "PLACEHOLDER_04_IFN-gamma",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.6
+    },
+    {
+      "name": "PLACEHOLDER_05_IL-2",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.2,
+      "t_cell_neoepitope_weight": 0.2
+    },
+    {
+      "name": "PLACEHOLDER_06_IL-1beta",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.15,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "PLACEHOLDER_07_IL-10",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "PLACEHOLDER_08_IL-8",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.05
+    },
+    {
+      "name": "PLACEHOLDER_09_citoquina_PENDIENTE",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.05,
+      "t_cell_neoepitope_weight": 0.05
+    },
+    {
+      "name": "PLACEHOLDER_10_citoquina_PENDIENTE",
+      "category": "cytokine",
+      "rnase_l_escape_weight": 0.05,
+      "t_cell_neoepitope_weight": 0.05
+    },
+    {
+      "name": "PLACEHOLDER_11_CRP",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.5,
+      "t_cell_neoepitope_weight": 0.05
+    },
+    {
+      "name": "PLACEHOLDER_12_SAA",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.45,
+      "t_cell_neoepitope_weight": 0.05
+    },
+    {
+      "name": "PLACEHOLDER_13_proteina_fase_aguda_PENDIENTE",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.2,
+      "t_cell_neoepitope_weight": 0.0
+    },
+    {
+      "name": "PLACEHOLDER_14_proteina_fase_aguda_PENDIENTE",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.15,
+      "t_cell_neoepitope_weight": 0.0
+    },
+    {
+      "name": "PLACEHOLDER_15_proteina_fase_aguda_PENDIENTE",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.0
+    },
+    {
+      "name": "PLACEHOLDER_16_proteina_fase_aguda_PENDIENTE",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.05,
+      "t_cell_neoepitope_weight": 0.0
+    },
+    {
+      "name": "PLACEHOLDER_17_proteina_fase_aguda_PENDIENTE",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.05,
+      "t_cell_neoepitope_weight": 0.0
+    }
+  ],
+  "pre_mission": {
+    "PLACEHOLDER_01_IL-6": 2.0,
+    "PLACEHOLDER_02_IFN-beta": 1.5,
+    "PLACEHOLDER_03_TNF-alpha": 3.0,
+    "PLACEHOLDER_04_IFN-gamma": 2.5,
+    "PLACEHOLDER_05_IL-2": 1.8,
+    "PLACEHOLDER_06_IL-1beta": 1.2,
+    "PLACEHOLDER_07_IL-10": 2.2,
+    "PLACEHOLDER_08_IL-8": 5.0,
+    "PLACEHOLDER_09_citoquina_PENDIENTE": 1.0,
+    "PLACEHOLDER_10_citoquina_PENDIENTE": 1.0,
+    "PLACEHOLDER_11_CRP": 1.5,
+    "PLACEHOLDER_12_SAA": 4.0,
+    "PLACEHOLDER_13_proteina_fase_aguda_PENDIENTE": 1.0,
+    "PLACEHOLDER_14_proteina_fase_aguda_PENDIENTE": 1.0,
+    "PLACEHOLDER_15_proteina_fase_aguda_PENDIENTE": 1.0,
+    "PLACEHOLDER_16_proteina_fase_aguda_PENDIENTE": 1.0,
+    "PLACEHOLDER_17_proteina_fase_aguda_PENDIENTE": 1.0
+  },
+  "post_mission": {
+    "PLACEHOLDER_01_IL-6": 2.0,
+    "PLACEHOLDER_02_IFN-beta": 1.5,
+    "PLACEHOLDER_03_TNF-alpha": 3.0,
+    "PLACEHOLDER_04_IFN-gamma": 2.5,
+    "PLACEHOLDER_05_IL-2": 1.8,
+    "PLACEHOLDER_06_IL-1beta": 1.2,
+    "PLACEHOLDER_07_IL-10": 2.2,
+    "PLACEHOLDER_08_IL-8": 5.0,
+    "PLACEHOLDER_09_citoquina_PENDIENTE": 1.0,
+    "PLACEHOLDER_10_citoquina_PENDIENTE": 1.0,
+    "PLACEHOLDER_11_CRP": 1.5,
+    "PLACEHOLDER_12_SAA": 4.0,
+    "PLACEHOLDER_13_proteina_fase_aguda_PENDIENTE": 1.0,
+    "PLACEHOLDER_14_proteina_fase_aguda_PENDIENTE": 1.0,
+    "PLACEHOLDER_15_proteina_fase_aguda_PENDIENTE": 1.0,
+    "PLACEHOLDER_16_proteina_fase_aguda_PENDIENTE": 1.0,
+    "PLACEHOLDER_17_proteina_fase_aguda_PENDIENTE": 1.0
+  },
+  "pre_mission_sd": {
+    "PLACEHOLDER_01_IL-6": 0.2,
+    "PLACEHOLDER_02_IFN-beta": 0.15,
+    "PLACEHOLDER_03_TNF-alpha": 0.3,
+    "PLACEHOLDER_04_IFN-gamma": 0.25,
+    "PLACEHOLDER_05_IL-2": 0.18,
+    "PLACEHOLDER_06_IL-1beta": 0.12,
+    "PLACEHOLDER_07_IL-10": 0.22,
+    "PLACEHOLDER_08_IL-8": 0.5,
+    "PLACEHOLDER_09_citoquina_PENDIENTE": 0.1,
+    "PLACEHOLDER_10_citoquina_PENDIENTE": 0.1,
+    "PLACEHOLDER_11_CRP": 0.15,
+    "PLACEHOLDER_12_SAA": 0.4,
+    "PLACEHOLDER_13_proteina_fase_aguda_PENDIENTE": 0.1,
+    "PLACEHOLDER_14_proteina_fase_aguda_PENDIENTE": 0.1,
+    "PLACEHOLDER_15_proteina_fase_aguda_PENDIENTE": 0.1,
+    "PLACEHOLDER_16_proteina_fase_aguda_PENDIENTE": 0.1,
+    "PLACEHOLDER_17_proteina_fase_aguda_PENDIENTE": 0.1
+  },
+  "validation_markers": [
+    "PLACEHOLDER_02_IFN-beta",
+    "PLACEHOLDER_05_IL-2",
+    "PLACEHOLDER_08_IL-8",
+    "PLACEHOLDER_12_SAA",
+    "PLACEHOLDER_14_proteina_fase_aguda_PENDIENTE"
+  ],
+  "metadata": {
+    "status": "SIMULADO_SIN_DATOS_REALES_ARTEMIS_II",
+    "layer": "capa3_marcadores",
+    "schema_version": "1.0.0",
+    "falsification_criterion_sha256": "0bd90e85ae8ba0845394f64a4956909cd707ae6c1930675024be8a6d39d16aed",
+    "warning_cli": "NO ejecutar arn_gemelo.cli --input-json sobre este archivo como si fueran datos reales: cli.py etiqueta cualquier --input-json como REAL_ARTEMIS_II. Este JSON es una salida simulada para verificación de interfaz y predicción condicional.",
+    "tolerance_threshold_a_tol": 0.005,
+    "f3_validation_markers_count": 5,
+    "published_cytokine_anchors": [
+      {
+        "doi": "10.1177/03936155221116388",
+        "reference": "Meirovitz et al. (2022), The International Journal of Biological Markers — respuesta sérica de citoquinas (incluyendo IL-6 y TNF-alfa) en radioterapia."
+      },
+      {
+        "doi": "10.1667/rr14072.1",
+        "reference": "McDonald et al. (2016), Radiation Research — elevación sistémica de TNF-alfa e IL-1beta tras radioterapia externa."
+      }
+    ],
+    "no_gene_invention_statement": "La Capa 3 no inventa genes: solo traduce carga apoptótica A(t) a concentración proteica circulante de marcadores clínicos armonizados (actualmente placeholders hasta recibir la lista oficial de 17 marcadores de OSDR LUNAR)."
+  },
+  "falsifiable_prediction_example": {
+    "epistemic_label": "SIMULADO_CONDICIONAL_A_SUPUESTOS_NO_DATO_REAL",
+    "marker": "PLACEHOLDER_01_IL-6",
+    "predicted_peak_value": 2.0,
+    "predicted_peak_units": "pg/mL",
+    "predicted_peak_timestamp": "2021-09-16T00:02:56Z",
+    "predicted_flight_day": 1,
+    "tnf_alpha_marker": "PLACEHOLDER_03_TNF-alpha",
+    "tnf_alpha_peak_value": 3.0,
+    "tnf_alpha_peak_timestamp": "2021-09-16T00:02:56Z",
+    "refutation_rule": "Si la medición real de IL-6 o los >=5 marcadores reservados para F3 no sigue la respuesta predicha dentro de los criterios F1-F3 pre-registrados, el puente sigmoide queda falsado y no se ajusta libremente."
+  },
+  "cytokine_time_series": [
+    {
+      "timestamp": "2021-09-16T00:02:56Z",
+      "t_hours": 0.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:07:56Z",
+      "t_hours": 0.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:12:56Z",
+      "t_hours": 0.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:17:56Z",
+      "t_hours": 0.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:22:56Z",
+      "t_hours": 0.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:27:56Z",
+      "t_hours": 0.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:32:56Z",
+      "t_hours": 0.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:37:56Z",
+      "t_hours": 0.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:42:56Z",
+      "t_hours": 0.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:47:56Z",
+      "t_hours": 0.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:52:56Z",
+      "t_hours": 0.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T00:57:56Z",
+      "t_hours": 0.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:02:56Z",
+      "t_hours": 1.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:07:56Z",
+      "t_hours": 1.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:12:56Z",
+      "t_hours": 1.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:17:56Z",
+      "t_hours": 1.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:22:56Z",
+      "t_hours": 1.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:27:56Z",
+      "t_hours": 1.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:32:56Z",
+      "t_hours": 1.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:37:56Z",
+      "t_hours": 1.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:42:56Z",
+      "t_hours": 1.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:47:56Z",
+      "t_hours": 1.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:52:56Z",
+      "t_hours": 1.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T01:57:56Z",
+      "t_hours": 1.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:02:56Z",
+      "t_hours": 2.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:07:56Z",
+      "t_hours": 2.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:12:56Z",
+      "t_hours": 2.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:17:56Z",
+      "t_hours": 2.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:22:56Z",
+      "t_hours": 2.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:27:56Z",
+      "t_hours": 2.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:32:56Z",
+      "t_hours": 2.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:37:56Z",
+      "t_hours": 2.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:42:56Z",
+      "t_hours": 2.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:47:56Z",
+      "t_hours": 2.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:52:56Z",
+      "t_hours": 2.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T02:57:56Z",
+      "t_hours": 2.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:02:56Z",
+      "t_hours": 3.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:07:56Z",
+      "t_hours": 3.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:12:56Z",
+      "t_hours": 3.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:17:56Z",
+      "t_hours": 3.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:22:56Z",
+      "t_hours": 3.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:27:56Z",
+      "t_hours": 3.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:32:56Z",
+      "t_hours": 3.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:37:56Z",
+      "t_hours": 3.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:42:56Z",
+      "t_hours": 3.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:47:56Z",
+      "t_hours": 3.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:52:56Z",
+      "t_hours": 3.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T03:57:56Z",
+      "t_hours": 3.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:02:56Z",
+      "t_hours": 4.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:07:56Z",
+      "t_hours": 4.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:12:56Z",
+      "t_hours": 4.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:17:56Z",
+      "t_hours": 4.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:22:56Z",
+      "t_hours": 4.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:27:56Z",
+      "t_hours": 4.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:32:56Z",
+      "t_hours": 4.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:37:56Z",
+      "t_hours": 4.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:42:56Z",
+      "t_hours": 4.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:47:56Z",
+      "t_hours": 4.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:52:56Z",
+      "t_hours": 4.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T04:57:56Z",
+      "t_hours": 4.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:02:56Z",
+      "t_hours": 5.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:07:56Z",
+      "t_hours": 5.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:12:56Z",
+      "t_hours": 5.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:17:56Z",
+      "t_hours": 5.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:22:56Z",
+      "t_hours": 5.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:27:56Z",
+      "t_hours": 5.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:32:56Z",
+      "t_hours": 5.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:37:56Z",
+      "t_hours": 5.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:42:56Z",
+      "t_hours": 5.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:47:56Z",
+      "t_hours": 5.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:52:56Z",
+      "t_hours": 5.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T05:57:56Z",
+      "t_hours": 5.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:02:56Z",
+      "t_hours": 6.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:07:56Z",
+      "t_hours": 6.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:12:56Z",
+      "t_hours": 6.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:17:56Z",
+      "t_hours": 6.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:22:56Z",
+      "t_hours": 6.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:27:56Z",
+      "t_hours": 6.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:32:56Z",
+      "t_hours": 6.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:37:56Z",
+      "t_hours": 6.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:42:56Z",
+      "t_hours": 6.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:47:56Z",
+      "t_hours": 6.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:52:56Z",
+      "t_hours": 6.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T06:57:56Z",
+      "t_hours": 6.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:02:56Z",
+      "t_hours": 7.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:07:56Z",
+      "t_hours": 7.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:12:56Z",
+      "t_hours": 7.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:17:56Z",
+      "t_hours": 7.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:22:56Z",
+      "t_hours": 7.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:27:56Z",
+      "t_hours": 7.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:32:56Z",
+      "t_hours": 7.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:37:56Z",
+      "t_hours": 7.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:42:56Z",
+      "t_hours": 7.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:47:56Z",
+      "t_hours": 7.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:52:56Z",
+      "t_hours": 7.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T07:57:56Z",
+      "t_hours": 7.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:02:56Z",
+      "t_hours": 8.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:07:56Z",
+      "t_hours": 8.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:12:56Z",
+      "t_hours": 8.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:17:56Z",
+      "t_hours": 8.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:22:56Z",
+      "t_hours": 8.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:27:56Z",
+      "t_hours": 8.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:32:56Z",
+      "t_hours": 8.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:37:56Z",
+      "t_hours": 8.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:42:56Z",
+      "t_hours": 8.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:47:56Z",
+      "t_hours": 8.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:52:56Z",
+      "t_hours": 8.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T08:57:56Z",
+      "t_hours": 8.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:02:56Z",
+      "t_hours": 9.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:07:56Z",
+      "t_hours": 9.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:12:56Z",
+      "t_hours": 9.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:17:56Z",
+      "t_hours": 9.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:22:56Z",
+      "t_hours": 9.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:27:56Z",
+      "t_hours": 9.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:32:56Z",
+      "t_hours": 9.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:37:56Z",
+      "t_hours": 9.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:42:56Z",
+      "t_hours": 9.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:47:56Z",
+      "t_hours": 9.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:52:56Z",
+      "t_hours": 9.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T09:57:56Z",
+      "t_hours": 9.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:02:56Z",
+      "t_hours": 10.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:07:56Z",
+      "t_hours": 10.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:12:56Z",
+      "t_hours": 10.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:17:56Z",
+      "t_hours": 10.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:22:56Z",
+      "t_hours": 10.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:27:56Z",
+      "t_hours": 10.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:32:56Z",
+      "t_hours": 10.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:37:56Z",
+      "t_hours": 10.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:42:56Z",
+      "t_hours": 10.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:47:56Z",
+      "t_hours": 10.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:52:56Z",
+      "t_hours": 10.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T10:57:56Z",
+      "t_hours": 10.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:02:56Z",
+      "t_hours": 11.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:07:56Z",
+      "t_hours": 11.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:12:56Z",
+      "t_hours": 11.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:17:56Z",
+      "t_hours": 11.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:22:56Z",
+      "t_hours": 11.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:27:56Z",
+      "t_hours": 11.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:32:56Z",
+      "t_hours": 11.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:37:56Z",
+      "t_hours": 11.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:42:56Z",
+      "t_hours": 11.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:47:56Z",
+      "t_hours": 11.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:52:56Z",
+      "t_hours": 11.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T11:57:56Z",
+      "t_hours": 11.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:02:56Z",
+      "t_hours": 12.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:07:56Z",
+      "t_hours": 12.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:12:56Z",
+      "t_hours": 12.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:17:56Z",
+      "t_hours": 12.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:22:56Z",
+      "t_hours": 12.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:27:56Z",
+      "t_hours": 12.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:32:56Z",
+      "t_hours": 12.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:37:56Z",
+      "t_hours": 12.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:42:56Z",
+      "t_hours": 12.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:47:56Z",
+      "t_hours": 12.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:52:56Z",
+      "t_hours": 12.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T12:57:56Z",
+      "t_hours": 12.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:02:56Z",
+      "t_hours": 13.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:07:56Z",
+      "t_hours": 13.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:12:56Z",
+      "t_hours": 13.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:17:56Z",
+      "t_hours": 13.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:22:56Z",
+      "t_hours": 13.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:27:56Z",
+      "t_hours": 13.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:32:56Z",
+      "t_hours": 13.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:37:56Z",
+      "t_hours": 13.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:42:56Z",
+      "t_hours": 13.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:47:56Z",
+      "t_hours": 13.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:52:56Z",
+      "t_hours": 13.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T13:57:56Z",
+      "t_hours": 13.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:02:56Z",
+      "t_hours": 14.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:07:56Z",
+      "t_hours": 14.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:12:56Z",
+      "t_hours": 14.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:17:56Z",
+      "t_hours": 14.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:22:56Z",
+      "t_hours": 14.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:27:56Z",
+      "t_hours": 14.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:32:56Z",
+      "t_hours": 14.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:37:56Z",
+      "t_hours": 14.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:42:56Z",
+      "t_hours": 14.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:47:56Z",
+      "t_hours": 14.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:52:56Z",
+      "t_hours": 14.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T14:57:56Z",
+      "t_hours": 14.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:02:56Z",
+      "t_hours": 15.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:07:56Z",
+      "t_hours": 15.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:12:56Z",
+      "t_hours": 15.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:17:56Z",
+      "t_hours": 15.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:22:56Z",
+      "t_hours": 15.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:27:56Z",
+      "t_hours": 15.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:32:56Z",
+      "t_hours": 15.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:37:56Z",
+      "t_hours": 15.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:42:56Z",
+      "t_hours": 15.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:47:56Z",
+      "t_hours": 15.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:52:56Z",
+      "t_hours": 15.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T15:57:56Z",
+      "t_hours": 15.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:02:56Z",
+      "t_hours": 16.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:07:56Z",
+      "t_hours": 16.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:12:56Z",
+      "t_hours": 16.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:17:56Z",
+      "t_hours": 16.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:22:56Z",
+      "t_hours": 16.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:27:56Z",
+      "t_hours": 16.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:32:56Z",
+      "t_hours": 16.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:37:56Z",
+      "t_hours": 16.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:42:56Z",
+      "t_hours": 16.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:47:56Z",
+      "t_hours": 16.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:52:56Z",
+      "t_hours": 16.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T16:57:56Z",
+      "t_hours": 16.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:02:56Z",
+      "t_hours": 17.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:07:56Z",
+      "t_hours": 17.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:12:56Z",
+      "t_hours": 17.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:17:56Z",
+      "t_hours": 17.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:22:56Z",
+      "t_hours": 17.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:27:56Z",
+      "t_hours": 17.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:32:56Z",
+      "t_hours": 17.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:37:56Z",
+      "t_hours": 17.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:42:56Z",
+      "t_hours": 17.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:47:56Z",
+      "t_hours": 17.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:52:56Z",
+      "t_hours": 17.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T17:57:56Z",
+      "t_hours": 17.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:02:56Z",
+      "t_hours": 18.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:07:56Z",
+      "t_hours": 18.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:12:56Z",
+      "t_hours": 18.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:17:56Z",
+      "t_hours": 18.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:22:56Z",
+      "t_hours": 18.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:27:56Z",
+      "t_hours": 18.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:32:56Z",
+      "t_hours": 18.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:37:56Z",
+      "t_hours": 18.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:42:56Z",
+      "t_hours": 18.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:47:56Z",
+      "t_hours": 18.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:52:56Z",
+      "t_hours": 18.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T18:57:56Z",
+      "t_hours": 18.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:02:56Z",
+      "t_hours": 19.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:07:56Z",
+      "t_hours": 19.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:12:56Z",
+      "t_hours": 19.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:17:56Z",
+      "t_hours": 19.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:22:56Z",
+      "t_hours": 19.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:27:56Z",
+      "t_hours": 19.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:32:56Z",
+      "t_hours": 19.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:37:56Z",
+      "t_hours": 19.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:42:56Z",
+      "t_hours": 19.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:47:56Z",
+      "t_hours": 19.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:52:56Z",
+      "t_hours": 19.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T19:57:56Z",
+      "t_hours": 19.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:02:56Z",
+      "t_hours": 20.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:07:56Z",
+      "t_hours": 20.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:12:56Z",
+      "t_hours": 20.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:17:56Z",
+      "t_hours": 20.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:22:56Z",
+      "t_hours": 20.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:27:56Z",
+      "t_hours": 20.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:32:56Z",
+      "t_hours": 20.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:37:56Z",
+      "t_hours": 20.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:42:56Z",
+      "t_hours": 20.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:47:56Z",
+      "t_hours": 20.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:52:56Z",
+      "t_hours": 20.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T20:57:56Z",
+      "t_hours": 20.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:02:56Z",
+      "t_hours": 21.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:07:56Z",
+      "t_hours": 21.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:12:56Z",
+      "t_hours": 21.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:17:56Z",
+      "t_hours": 21.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:22:56Z",
+      "t_hours": 21.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:27:56Z",
+      "t_hours": 21.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:32:56Z",
+      "t_hours": 21.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:37:56Z",
+      "t_hours": 21.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:42:56Z",
+      "t_hours": 21.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:47:56Z",
+      "t_hours": 21.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:52:56Z",
+      "t_hours": 21.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T21:57:56Z",
+      "t_hours": 21.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:02:56Z",
+      "t_hours": 22.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:07:56Z",
+      "t_hours": 22.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:12:56Z",
+      "t_hours": 22.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:17:56Z",
+      "t_hours": 22.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:22:56Z",
+      "t_hours": 22.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:27:56Z",
+      "t_hours": 22.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:32:56Z",
+      "t_hours": 22.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:37:56Z",
+      "t_hours": 22.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:42:56Z",
+      "t_hours": 22.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:47:56Z",
+      "t_hours": 22.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:52:56Z",
+      "t_hours": 22.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T22:57:56Z",
+      "t_hours": 22.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:02:56Z",
+      "t_hours": 23.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:07:56Z",
+      "t_hours": 23.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:12:56Z",
+      "t_hours": 23.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:17:56Z",
+      "t_hours": 23.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:22:56Z",
+      "t_hours": 23.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:27:56Z",
+      "t_hours": 23.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:32:56Z",
+      "t_hours": 23.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:37:56Z",
+      "t_hours": 23.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:42:56Z",
+      "t_hours": 23.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:47:56Z",
+      "t_hours": 23.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:52:56Z",
+      "t_hours": 23.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-16T23:57:56Z",
+      "t_hours": 23.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:02:56Z",
+      "t_hours": 24.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:07:56Z",
+      "t_hours": 24.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:12:56Z",
+      "t_hours": 24.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:17:56Z",
+      "t_hours": 24.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:22:56Z",
+      "t_hours": 24.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:27:56Z",
+      "t_hours": 24.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:32:56Z",
+      "t_hours": 24.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:37:56Z",
+      "t_hours": 24.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:42:56Z",
+      "t_hours": 24.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:47:56Z",
+      "t_hours": 24.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:52:56Z",
+      "t_hours": 24.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T00:57:56Z",
+      "t_hours": 24.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:02:56Z",
+      "t_hours": 25.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:07:56Z",
+      "t_hours": 25.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:12:56Z",
+      "t_hours": 25.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:17:56Z",
+      "t_hours": 25.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:22:56Z",
+      "t_hours": 25.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:27:56Z",
+      "t_hours": 25.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:32:56Z",
+      "t_hours": 25.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:37:56Z",
+      "t_hours": 25.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:42:56Z",
+      "t_hours": 25.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:47:56Z",
+      "t_hours": 25.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:52:56Z",
+      "t_hours": 25.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T01:57:56Z",
+      "t_hours": 25.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:02:56Z",
+      "t_hours": 26.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:07:56Z",
+      "t_hours": 26.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:12:56Z",
+      "t_hours": 26.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:17:56Z",
+      "t_hours": 26.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:22:56Z",
+      "t_hours": 26.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:27:56Z",
+      "t_hours": 26.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:32:56Z",
+      "t_hours": 26.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:37:56Z",
+      "t_hours": 26.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:42:56Z",
+      "t_hours": 26.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:47:56Z",
+      "t_hours": 26.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:52:56Z",
+      "t_hours": 26.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T02:57:56Z",
+      "t_hours": 26.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:02:56Z",
+      "t_hours": 27.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:07:56Z",
+      "t_hours": 27.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:12:56Z",
+      "t_hours": 27.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:17:56Z",
+      "t_hours": 27.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:22:56Z",
+      "t_hours": 27.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:27:56Z",
+      "t_hours": 27.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:32:56Z",
+      "t_hours": 27.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:37:56Z",
+      "t_hours": 27.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:42:56Z",
+      "t_hours": 27.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:47:56Z",
+      "t_hours": 27.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:52:56Z",
+      "t_hours": 27.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T03:57:56Z",
+      "t_hours": 27.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:02:56Z",
+      "t_hours": 28.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:07:56Z",
+      "t_hours": 28.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:12:56Z",
+      "t_hours": 28.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:17:56Z",
+      "t_hours": 28.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:22:56Z",
+      "t_hours": 28.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:27:56Z",
+      "t_hours": 28.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:32:56Z",
+      "t_hours": 28.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:37:56Z",
+      "t_hours": 28.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:42:56Z",
+      "t_hours": 28.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:47:56Z",
+      "t_hours": 28.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:52:56Z",
+      "t_hours": 28.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T04:57:56Z",
+      "t_hours": 28.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:02:56Z",
+      "t_hours": 29.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:07:56Z",
+      "t_hours": 29.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:12:56Z",
+      "t_hours": 29.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:17:56Z",
+      "t_hours": 29.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:22:56Z",
+      "t_hours": 29.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:27:56Z",
+      "t_hours": 29.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:32:56Z",
+      "t_hours": 29.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:37:56Z",
+      "t_hours": 29.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:42:56Z",
+      "t_hours": 29.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:47:56Z",
+      "t_hours": 29.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:52:56Z",
+      "t_hours": 29.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T05:57:56Z",
+      "t_hours": 29.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:02:56Z",
+      "t_hours": 30.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:07:56Z",
+      "t_hours": 30.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:12:56Z",
+      "t_hours": 30.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:17:56Z",
+      "t_hours": 30.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:22:56Z",
+      "t_hours": 30.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:27:56Z",
+      "t_hours": 30.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:32:56Z",
+      "t_hours": 30.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:37:56Z",
+      "t_hours": 30.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:42:56Z",
+      "t_hours": 30.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:47:56Z",
+      "t_hours": 30.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:52:56Z",
+      "t_hours": 30.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T06:57:56Z",
+      "t_hours": 30.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:02:56Z",
+      "t_hours": 31.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:07:56Z",
+      "t_hours": 31.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:12:56Z",
+      "t_hours": 31.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:17:56Z",
+      "t_hours": 31.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:22:56Z",
+      "t_hours": 31.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:27:56Z",
+      "t_hours": 31.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:32:56Z",
+      "t_hours": 31.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:37:56Z",
+      "t_hours": 31.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:42:56Z",
+      "t_hours": 31.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:47:56Z",
+      "t_hours": 31.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:52:56Z",
+      "t_hours": 31.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T07:57:56Z",
+      "t_hours": 31.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:02:56Z",
+      "t_hours": 32.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:07:56Z",
+      "t_hours": 32.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:12:56Z",
+      "t_hours": 32.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:17:56Z",
+      "t_hours": 32.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:22:56Z",
+      "t_hours": 32.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:27:56Z",
+      "t_hours": 32.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:32:56Z",
+      "t_hours": 32.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:37:56Z",
+      "t_hours": 32.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:42:56Z",
+      "t_hours": 32.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:47:56Z",
+      "t_hours": 32.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:52:56Z",
+      "t_hours": 32.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T08:57:56Z",
+      "t_hours": 32.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:02:56Z",
+      "t_hours": 33.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:07:56Z",
+      "t_hours": 33.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:12:56Z",
+      "t_hours": 33.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:17:56Z",
+      "t_hours": 33.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:22:56Z",
+      "t_hours": 33.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:27:56Z",
+      "t_hours": 33.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:32:56Z",
+      "t_hours": 33.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:37:56Z",
+      "t_hours": 33.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:42:56Z",
+      "t_hours": 33.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:47:56Z",
+      "t_hours": 33.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:52:56Z",
+      "t_hours": 33.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T09:57:56Z",
+      "t_hours": 33.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:02:56Z",
+      "t_hours": 34.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:07:56Z",
+      "t_hours": 34.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:12:56Z",
+      "t_hours": 34.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:17:56Z",
+      "t_hours": 34.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:22:56Z",
+      "t_hours": 34.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:27:56Z",
+      "t_hours": 34.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:32:56Z",
+      "t_hours": 34.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:37:56Z",
+      "t_hours": 34.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:42:56Z",
+      "t_hours": 34.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:47:56Z",
+      "t_hours": 34.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:52:56Z",
+      "t_hours": 34.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T10:57:56Z",
+      "t_hours": 34.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:02:56Z",
+      "t_hours": 35.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:07:56Z",
+      "t_hours": 35.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:12:56Z",
+      "t_hours": 35.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:17:56Z",
+      "t_hours": 35.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:22:56Z",
+      "t_hours": 35.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:27:56Z",
+      "t_hours": 35.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:32:56Z",
+      "t_hours": 35.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:37:56Z",
+      "t_hours": 35.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:42:56Z",
+      "t_hours": 35.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:47:56Z",
+      "t_hours": 35.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:52:56Z",
+      "t_hours": 35.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T11:57:56Z",
+      "t_hours": 35.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:02:56Z",
+      "t_hours": 36.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:07:56Z",
+      "t_hours": 36.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:12:56Z",
+      "t_hours": 36.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:17:56Z",
+      "t_hours": 36.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:22:56Z",
+      "t_hours": 36.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:27:56Z",
+      "t_hours": 36.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:32:56Z",
+      "t_hours": 36.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:37:56Z",
+      "t_hours": 36.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:42:56Z",
+      "t_hours": 36.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:47:56Z",
+      "t_hours": 36.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:52:56Z",
+      "t_hours": 36.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T12:57:56Z",
+      "t_hours": 36.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:02:56Z",
+      "t_hours": 37.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:07:56Z",
+      "t_hours": 37.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:12:56Z",
+      "t_hours": 37.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:17:56Z",
+      "t_hours": 37.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:22:56Z",
+      "t_hours": 37.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:27:56Z",
+      "t_hours": 37.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:32:56Z",
+      "t_hours": 37.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:37:56Z",
+      "t_hours": 37.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:42:56Z",
+      "t_hours": 37.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:47:56Z",
+      "t_hours": 37.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:52:56Z",
+      "t_hours": 37.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T13:57:56Z",
+      "t_hours": 37.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:02:56Z",
+      "t_hours": 38.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:07:56Z",
+      "t_hours": 38.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:12:56Z",
+      "t_hours": 38.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:17:56Z",
+      "t_hours": 38.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:22:56Z",
+      "t_hours": 38.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:27:56Z",
+      "t_hours": 38.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:32:56Z",
+      "t_hours": 38.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:37:56Z",
+      "t_hours": 38.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:42:56Z",
+      "t_hours": 38.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:47:56Z",
+      "t_hours": 38.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:52:56Z",
+      "t_hours": 38.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T14:57:56Z",
+      "t_hours": 38.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:02:56Z",
+      "t_hours": 39.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:07:56Z",
+      "t_hours": 39.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:12:56Z",
+      "t_hours": 39.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:17:56Z",
+      "t_hours": 39.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:22:56Z",
+      "t_hours": 39.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:27:56Z",
+      "t_hours": 39.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:32:56Z",
+      "t_hours": 39.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:37:56Z",
+      "t_hours": 39.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:42:56Z",
+      "t_hours": 39.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:47:56Z",
+      "t_hours": 39.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:52:56Z",
+      "t_hours": 39.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T15:57:56Z",
+      "t_hours": 39.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:02:56Z",
+      "t_hours": 40.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:07:56Z",
+      "t_hours": 40.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:12:56Z",
+      "t_hours": 40.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:17:56Z",
+      "t_hours": 40.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:22:56Z",
+      "t_hours": 40.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:27:56Z",
+      "t_hours": 40.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:32:56Z",
+      "t_hours": 40.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:37:56Z",
+      "t_hours": 40.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:42:56Z",
+      "t_hours": 40.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:47:56Z",
+      "t_hours": 40.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:52:56Z",
+      "t_hours": 40.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T16:57:56Z",
+      "t_hours": 40.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:02:56Z",
+      "t_hours": 41.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:07:56Z",
+      "t_hours": 41.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:12:56Z",
+      "t_hours": 41.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:17:56Z",
+      "t_hours": 41.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:22:56Z",
+      "t_hours": 41.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:27:56Z",
+      "t_hours": 41.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:32:56Z",
+      "t_hours": 41.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:37:56Z",
+      "t_hours": 41.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:42:56Z",
+      "t_hours": 41.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:47:56Z",
+      "t_hours": 41.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:52:56Z",
+      "t_hours": 41.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T17:57:56Z",
+      "t_hours": 41.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:02:56Z",
+      "t_hours": 42.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:07:56Z",
+      "t_hours": 42.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:12:56Z",
+      "t_hours": 42.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:17:56Z",
+      "t_hours": 42.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:22:56Z",
+      "t_hours": 42.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:27:56Z",
+      "t_hours": 42.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:32:56Z",
+      "t_hours": 42.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:37:56Z",
+      "t_hours": 42.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:42:56Z",
+      "t_hours": 42.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:47:56Z",
+      "t_hours": 42.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:52:56Z",
+      "t_hours": 42.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T18:57:56Z",
+      "t_hours": 42.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:02:56Z",
+      "t_hours": 43.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:07:56Z",
+      "t_hours": 43.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:12:56Z",
+      "t_hours": 43.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:17:56Z",
+      "t_hours": 43.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:22:56Z",
+      "t_hours": 43.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:27:56Z",
+      "t_hours": 43.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:32:56Z",
+      "t_hours": 43.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:37:56Z",
+      "t_hours": 43.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:42:56Z",
+      "t_hours": 43.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:47:56Z",
+      "t_hours": 43.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:52:56Z",
+      "t_hours": 43.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T19:57:56Z",
+      "t_hours": 43.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:02:56Z",
+      "t_hours": 44.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:07:56Z",
+      "t_hours": 44.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:12:56Z",
+      "t_hours": 44.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:17:56Z",
+      "t_hours": 44.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:22:56Z",
+      "t_hours": 44.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:27:56Z",
+      "t_hours": 44.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:32:56Z",
+      "t_hours": 44.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:37:56Z",
+      "t_hours": 44.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:42:56Z",
+      "t_hours": 44.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:47:56Z",
+      "t_hours": 44.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:52:56Z",
+      "t_hours": 44.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T20:57:56Z",
+      "t_hours": 44.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:02:56Z",
+      "t_hours": 45.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:07:56Z",
+      "t_hours": 45.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:12:56Z",
+      "t_hours": 45.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:17:56Z",
+      "t_hours": 45.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:22:56Z",
+      "t_hours": 45.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:27:56Z",
+      "t_hours": 45.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:32:56Z",
+      "t_hours": 45.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:37:56Z",
+      "t_hours": 45.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:42:56Z",
+      "t_hours": 45.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:47:56Z",
+      "t_hours": 45.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:52:56Z",
+      "t_hours": 45.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T21:57:56Z",
+      "t_hours": 45.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:02:56Z",
+      "t_hours": 46.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:07:56Z",
+      "t_hours": 46.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:12:56Z",
+      "t_hours": 46.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:17:56Z",
+      "t_hours": 46.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:22:56Z",
+      "t_hours": 46.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:27:56Z",
+      "t_hours": 46.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:32:56Z",
+      "t_hours": 46.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:37:56Z",
+      "t_hours": 46.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:42:56Z",
+      "t_hours": 46.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:47:56Z",
+      "t_hours": 46.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:52:56Z",
+      "t_hours": 46.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T22:57:56Z",
+      "t_hours": 46.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:02:56Z",
+      "t_hours": 47.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:07:56Z",
+      "t_hours": 47.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:12:56Z",
+      "t_hours": 47.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:17:56Z",
+      "t_hours": 47.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:22:56Z",
+      "t_hours": 47.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:27:56Z",
+      "t_hours": 47.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:32:56Z",
+      "t_hours": 47.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:37:56Z",
+      "t_hours": 47.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:42:56Z",
+      "t_hours": 47.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:47:56Z",
+      "t_hours": 47.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:52:56Z",
+      "t_hours": 47.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-17T23:57:56Z",
+      "t_hours": 47.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:02:56Z",
+      "t_hours": 48.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:07:56Z",
+      "t_hours": 48.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:12:56Z",
+      "t_hours": 48.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:17:56Z",
+      "t_hours": 48.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:22:56Z",
+      "t_hours": 48.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:27:56Z",
+      "t_hours": 48.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:32:56Z",
+      "t_hours": 48.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:37:56Z",
+      "t_hours": 48.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:42:56Z",
+      "t_hours": 48.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:47:56Z",
+      "t_hours": 48.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:52:56Z",
+      "t_hours": 48.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T00:57:56Z",
+      "t_hours": 48.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:02:56Z",
+      "t_hours": 49.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:07:56Z",
+      "t_hours": 49.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:12:56Z",
+      "t_hours": 49.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:17:56Z",
+      "t_hours": 49.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:22:56Z",
+      "t_hours": 49.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:27:56Z",
+      "t_hours": 49.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:32:56Z",
+      "t_hours": 49.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:37:56Z",
+      "t_hours": 49.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:42:56Z",
+      "t_hours": 49.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:47:56Z",
+      "t_hours": 49.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:52:56Z",
+      "t_hours": 49.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T01:57:56Z",
+      "t_hours": 49.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:02:56Z",
+      "t_hours": 50.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:07:56Z",
+      "t_hours": 50.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:12:56Z",
+      "t_hours": 50.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:17:56Z",
+      "t_hours": 50.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:22:56Z",
+      "t_hours": 50.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:27:56Z",
+      "t_hours": 50.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:32:56Z",
+      "t_hours": 50.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:37:56Z",
+      "t_hours": 50.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:42:56Z",
+      "t_hours": 50.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:47:56Z",
+      "t_hours": 50.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:52:56Z",
+      "t_hours": 50.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T02:57:56Z",
+      "t_hours": 50.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:02:56Z",
+      "t_hours": 51.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:07:56Z",
+      "t_hours": 51.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:12:56Z",
+      "t_hours": 51.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:17:56Z",
+      "t_hours": 51.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:22:56Z",
+      "t_hours": 51.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:27:56Z",
+      "t_hours": 51.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:32:56Z",
+      "t_hours": 51.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:37:56Z",
+      "t_hours": 51.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:42:56Z",
+      "t_hours": 51.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:47:56Z",
+      "t_hours": 51.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:52:56Z",
+      "t_hours": 51.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T03:57:56Z",
+      "t_hours": 51.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:02:56Z",
+      "t_hours": 52.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:07:56Z",
+      "t_hours": 52.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:12:56Z",
+      "t_hours": 52.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:17:56Z",
+      "t_hours": 52.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:22:56Z",
+      "t_hours": 52.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:27:56Z",
+      "t_hours": 52.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:32:56Z",
+      "t_hours": 52.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:37:56Z",
+      "t_hours": 52.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:42:56Z",
+      "t_hours": 52.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:47:56Z",
+      "t_hours": 52.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:52:56Z",
+      "t_hours": 52.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T04:57:56Z",
+      "t_hours": 52.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:02:56Z",
+      "t_hours": 53.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:07:56Z",
+      "t_hours": 53.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:12:56Z",
+      "t_hours": 53.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:17:56Z",
+      "t_hours": 53.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:22:56Z",
+      "t_hours": 53.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:27:56Z",
+      "t_hours": 53.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:32:56Z",
+      "t_hours": 53.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:37:56Z",
+      "t_hours": 53.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:42:56Z",
+      "t_hours": 53.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:47:56Z",
+      "t_hours": 53.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:52:56Z",
+      "t_hours": 53.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T05:57:56Z",
+      "t_hours": 53.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:02:56Z",
+      "t_hours": 54.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:07:56Z",
+      "t_hours": 54.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:12:56Z",
+      "t_hours": 54.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:17:56Z",
+      "t_hours": 54.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:22:56Z",
+      "t_hours": 54.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:27:56Z",
+      "t_hours": 54.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:32:56Z",
+      "t_hours": 54.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:37:56Z",
+      "t_hours": 54.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:42:56Z",
+      "t_hours": 54.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:47:56Z",
+      "t_hours": 54.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:52:56Z",
+      "t_hours": 54.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T06:57:56Z",
+      "t_hours": 54.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:02:56Z",
+      "t_hours": 55.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:07:56Z",
+      "t_hours": 55.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:12:56Z",
+      "t_hours": 55.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:17:56Z",
+      "t_hours": 55.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:22:56Z",
+      "t_hours": 55.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:27:56Z",
+      "t_hours": 55.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:32:56Z",
+      "t_hours": 55.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:37:56Z",
+      "t_hours": 55.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:42:56Z",
+      "t_hours": 55.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:47:56Z",
+      "t_hours": 55.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:52:56Z",
+      "t_hours": 55.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T07:57:56Z",
+      "t_hours": 55.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:02:56Z",
+      "t_hours": 56.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:07:56Z",
+      "t_hours": 56.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:12:56Z",
+      "t_hours": 56.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:17:56Z",
+      "t_hours": 56.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:22:56Z",
+      "t_hours": 56.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:27:56Z",
+      "t_hours": 56.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:32:56Z",
+      "t_hours": 56.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:37:56Z",
+      "t_hours": 56.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:42:56Z",
+      "t_hours": 56.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:47:56Z",
+      "t_hours": 56.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:52:56Z",
+      "t_hours": 56.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T08:57:56Z",
+      "t_hours": 56.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:02:56Z",
+      "t_hours": 57.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:07:56Z",
+      "t_hours": 57.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:12:56Z",
+      "t_hours": 57.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:17:56Z",
+      "t_hours": 57.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:22:56Z",
+      "t_hours": 57.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:27:56Z",
+      "t_hours": 57.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:32:56Z",
+      "t_hours": 57.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:37:56Z",
+      "t_hours": 57.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:42:56Z",
+      "t_hours": 57.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:47:56Z",
+      "t_hours": 57.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:52:56Z",
+      "t_hours": 57.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T09:57:56Z",
+      "t_hours": 57.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:02:56Z",
+      "t_hours": 58.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:07:56Z",
+      "t_hours": 58.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:12:56Z",
+      "t_hours": 58.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:17:56Z",
+      "t_hours": 58.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:22:56Z",
+      "t_hours": 58.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:27:56Z",
+      "t_hours": 58.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:32:56Z",
+      "t_hours": 58.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:37:56Z",
+      "t_hours": 58.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:42:56Z",
+      "t_hours": 58.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:47:56Z",
+      "t_hours": 58.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:52:56Z",
+      "t_hours": 58.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T10:57:56Z",
+      "t_hours": 58.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:02:56Z",
+      "t_hours": 59.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:07:56Z",
+      "t_hours": 59.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:12:56Z",
+      "t_hours": 59.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:17:56Z",
+      "t_hours": 59.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:22:56Z",
+      "t_hours": 59.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:27:56Z",
+      "t_hours": 59.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:32:56Z",
+      "t_hours": 59.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:37:56Z",
+      "t_hours": 59.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:42:56Z",
+      "t_hours": 59.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:47:56Z",
+      "t_hours": 59.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:52:56Z",
+      "t_hours": 59.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T11:57:56Z",
+      "t_hours": 59.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:02:56Z",
+      "t_hours": 60.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:07:56Z",
+      "t_hours": 60.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:12:56Z",
+      "t_hours": 60.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:17:56Z",
+      "t_hours": 60.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:22:56Z",
+      "t_hours": 60.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:27:56Z",
+      "t_hours": 60.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:32:56Z",
+      "t_hours": 60.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:37:56Z",
+      "t_hours": 60.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:42:56Z",
+      "t_hours": 60.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:47:56Z",
+      "t_hours": 60.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:52:56Z",
+      "t_hours": 60.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T12:57:56Z",
+      "t_hours": 60.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:02:56Z",
+      "t_hours": 61.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:07:56Z",
+      "t_hours": 61.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:12:56Z",
+      "t_hours": 61.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:17:56Z",
+      "t_hours": 61.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:22:56Z",
+      "t_hours": 61.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:27:56Z",
+      "t_hours": 61.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:32:56Z",
+      "t_hours": 61.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:37:56Z",
+      "t_hours": 61.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:42:56Z",
+      "t_hours": 61.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:47:56Z",
+      "t_hours": 61.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:52:56Z",
+      "t_hours": 61.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T13:57:56Z",
+      "t_hours": 61.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:02:56Z",
+      "t_hours": 62.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:07:56Z",
+      "t_hours": 62.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:12:56Z",
+      "t_hours": 62.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:17:56Z",
+      "t_hours": 62.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:22:56Z",
+      "t_hours": 62.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:27:56Z",
+      "t_hours": 62.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:32:56Z",
+      "t_hours": 62.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:37:56Z",
+      "t_hours": 62.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:42:56Z",
+      "t_hours": 62.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:47:56Z",
+      "t_hours": 62.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:52:56Z",
+      "t_hours": 62.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T14:57:56Z",
+      "t_hours": 62.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:02:56Z",
+      "t_hours": 63.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:07:56Z",
+      "t_hours": 63.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:12:56Z",
+      "t_hours": 63.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:17:56Z",
+      "t_hours": 63.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:22:56Z",
+      "t_hours": 63.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:27:56Z",
+      "t_hours": 63.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:32:56Z",
+      "t_hours": 63.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:37:56Z",
+      "t_hours": 63.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:42:56Z",
+      "t_hours": 63.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:47:56Z",
+      "t_hours": 63.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:52:56Z",
+      "t_hours": 63.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T15:57:56Z",
+      "t_hours": 63.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:02:56Z",
+      "t_hours": 64.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:07:56Z",
+      "t_hours": 64.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:12:56Z",
+      "t_hours": 64.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:17:56Z",
+      "t_hours": 64.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:22:56Z",
+      "t_hours": 64.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:27:56Z",
+      "t_hours": 64.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:32:56Z",
+      "t_hours": 64.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:37:56Z",
+      "t_hours": 64.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:42:56Z",
+      "t_hours": 64.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:47:56Z",
+      "t_hours": 64.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:52:56Z",
+      "t_hours": 64.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T16:57:56Z",
+      "t_hours": 64.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:02:56Z",
+      "t_hours": 65.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:07:56Z",
+      "t_hours": 65.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:12:56Z",
+      "t_hours": 65.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:17:56Z",
+      "t_hours": 65.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:22:56Z",
+      "t_hours": 65.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:27:56Z",
+      "t_hours": 65.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:32:56Z",
+      "t_hours": 65.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:37:56Z",
+      "t_hours": 65.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:42:56Z",
+      "t_hours": 65.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:47:56Z",
+      "t_hours": 65.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:52:56Z",
+      "t_hours": 65.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T17:57:56Z",
+      "t_hours": 65.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:02:56Z",
+      "t_hours": 66.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:07:56Z",
+      "t_hours": 66.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:12:56Z",
+      "t_hours": 66.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:17:56Z",
+      "t_hours": 66.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:22:56Z",
+      "t_hours": 66.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:27:56Z",
+      "t_hours": 66.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:32:56Z",
+      "t_hours": 66.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:37:56Z",
+      "t_hours": 66.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:42:56Z",
+      "t_hours": 66.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:47:56Z",
+      "t_hours": 66.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:52:56Z",
+      "t_hours": 66.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T18:57:56Z",
+      "t_hours": 66.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:02:56Z",
+      "t_hours": 67.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:07:56Z",
+      "t_hours": 67.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:12:56Z",
+      "t_hours": 67.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:17:56Z",
+      "t_hours": 67.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:22:56Z",
+      "t_hours": 67.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:27:56Z",
+      "t_hours": 67.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:32:56Z",
+      "t_hours": 67.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:37:56Z",
+      "t_hours": 67.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:42:56Z",
+      "t_hours": 67.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:47:56Z",
+      "t_hours": 67.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:52:56Z",
+      "t_hours": 67.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T19:57:56Z",
+      "t_hours": 67.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:02:56Z",
+      "t_hours": 68.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:07:56Z",
+      "t_hours": 68.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:12:56Z",
+      "t_hours": 68.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:17:56Z",
+      "t_hours": 68.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:22:56Z",
+      "t_hours": 68.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:27:56Z",
+      "t_hours": 68.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:32:56Z",
+      "t_hours": 68.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:37:56Z",
+      "t_hours": 68.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:42:56Z",
+      "t_hours": 68.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:47:56Z",
+      "t_hours": 68.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:52:56Z",
+      "t_hours": 68.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T20:57:56Z",
+      "t_hours": 68.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:02:56Z",
+      "t_hours": 69.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:07:56Z",
+      "t_hours": 69.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:12:56Z",
+      "t_hours": 69.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:17:56Z",
+      "t_hours": 69.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:22:56Z",
+      "t_hours": 69.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:27:56Z",
+      "t_hours": 69.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:32:56Z",
+      "t_hours": 69.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:37:56Z",
+      "t_hours": 69.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:42:56Z",
+      "t_hours": 69.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:47:56Z",
+      "t_hours": 69.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:52:56Z",
+      "t_hours": 69.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T21:57:56Z",
+      "t_hours": 69.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:02:56Z",
+      "t_hours": 70.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:07:56Z",
+      "t_hours": 70.0833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:12:56Z",
+      "t_hours": 70.1667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:17:56Z",
+      "t_hours": 70.25,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:22:56Z",
+      "t_hours": 70.3333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:27:56Z",
+      "t_hours": 70.4167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:32:56Z",
+      "t_hours": 70.5,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:37:56Z",
+      "t_hours": 70.5833,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:42:56Z",
+      "t_hours": 70.6667,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:47:56Z",
+      "t_hours": 70.75,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:52:56Z",
+      "t_hours": 70.8333,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T22:57:56Z",
+      "t_hours": 70.9167,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    },
+    {
+      "timestamp": "2021-09-18T23:02:56Z",
+      "t_hours": 71.0,
+      "A_apoptosis": 0.0,
+      "PLACEHOLDER_01_IL-6": 2.0,
+      "PLACEHOLDER_03_TNF-alpha": 3.0
+    }
+  ],
+  "epistemic_label": "SIMULACION_DOSIS_LEO_RECONSTRUIDA_CON_RESPUESTA_BIOLOGICA_PROXY_INSPIRATION4__NO_ES_PREDICCION_ARTEMIS_II_NI_CHIP_AVATAR"
+}

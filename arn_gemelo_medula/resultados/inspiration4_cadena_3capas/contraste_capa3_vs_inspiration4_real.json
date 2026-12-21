@@ -1,0 +1,832 @@
+{
+  "epistemic_label": "SIMULACION_DOSIS_LEO_RECONSTRUIDA_CON_RESPUESTA_BIOLOGICA_PROXY_INSPIRATION4__NO_ES_PREDICCION_ARTEMIS_II_NI_CHIP_AVATAR",
+  "disclaimer": "SIMULACIÓN con dosis LEO reconstruida (Kepler+J2, AE9/AP9-LEO SAA, Badhwar-O'Neill 2014 con Oulu Phi=322 MV real y GOES-16 real) contrastada contra respuesta biológica real proxy LUNAR de Inspiration4 (OSD-569/OSD-575, C001-C004). NO es una predicción de Artemis II ni utiliza datos del chip AVATAR.",
+  "capa1_summary": {
+    "mission_name": "SpaceX Inspiration4 (Crew Dragon Resilience)",
+    "orbit_type": "LEO",
+    "n_points": 853,
+    "duration_hours": 71.0,
+    "cumulative_dose_mgy": 1.873436,
+    "cumulative_dose_gcr_mgy": 0.47815,
+    "cumulative_dose_trapped_mgy": 1.395286,
+    "cumulative_dose_spe_mgy": 0.0,
+    "mean_dose_rate_mgy_per_day": 0.633274,
+    "effective_gcr_complex_fraction": 0.2619,
+    "spe_active_points": 0,
+    "saa_active_points": 147,
+    "lunar_shielding_note": "Órbita LEO: sombra sólida terrestre y corte geomagnético dipolar aplicados; atenuación lunar despreciable (f_lunar=1.0).",
+    "peak_dose_rate_mgy_h": 0.35397,
+    "mean_dose_rate_mgy_h": 0.026363,
+    "peak_phi_simple_dsb_per_cell_h": 0.00928963,
+    "peak_phi_complex_dsb_per_cell_h": 0.00309934,
+    "peak_phi_total_dsb_per_cell_h": 0.01238897,
+    "mean_phi_simple_dsb_per_cell_h": 0.0006892,
+    "mean_phi_complex_dsb_per_cell_h": 0.00023349
+  },
+  "capa2_summary": {
+    "saturation_crossing_detected": false,
+    "saturation_crossing_timestamp": null,
+    "saturation_crossing_t_hours": null,
+    "saturation_population": null,
+    "peak_N_total_dsb": 0.0020265,
+    "peak_N_timestamp": "2021-09-17T17:22:56Z",
+    "peak_A_apoptosis": 0.0,
+    "peak_A_timestamp": "2021-09-17T19:22:56Z",
+    "peak_A_t_hours": 43.3333,
+    "falsifiable_note": "Predicción falsable: si el chip Emulate de médula ósea en Artemis II exhibe un pico de apoptosis en un instante que no coincide con la dinámica predicha bajo la exposición dosimétrica real, esta parametrización cinética queda refutada en ese punto."
+  },
+  "capa3_summary": {
+    "n_markers_simulated": 17,
+    "n_markers_with_nonzero_shift": 0,
+    "a_tol_threshold": 0.005,
+    "peak_apoptosis_A": 0.0,
+    "reason_zero_shift": "En LEO ~585 km (71 h, ~1.9 mGy), la tasa máxima de roturas phi_total permanece varios órdenes de magnitud por debajo de V_max_eff de reparación NHEJ+HR; la carga de DSB no satura la reparación y A(t) << A_tol (0.005), por lo que la rama apoptótica sigmoide de Capa 3 predice desplazamiento nulo."
+  },
+  "contrast_vs_real_inspiration4_lunar_proxy": {
+    "real_subjects": [
+      "C001",
+      "C002",
+      "C003",
+      "C004"
+    ],
+    "notable_real_movements_r1_vs_pre": {
+      "CRP": {
+        "category": "acute_phase",
+        "unit": "mg/L",
+        "n_subjects": 4,
+        "n_increased": 4,
+        "n_decreased": 0,
+        "mean_pct_change": 47.59,
+        "min_pct_change": 24.14,
+        "max_pct_change": 96.02,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 8.5692,
+            "post": 10.6376,
+            "pct_change": 24.14
+          },
+          "Inspiration4_C002": {
+            "pre": 7.4875,
+            "post": 9.3115,
+            "pct_change": 24.36
+          },
+          "Inspiration4_C003": {
+            "pre": 42.6567,
+            "post": 83.617,
+            "pct_change": 96.02
+          },
+          "Inspiration4_C004": {
+            "pre": 12.1365,
+            "post": 17.701,
+            "pct_change": 45.85
+          }
+        }
+      },
+      "GLUCOSE": {
+        "category": "other",
+        "unit": "mg/dL",
+        "n_subjects": 4,
+        "n_increased": 4,
+        "n_decreased": 0,
+        "mean_pct_change": 24.06,
+        "min_pct_change": 13.7,
+        "max_pct_change": 44.39,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 77.3333,
+            "post": 90.0,
+            "pct_change": 16.38
+          },
+          "Inspiration4_C002": {
+            "pre": 73.0,
+            "post": 83.0,
+            "pct_change": 13.7
+          },
+          "Inspiration4_C003": {
+            "pre": 71.3333,
+            "post": 103.0,
+            "pct_change": 44.39
+          },
+          "Inspiration4_C004": {
+            "pre": 79.6667,
+            "post": 97.0,
+            "pct_change": 21.76
+          }
+        }
+      },
+      "WBC": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 0,
+        "n_decreased": 4,
+        "mean_pct_change": -14.57,
+        "min_pct_change": -26.83,
+        "max_pct_change": -1.62,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 5.9667,
+            "post": 5.0,
+            "pct_change": -16.2
+          },
+          "Inspiration4_C002": {
+            "pre": 6.3667,
+            "post": 5.5,
+            "pct_change": -13.61
+          },
+          "Inspiration4_C003": {
+            "pre": 9.5667,
+            "post": 7.0,
+            "pct_change": -26.83
+          },
+          "Inspiration4_C004": {
+            "pre": 8.2333,
+            "post": 8.1,
+            "pct_change": -1.62
+          }
+        }
+      },
+      "LYMPHOCYTES_ABS": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 1,
+        "n_decreased": 3,
+        "mean_pct_change": -26.83,
+        "min_pct_change": -48.13,
+        "max_pct_change": 1.88,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 2.2557,
+            "post": 1.64,
+            "pct_change": -27.29
+          },
+          "Inspiration4_C002": {
+            "pre": 2.3247,
+            "post": 1.54,
+            "pct_change": -33.75
+          },
+          "Inspiration4_C003": {
+            "pre": 4.0217,
+            "post": 2.086,
+            "pct_change": -48.13
+          },
+          "Inspiration4_C004": {
+            "pre": 2.1153,
+            "post": 2.155,
+            "pct_change": 1.88
+          }
+        }
+      },
+      "NEUTROPHILS_ABS": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 1,
+        "n_decreased": 3,
+        "mean_pct_change": -5.05,
+        "min_pct_change": -9.67,
+        "max_pct_change": 0.44,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 2.9723,
+            "post": 2.685,
+            "pct_change": -9.67
+          },
+          "Inspiration4_C002": {
+            "pre": 3.4263,
+            "post": 3.328,
+            "pct_change": -2.87
+          },
+          "Inspiration4_C003": {
+            "pre": 4.07,
+            "post": 4.088,
+            "pct_change": 0.44
+          },
+          "Inspiration4_C004": {
+            "pre": 4.9277,
+            "post": 4.528,
+            "pct_change": -8.11
+          }
+        }
+      },
+      "MONOCYTES_ABS": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 2,
+        "n_decreased": 2,
+        "mean_pct_change": -3.02,
+        "min_pct_change": -40.97,
+        "max_pct_change": 17.36,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 0.475,
+            "post": 0.455,
+            "pct_change": -4.21
+          },
+          "Inspiration4_C002": {
+            "pre": 0.3707,
+            "post": 0.435,
+            "pct_change": 17.36
+          },
+          "Inspiration4_C003": {
+            "pre": 1.1147,
+            "post": 0.658,
+            "pct_change": -40.97
+          },
+          "Inspiration4_C004": {
+            "pre": 0.889,
+            "post": 1.029,
+            "pct_change": 15.75
+          }
+        }
+      },
+      "PLATELETS": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 2,
+        "n_decreased": 2,
+        "mean_pct_change": 10.51,
+        "min_pct_change": -7.47,
+        "max_pct_change": 48.57,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 245.3333,
+            "post": 227.0,
+            "pct_change": -7.47
+          },
+          "Inspiration4_C002": {
+            "pre": 237.0,
+            "post": 252.0,
+            "pct_change": 6.33
+          },
+          "Inspiration4_C003": {
+            "pre": 241.6333,
+            "post": 359.0,
+            "pct_change": 48.57
+          },
+          "Inspiration4_C004": {
+            "pre": 253.6667,
+            "post": 240.0,
+            "pct_change": -5.39
+          }
+        }
+      }
+    },
+    "all_17_real_markers": {
+      "CRP": {
+        "category": "acute_phase",
+        "unit": "mg/L",
+        "n_subjects": 4,
+        "n_increased": 4,
+        "n_decreased": 0,
+        "mean_pct_change": 47.59,
+        "min_pct_change": 24.14,
+        "max_pct_change": 96.02,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 8.5692,
+            "post": 10.6376,
+            "pct_change": 24.14
+          },
+          "Inspiration4_C002": {
+            "pre": 7.4875,
+            "post": 9.3115,
+            "pct_change": 24.36
+          },
+          "Inspiration4_C003": {
+            "pre": 42.6567,
+            "post": 83.617,
+            "pct_change": 96.02
+          },
+          "Inspiration4_C004": {
+            "pre": 12.1365,
+            "post": 17.701,
+            "pct_change": 45.85
+          }
+        }
+      },
+      "ALBUMIN": {
+        "category": "acute_phase",
+        "unit": "g/dL",
+        "n_subjects": 4,
+        "n_increased": 0,
+        "n_decreased": 4,
+        "mean_pct_change": -3.27,
+        "min_pct_change": -6.67,
+        "max_pct_change": -0.74,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 4.9667,
+            "post": 4.9,
+            "pct_change": -1.34
+          },
+          "Inspiration4_C002": {
+            "pre": 4.6,
+            "post": 4.4,
+            "pct_change": -4.35
+          },
+          "Inspiration4_C003": {
+            "pre": 4.5,
+            "post": 4.2,
+            "pct_change": -6.67
+          },
+          "Inspiration4_C004": {
+            "pre": 4.5333,
+            "post": 4.5,
+            "pct_change": -0.74
+          }
+        }
+      },
+      "GLOBULIN": {
+        "category": "acute_phase",
+        "unit": "g/dL",
+        "n_subjects": 4,
+        "n_increased": 3,
+        "n_decreased": 1,
+        "mean_pct_change": 1.4,
+        "min_pct_change": -5.43,
+        "max_pct_change": 4.0,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 2.5,
+            "post": 2.6,
+            "pct_change": 4.0
+          },
+          "Inspiration4_C002": {
+            "pre": 2.9,
+            "post": 3.0,
+            "pct_change": 3.45
+          },
+          "Inspiration4_C003": {
+            "pre": 3.0667,
+            "post": 2.9,
+            "pct_change": -5.43
+          },
+          "Inspiration4_C004": {
+            "pre": 2.8,
+            "post": 2.9,
+            "pct_change": 3.57
+          }
+        }
+      },
+      "TOTAL_PROTEIN": {
+        "category": "acute_phase",
+        "unit": "g/dL",
+        "n_subjects": 4,
+        "n_increased": 2,
+        "n_decreased": 2,
+        "mean_pct_change": -1.54,
+        "min_pct_change": -6.17,
+        "max_pct_change": 0.91,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 7.4667,
+            "post": 7.5,
+            "pct_change": 0.45
+          },
+          "Inspiration4_C002": {
+            "pre": 7.5,
+            "post": 7.4,
+            "pct_change": -1.33
+          },
+          "Inspiration4_C003": {
+            "pre": 7.5667,
+            "post": 7.1,
+            "pct_change": -6.17
+          },
+          "Inspiration4_C004": {
+            "pre": 7.3333,
+            "post": 7.4,
+            "pct_change": 0.91
+          }
+        }
+      },
+      "WBC": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 0,
+        "n_decreased": 4,
+        "mean_pct_change": -14.57,
+        "min_pct_change": -26.83,
+        "max_pct_change": -1.62,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 5.9667,
+            "post": 5.0,
+            "pct_change": -16.2
+          },
+          "Inspiration4_C002": {
+            "pre": 6.3667,
+            "post": 5.5,
+            "pct_change": -13.61
+          },
+          "Inspiration4_C003": {
+            "pre": 9.5667,
+            "post": 7.0,
+            "pct_change": -26.83
+          },
+          "Inspiration4_C004": {
+            "pre": 8.2333,
+            "post": 8.1,
+            "pct_change": -1.62
+          }
+        }
+      },
+      "NEUTROPHILS_ABS": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 1,
+        "n_decreased": 3,
+        "mean_pct_change": -5.05,
+        "min_pct_change": -9.67,
+        "max_pct_change": 0.44,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 2.9723,
+            "post": 2.685,
+            "pct_change": -9.67
+          },
+          "Inspiration4_C002": {
+            "pre": 3.4263,
+            "post": 3.328,
+            "pct_change": -2.87
+          },
+          "Inspiration4_C003": {
+            "pre": 4.07,
+            "post": 4.088,
+            "pct_change": 0.44
+          },
+          "Inspiration4_C004": {
+            "pre": 4.9277,
+            "post": 4.528,
+            "pct_change": -8.11
+          }
+        }
+      },
+      "LYMPHOCYTES_ABS": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 1,
+        "n_decreased": 3,
+        "mean_pct_change": -26.83,
+        "min_pct_change": -48.13,
+        "max_pct_change": 1.88,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 2.2557,
+            "post": 1.64,
+            "pct_change": -27.29
+          },
+          "Inspiration4_C002": {
+            "pre": 2.3247,
+            "post": 1.54,
+            "pct_change": -33.75
+          },
+          "Inspiration4_C003": {
+            "pre": 4.0217,
+            "post": 2.086,
+            "pct_change": -48.13
+          },
+          "Inspiration4_C004": {
+            "pre": 2.1153,
+            "post": 2.155,
+            "pct_change": 1.88
+          }
+        }
+      },
+      "MONOCYTES_ABS": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 2,
+        "n_decreased": 2,
+        "mean_pct_change": -3.02,
+        "min_pct_change": -40.97,
+        "max_pct_change": 17.36,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 0.475,
+            "post": 0.455,
+            "pct_change": -4.21
+          },
+          "Inspiration4_C002": {
+            "pre": 0.3707,
+            "post": 0.435,
+            "pct_change": 17.36
+          },
+          "Inspiration4_C003": {
+            "pre": 1.1147,
+            "post": 0.658,
+            "pct_change": -40.97
+          },
+          "Inspiration4_C004": {
+            "pre": 0.889,
+            "post": 1.029,
+            "pct_change": 15.75
+          }
+        }
+      },
+      "PLATELETS": {
+        "category": "other",
+        "unit": "10^3 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 2,
+        "n_decreased": 2,
+        "mean_pct_change": 10.51,
+        "min_pct_change": -7.47,
+        "max_pct_change": 48.57,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 245.3333,
+            "post": 227.0,
+            "pct_change": -7.47
+          },
+          "Inspiration4_C002": {
+            "pre": 237.0,
+            "post": 252.0,
+            "pct_change": 6.33
+          },
+          "Inspiration4_C003": {
+            "pre": 241.6333,
+            "post": 359.0,
+            "pct_change": 48.57
+          },
+          "Inspiration4_C004": {
+            "pre": 253.6667,
+            "post": 240.0,
+            "pct_change": -5.39
+          }
+        }
+      },
+      "HEMOGLOBIN": {
+        "category": "other",
+        "unit": "g/dL",
+        "n_subjects": 4,
+        "n_increased": 1,
+        "n_decreased": 3,
+        "mean_pct_change": -1.26,
+        "min_pct_change": -3.2,
+        "max_pct_change": 0.92,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 14.5667,
+            "post": 14.7,
+            "pct_change": 0.92
+          },
+          "Inspiration4_C002": {
+            "pre": 12.5,
+            "post": 12.1,
+            "pct_change": -3.2
+          },
+          "Inspiration4_C003": {
+            "pre": 13.6333,
+            "post": 13.5,
+            "pct_change": -0.98
+          },
+          "Inspiration4_C004": {
+            "pre": 16.8,
+            "post": 16.5,
+            "pct_change": -1.79
+          }
+        }
+      },
+      "HEMATOCRIT": {
+        "category": "other",
+        "unit": "%",
+        "n_subjects": 4,
+        "n_increased": 0,
+        "n_decreased": 4,
+        "mean_pct_change": -2.08,
+        "min_pct_change": -4.63,
+        "max_pct_change": -0.56,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 44.0333,
+            "post": 43.6,
+            "pct_change": -0.98
+          },
+          "Inspiration4_C002": {
+            "pre": 38.1667,
+            "post": 36.4,
+            "pct_change": -4.63
+          },
+          "Inspiration4_C003": {
+            "pre": 41.6333,
+            "post": 41.4,
+            "pct_change": -0.56
+          },
+          "Inspiration4_C004": {
+            "pre": 49.3667,
+            "post": 48.3,
+            "pct_change": -2.16
+          }
+        }
+      },
+      "RBC": {
+        "category": "other",
+        "unit": "10^6 cells/uL",
+        "n_subjects": 4,
+        "n_increased": 4,
+        "n_decreased": 0,
+        "mean_pct_change": 1.91,
+        "min_pct_change": 0.42,
+        "max_pct_change": 3.17,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 4.7067,
+            "post": 4.84,
+            "pct_change": 2.83
+          },
+          "Inspiration4_C002": {
+            "pre": 4.0033,
+            "post": 4.02,
+            "pct_change": 0.42
+          },
+          "Inspiration4_C003": {
+            "pre": 4.5267,
+            "post": 4.67,
+            "pct_change": 3.17
+          },
+          "Inspiration4_C004": {
+            "pre": 5.4833,
+            "post": 5.55,
+            "pct_change": 1.22
+          }
+        }
+      },
+      "ALT": {
+        "category": "other",
+        "unit": "U/L",
+        "n_subjects": 4,
+        "n_increased": 2,
+        "n_decreased": 2,
+        "mean_pct_change": 0.7,
+        "min_pct_change": -38.64,
+        "max_pct_change": 50.0,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 14.6667,
+            "post": 9.0,
+            "pct_change": -38.64
+          },
+          "Inspiration4_C002": {
+            "pre": 19.6667,
+            "post": 16.0,
+            "pct_change": -18.64
+          },
+          "Inspiration4_C003": {
+            "pre": 12.6667,
+            "post": 19.0,
+            "pct_change": 50.0
+          },
+          "Inspiration4_C004": {
+            "pre": 36.3333,
+            "post": 40.0,
+            "pct_change": 10.09
+          }
+        }
+      },
+      "AST": {
+        "category": "other",
+        "unit": "U/L",
+        "n_subjects": 4,
+        "n_increased": 2,
+        "n_decreased": 1,
+        "mean_pct_change": 4.42,
+        "min_pct_change": -23.33,
+        "max_pct_change": 21.01,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 16.0,
+            "post": 16.0,
+            "pct_change": 0.0
+          },
+          "Inspiration4_C002": {
+            "pre": 30.0,
+            "post": 23.0,
+            "pct_change": -23.33
+          },
+          "Inspiration4_C003": {
+            "pre": 15.0,
+            "post": 18.0,
+            "pct_change": 20.0
+          },
+          "Inspiration4_C004": {
+            "pre": 39.6667,
+            "post": 48.0,
+            "pct_change": 21.01
+          }
+        }
+      },
+      "ALP": {
+        "category": "other",
+        "unit": "U/L",
+        "n_subjects": 4,
+        "n_increased": 3,
+        "n_decreased": 1,
+        "mean_pct_change": 8.58,
+        "min_pct_change": -2.74,
+        "max_pct_change": 17.14,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 47.3333,
+            "post": 52.0,
+            "pct_change": 9.86
+          },
+          "Inspiration4_C002": {
+            "pre": 73.0,
+            "post": 71.0,
+            "pct_change": -2.74
+          },
+          "Inspiration4_C003": {
+            "pre": 35.0,
+            "post": 41.0,
+            "pct_change": 17.14
+          },
+          "Inspiration4_C004": {
+            "pre": 56.3333,
+            "post": 62.0,
+            "pct_change": 10.06
+          }
+        }
+      },
+      "CREATININE": {
+        "category": "other",
+        "unit": "mg/dL",
+        "n_subjects": 4,
+        "n_increased": 2,
+        "n_decreased": 2,
+        "mean_pct_change": -3.46,
+        "min_pct_change": -14.15,
+        "max_pct_change": 6.74,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 1.2367,
+            "post": 1.12,
+            "pct_change": -9.43
+          },
+          "Inspiration4_C002": {
+            "pre": 0.89,
+            "post": 0.95,
+            "pct_change": 6.74
+          },
+          "Inspiration4_C003": {
+            "pre": 1.0367,
+            "post": 0.89,
+            "pct_change": -14.15
+          },
+          "Inspiration4_C004": {
+            "pre": 1.1167,
+            "post": 1.15,
+            "pct_change": 2.99
+          }
+        }
+      },
+      "GLUCOSE": {
+        "category": "other",
+        "unit": "mg/dL",
+        "n_subjects": 4,
+        "n_increased": 4,
+        "n_decreased": 0,
+        "mean_pct_change": 24.06,
+        "min_pct_change": 13.7,
+        "max_pct_change": 44.39,
+        "per_subject": {
+          "Inspiration4_C001": {
+            "pre": 77.3333,
+            "post": 90.0,
+            "pct_change": 16.38
+          },
+          "Inspiration4_C002": {
+            "pre": 73.0,
+            "post": 83.0,
+            "pct_change": 13.7
+          },
+          "Inspiration4_C003": {
+            "pre": 71.3333,
+            "post": 103.0,
+            "pct_change": 44.39
+          },
+          "Inspiration4_C004": {
+            "pre": 79.6667,
+            "post": 97.0,
+            "pct_change": 21.76
+          }
+        }
+      }
+    },
+    "scientific_interpretation": "La cadena radiobiológica de 3 capas (solo daño DSB -> saturación de reparación -> apoptosis -> sigmoide) predice 0 desplazamiento medible a dosis LEO reconstruida (~1.9 mGy en 71 h), mientras que los 4 astronautas reales de Inspiration4 sí mostraron elevación consistente de CRP (4/4, +24.1% a +96.0%) y glucosa (4/4, +13.7% a +44.4%), y caída de WBC (4/4) y linfocitos (3/4, linfopenia clásica), además de IL-6 (+30.8% a +189.7%) y TNF-alfa (+8.4% a +61.1%) en OSD-575. Esto confirma cuantitativamente que en vuelos cortos en LEO la respuesta inflamatoria y hematológica aguda no está gobernada por apoptosis medular por saturación de DSB, sino por vías no modeladas aún (estrés neuroendocrino/glucocorticoides, microgravedad, redistribución linfocitaria y estrés oxidativo/ROS), en total coherencia con MISSING_PATHWAYS_DIAGNOSTIC de arn_gemelo."
+  },
+  "memory_usage": {
+    "python_tracemalloc_peak_mb": 2.73,
+    "process_max_rss_mb": 83.31,
+    "limit_mb": 200.0,
+    "within_limit": true
+  }
+}

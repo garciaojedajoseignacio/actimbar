@@ -1,0 +1,208 @@
+{
+  "subject_id": "SIM_INSPIRATION4_ACOPLADO_NFKB",
+  "markers": [
+    {
+      "name": "CRP",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.35,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "ALBUMIN",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "GLOBULIN",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "TOTAL_PROTEIN",
+      "category": "acute_phase",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "WBC",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "NEUTROPHILS_ABS",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "LYMPHOCYTES_ABS",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "MONOCYTES_ABS",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "PLATELETS",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "HEMOGLOBIN",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "HEMATOCRIT",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "RBC",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "ALT",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "AST",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "ALP",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "CREATININE",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    },
+    {
+      "name": "GLUCOSE",
+      "category": "other",
+      "rnase_l_escape_weight": 0.1,
+      "t_cell_neoepitope_weight": 0.1
+    }
+  ],
+  "validation_markers": [
+    "CRP",
+    "GLOBULIN",
+    "NEUTROPHILS_ABS",
+    "MONOCYTES_ABS",
+    "ALT"
+  ],
+  "pre_mission": {
+    "CRP": 17.712,
+    "ALBUMIN": 4.65,
+    "GLOBULIN": 2.817,
+    "TOTAL_PROTEIN": 7.467,
+    "WBC": 7.533,
+    "NEUTROPHILS_ABS": 3.849,
+    "LYMPHOCYTES_ABS": 2.679,
+    "MONOCYTES_ABS": 0.712,
+    "PLATELETS": 244.408,
+    "HEMOGLOBIN": 14.375,
+    "HEMATOCRIT": 43.3,
+    "RBC": 4.68,
+    "ALT": 20.833,
+    "AST": 25.167,
+    "ALP": 52.917,
+    "CREATININE": 1.07,
+    "GLUCOSE": 75.333
+  },
+  "post_mission": {
+    "CRP": 25.80022,
+    "ALBUMIN": 4.506525,
+    "GLOBULIN": 2.85979,
+    "TOTAL_PROTEIN": 7.366315,
+    "WBC": 6.650969,
+    "NEUTROPHILS_ABS": 3.745439,
+    "LYMPHOCYTES_ABS": 1.929343,
+    "MONOCYTES_ABS": 0.692091,
+    "PLATELETS": 262.970885,
+    "HEMOGLOBIN": 14.27058,
+    "HEMATOCRIT": 42.644351,
+    "RBC": 4.786989,
+    "ALT": 21.013935,
+    "AST": 26.42009,
+    "ALP": 57.498025,
+    "CREATININE": 1.03212,
+    "GLUCOSE": 94.291453
+  },
+  "pre_mission_sd": {
+    "CRP": 1.7712,
+    "ALBUMIN": 0.465,
+    "GLOBULIN": 0.2817,
+    "TOTAL_PROTEIN": 0.7467,
+    "WBC": 0.7533,
+    "NEUTROPHILS_ABS": 0.3849,
+    "LYMPHOCYTES_ABS": 0.2679,
+    "MONOCYTES_ABS": 0.0712,
+    "PLATELETS": 24.4408,
+    "HEMOGLOBIN": 1.4375,
+    "HEMATOCRIT": 4.33,
+    "RBC": 0.468,
+    "ALT": 2.0833,
+    "AST": 2.5167,
+    "ALP": 5.2917,
+    "CREATININE": 0.107,
+    "GLUCOSE": 7.5333
+  },
+  "predicted_pct_changes": {
+    "CRP": 45.67,
+    "ALBUMIN": -3.09,
+    "GLOBULIN": 1.52,
+    "TOTAL_PROTEIN": -1.35,
+    "WBC": -11.71,
+    "NEUTROPHILS_ABS": -2.69,
+    "LYMPHOCYTES_ABS": -27.98,
+    "MONOCYTES_ABS": -2.8,
+    "PLATELETS": 7.6,
+    "HEMOGLOBIN": -0.73,
+    "HEMATOCRIT": -1.51,
+    "RBC": 2.29,
+    "ALT": 0.87,
+    "AST": 4.98,
+    "ALP": 8.66,
+    "CREATININE": -3.54,
+    "GLUCOSE": 25.17
+  },
+  "coupled_pathway_drivers_end": {
+    "nfkb_nuclear": 0.47469,
+    "il6_pct_change": 87.82,
+    "tnfa_pct_change": 27.53,
+    "ip10_pct_change": 45.18,
+    "ifng_pct_change": -25.32,
+    "ohdg_8_pct_change": 32.67,
+    "peak_atm_p_ser1981": 3e-06,
+    "peak_p53_active": 5.3e-05,
+    "delta_gr": 0.349531,
+    "A_apoptosis_end": 0.0
+  },
+  "metadata": {
+    "status": "SIMULADO_6_VIAS_CAPA2_NFKB_ERITRO_HEPATORRENAL_INSPIRATION4_NO_AVATAR",
+    "falsification_criterion_sha256": "0bd90e85ae8ba0845394f64a4956909cd707ae6c1930675024be8a6d39d16aed",
+    "panel_origin": "LUNAR_17_MARCADORES_INSPIRATION4_NHANES_NO_PANEL_CHIP_AVATAR",
+    "n_markers_moved": 17
+  }
+}

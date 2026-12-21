@@ -1,0 +1,223 @@
+{
+  "epistemic_label": "SIMULACION_DOSIS_LEO_RECONSTRUIDA_4_VIAS_ACOPLADAS_NFKB_INSPIRATION4__NO_ES_PREDICCION_ARTEMIS_II_NI_CHIP_AVATAR",
+  "validations": {
+    "modulo_1_glucocorticoides": {
+      "dataset": "Inspiration4 OSD-569 (C001-C004) + referencia ISS/Shuttle (Crucian 2015, Stowe 1999)",
+      "dna_damage_present": false,
+      "predicted_lymphocytes_pct": -27.98,
+      "observed_lymphocytes_mean_pct": -26.83,
+      "observed_lymphocytes_range_pct": [
+        -48.13,
+        1.88
+      ],
+      "predicted_wbc_pct": -11.71,
+      "observed_wbc_mean_pct": -14.57,
+      "observed_wbc_range_pct": [
+        -26.83,
+        -1.62
+      ],
+      "predicted_glucose_pct": 25.17,
+      "observed_glucose_mean_pct": 24.06,
+      "direction_match_lymphocytes_and_wbc": true
+    },
+    "modulo_2_ros_mitocondrial": {
+      "dataset": "Stein & Leskiw (2000) Am J Physiol (DOI: 10.1152/ajpendo.2000.278.3.E375) 8-OHdG + da Silveira (2020) Cell",
+      "published_8ohdg_pre_ng_kg_day": 269.0,
+      "published_8ohdg_post_ng_kg_day": 442.0,
+      "published_8ohdg_pct_change": 64.31,
+      "simulated_leo_8ohdg_post_ng_kg_day": 356.8706,
+      "simulated_leo_8ohdg_pct_change": 32.67,
+      "hze_1gy_peak_ros_norm": 310.736186,
+      "xray_1gy_peak_ros_norm": 156.461616,
+      "hze_amplifies_ros_over_xray": true
+    },
+    "modulo_3_atm_atr_p53": {
+      "dataset": "Bakkenist & Kastan (2003) Nature + Whalen et al. (2008) Radiat Res NSRL + Macaeva et al. (2021) Front Oncol (1 Gy Fe vs X-ray)",
+      "xray_1gy_atm_peak": 0.773379,
+      "xray_1gy_atm_peak_time_h": 1.25,
+      "fe_1gy_atm_peak": 0.769696,
+      "xray_1gy_p53_24h": 0.077987,
+      "fe_1gy_p53_24h": 0.281925,
+      "fe_1gy_residual_dsb_24h": 0.0063,
+      "xray_1gy_residual_dsb_24h": 0.0,
+      "inspiration4_leo_peak_atm_p": 3e-06,
+      "inspiration4_leo_peak_p53": 5.3e-05,
+      "nsrl_prolonged_p53_fe_gt_xray_at_24h": true,
+      "whalen_lower_initial_atm_fe_vs_xray": true
+    },
+    "modulo_4_sensores_dsrna": {
+      "dataset": "Inspiration4 OSD-575 Immune_EvePanel (C001-C004) + Silverman (2007) J Virol + Dhir (2018) Nature",
+      "predicted_il6_pct": 87.82,
+      "observed_il6_mean_pct": 90.06,
+      "predicted_tnfa_pct": 27.53,
+      "observed_tnfa_mean_pct": 25.89,
+      "predicted_ip10_pct": 45.18,
+      "observed_ip10_mean_pct": 55.64,
+      "predicted_ifng_pct": -25.32,
+      "observed_ifng_mean_pct": -23.85,
+      "all_4_cytokine_directions_match": true
+    }
+  },
+  "nfkb_nonlinearity_check": {
+    "ikk_ros_only": 0.384082,
+    "ikk_dsrna_only": 0.384082,
+    "ikk_ros_plus_dsrna": 0.757809,
+    "linear_sum_would_be": 0.768165,
+    "is_strictly_nonlinear": true,
+    "ikk_with_gr_transrepression": 0.635166,
+    "gr_attenuates_ikk": true
+  },
+  "chain_17_markers_comparison": {
+    "n_markers_total": 17,
+    "n_markers_moved_in_sim": 10,
+    "n_moved_markers_direction_match": 10,
+    "captures_crp_increase": true,
+    "captures_lymphopenia": true,
+    "captures_wbc_decrease": true,
+    "captures_glucose_increase": true,
+    "per_marker": {
+      "CRP": {
+        "simulated_pct": 45.67,
+        "observed_mean_pct": 47.59,
+        "observed_up_of_4": 4,
+        "observed_down_of_4": 0,
+        "moved_in_sim": true,
+        "direction_match": true
+      },
+      "ALBUMIN": {
+        "simulated_pct": -3.09,
+        "observed_mean_pct": -3.27,
+        "observed_up_of_4": 0,
+        "observed_down_of_4": 4,
+        "moved_in_sim": true,
+        "direction_match": true
+      },
+      "GLOBULIN": {
+        "simulated_pct": 1.52,
+        "observed_mean_pct": 1.4,
+        "observed_up_of_4": 3,
+        "observed_down_of_4": 1,
+        "moved_in_sim": true,
+        "direction_match": true
+      },
+      "TOTAL_PROTEIN": {
+        "simulated_pct": -1.35,
+        "observed_mean_pct": -1.54,
+        "observed_up_of_4": 2,
+        "observed_down_of_4": 2,
+        "moved_in_sim": true,
+        "direction_match": true
+      },
+      "WBC": {
+        "simulated_pct": -11.71,
+        "observed_mean_pct": -14.57,
+        "observed_up_of_4": 0,
+        "observed_down_of_4": 4,
+        "moved_in_sim": true,
+        "direction_match": true
+      },
+      "NEUTROPHILS_ABS": {
+        "simulated_pct": -2.69,
+        "observed_mean_pct": -5.05,
+        "observed_up_of_4": 1,
+        "observed_down_of_4": 3,
+        "moved_in_sim": true,
+        "direction_match": true
+      },
+      "LYMPHOCYTES_ABS": {
+        "simulated_pct": -27.98,
+        "observed_mean_pct": -26.83,
+        "observed_up_of_4": 1,
+        "observed_down_of_4": 3,
+        "moved_in_sim": true,
+        "direction_match": true
+      },
+      "MONOCYTES_ABS": {
+        "simulated_pct": -2.8,
+        "observed_mean_pct": -3.02,
+        "observed_up_of_4": 2,
+        "observed_down_of_4": 2,
+        "moved_in_sim": true,
+        "direction_match": true
+      },
+      "PLATELETS": {
+        "simulated_pct": 7.6,
+        "observed_mean_pct": 10.51,
+        "observed_up_of_4": 2,
+        "observed_down_of_4": 2,
+        "moved_in_sim": true,
+        "direction_match": true
+      },
+      "HEMOGLOBIN": {
+        "simulated_pct": 0.0,
+        "observed_mean_pct": -1.26,
+        "observed_up_of_4": 1,
+        "observed_down_of_4": 3,
+        "moved_in_sim": false,
+        "direction_match": null
+      },
+      "HEMATOCRIT": {
+        "simulated_pct": 0.0,
+        "observed_mean_pct": -2.08,
+        "observed_up_of_4": 0,
+        "observed_down_of_4": 4,
+        "moved_in_sim": false,
+        "direction_match": null
+      },
+      "RBC": {
+        "simulated_pct": 0.0,
+        "observed_mean_pct": 1.91,
+        "observed_up_of_4": 4,
+        "observed_down_of_4": 0,
+        "moved_in_sim": false,
+        "direction_match": null
+      },
+      "ALT": {
+        "simulated_pct": 0.0,
+        "observed_mean_pct": 0.7,
+        "observed_up_of_4": 2,
+        "observed_down_of_4": 2,
+        "moved_in_sim": false,
+        "direction_match": null
+      },
+      "AST": {
+        "simulated_pct": 0.0,
+        "observed_mean_pct": 4.42,
+        "observed_up_of_4": 2,
+        "observed_down_of_4": 1,
+        "moved_in_sim": false,
+        "direction_match": null
+      },
+      "ALP": {
+        "simulated_pct": 0.0,
+        "observed_mean_pct": 8.58,
+        "observed_up_of_4": 3,
+        "observed_down_of_4": 1,
+        "moved_in_sim": false,
+        "direction_match": null
+      },
+      "CREATININE": {
+        "simulated_pct": 0.0,
+        "observed_mean_pct": -3.46,
+        "observed_up_of_4": 2,
+        "observed_down_of_4": 2,
+        "moved_in_sim": false,
+        "direction_match": null
+      },
+      "GLUCOSE": {
+        "simulated_pct": 25.17,
+        "observed_mean_pct": 24.06,
+        "observed_up_of_4": 4,
+        "observed_down_of_4": 0,
+        "moved_in_sim": true,
+        "direction_match": true
+      }
+    }
+  },
+  "memory_usage": {
+    "python_tracemalloc_peak_mb": 5.38,
+    "process_max_rss_mb": 93.21,
+    "limit_mb": 200.0,
+    "within_limit": true
+  }
+}

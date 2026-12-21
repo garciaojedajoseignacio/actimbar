@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "mission_id": "artemis2",
+  "mission_name": "NASA Artemis II (Orion MPCV)",
+  "orbit_type": "DEEP_SPACE",
+  "date_range": {
+    "start": "2026-04-02",
+    "end": "2026-04-11"
+  },
+  "ephemeris_source": {
+    "path": "datos_publicos/efemerides_orion_artemis2_REAL.csv",
+    "provenance_label": "REAL",
+    "description": "Efemérides reales de trayectoria translunar Orion Artemis II (NASA JSC FOD NAV BET RevF OEM + JPL Horizons Luna 301, paso 1 h)."
+  },
+  "solar_data_source": {
+    "path": "datos_publicos/actividad_solar_abril_2026_REAL.csv",
+    "provenance_label": "REAL_PARCIAL_PHI_DEFAULT",
+    "description": "NOAA SWPC GOES-18 integral >=10 MeV real vía Wayback + Oulu NM diario real; Oulu Phi mensual 2026 no publicado (celda vacía -> usa default de config_radiobiologia.json)."
+  },
+  "shielding": {
+    "spacecraft": "Orion MPCV",
+    "equivalent_al_g_cm2": 15,
+    "dose_attenuation_factor": 1,
+    "notes": "Referencia nominal de blindaje Orion calibrada en config_radiobiologia.json."
+  },
+  "epistemic_label": "SIMULADO_VERIFICACION_SOFTWARE_SIN_DATOS_REALES_ARTEMIS_II",
+  "metadata": {
+    "crew_size": 4,
+    "notes": "Perfil estandarizado equivalente al flujo original de Artemis II en espacio profundo."
+  }
+}
